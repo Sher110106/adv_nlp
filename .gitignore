@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*py.class
+*.so
+.Python
+venv/
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Mac
+.DS_Store
+
+# Project specific - data files are large/binary
+data/*.bin
+data/*.json
+
+# Logs
+*.log
+nohup.out
+logs/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.synctex.gz
+
+# Tool/agent artifacts
+.firecrawl/
+agent.md
+plan.md
+conference_plan.md
+paper_draft_outline.md
+
+# Vercel
+.vercel/
+survey-app/.vercel/
