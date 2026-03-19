@@ -1,0 +1,7 @@
+Baseline RAG Results
+EM: 0.94
+F1: 0.97
+
+| System       | EM    | F1    |
+| ------------ | ----- | ----- |
+| Baseline RAG | 0.94  | 0.97  |
