@@ -1,0 +1,3 @@
+config,EM,F1,hallucination_rate,contradiction_rate,abstention_rate,avg_latency_ms,n_questions
+Baseline RAG,0.005,0.2556167417830349,0.0,0.0,0.0,1141.1021757125854,200
+Full Pipeline (contradiction-aware),0.0,0.20200569953112005,0.22822420634920632,0.0286525974025974,0.29,2579.34033036232,200

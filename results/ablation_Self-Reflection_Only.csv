@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Self-Reflection Only,Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,skipped,PROCEED,2057.3155879974365
+Self-Reflection Only,What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,skipped,PROCEED,1714.4038677215576
+Self-Reflection Only,Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,skipped,PROCEED,1812.0496273040771
+Self-Reflection Only,What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,skipped,PROCEED,2106.903076171875
+Self-Reflection Only,What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,skipped,PROCEED,1769.1328525543213
+Self-Reflection Only,Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,skipped,PROCEED,2066.765785217285
+Self-Reflection Only,Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,skipped,PROCEED,1977.1573543548584
+Self-Reflection Only,Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,skipped,PROCEED,2278.8376808166504
+Self-Reflection Only,Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,skipped,PROCEED,2042.1266555786133
+Self-Reflection Only,Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,skipped,PROCEED,2710.458755493164
+Self-Reflection Only,Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,skipped,PROCEED,2057.8298568725586
+Self-Reflection Only,Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,skipped,PROCEED,1905.3950309753418
+Self-Reflection Only,Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,skipped,PROCEED,1995.3501224517822
+Self-Reflection Only,Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,skipped,PROCEED,2139.308214187622
+Self-Reflection Only,Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,skipped,PROCEED,2289.5867824554443
+Self-Reflection Only,Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,skipped,PROCEED,3215.1577472686768
+Self-Reflection Only,Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,skipped,PROCEED,3310.720920562744
+Self-Reflection Only,Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,skipped,PROCEED,2109.571695327759
+Self-Reflection Only,Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,skipped,PROCEED,1864.807367324829
+Self-Reflection Only,Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,skipped,PROCEED,2054.781913757324
+Self-Reflection Only,Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,skipped,PROCEED,2049.6644973754883
+Self-Reflection Only,Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,skipped,PROCEED,2012.9737854003906
+Self-Reflection Only,Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,skipped,PROCEED,2299.5128631591797
+Self-Reflection Only,Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,skipped,PROCEED,2385.620594024658
+Self-Reflection Only,Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,skipped,PROCEED,2108.285903930664
+Self-Reflection Only,Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,skipped,PROCEED,2107.6977252960205
+Self-Reflection Only,Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,skipped,PROCEED,2282.359838485718
+Self-Reflection Only,Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,skipped,PROCEED,2188.100814819336
+Self-Reflection Only,Synthetic Question 28?,Synthetic Answer 28,Synthetic Answer 28,Synthetic Answer 28,1,1.0,0.0,0.0,False,skipped,PROCEED,2117.746591567993
+Self-Reflection Only,Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,skipped,PROCEED,4505.719423294067
+Self-Reflection Only,Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,skipped,PROCEED,2066.8320655822754
+Self-Reflection Only,Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,skipped,PROCEED,2229.987382888794
+Self-Reflection Only,Synthetic Question 32?,Synthetic Answer 32,Synthetic Answer 32,Synthetic Answer 32,1,1.0,0.0,0.0,False,skipped,PROCEED,2231.159448623657
+Self-Reflection Only,Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,skipped,PROCEED,2263.2100582122803
+Self-Reflection Only,Synthetic Question 34?,Synthetic Answer 34,Synthetic Answer 34,Synthetic Answer 34,1,1.0,0.0,0.0,False,skipped,PROCEED,2092.9441452026367
+Self-Reflection Only,Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,skipped,PROCEED,2171.405553817749
+Self-Reflection Only,Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,skipped,PROCEED,2434.1793060302734
+Self-Reflection Only,Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,skipped,PROCEED,2489.199638366699
+Self-Reflection Only,Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,skipped,PROCEED,1919.6856021881104
+Self-Reflection Only,Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,skipped,PROCEED,2202.409029006958
+Self-Reflection Only,Synthetic Question 40?,Synthetic Answer 40,Synthetic Answer 40,Synthetic Answer 40,1,1.0,0.0,0.0,False,skipped,PROCEED,2171.534538269043
+Self-Reflection Only,Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,skipped,PROCEED,3106.7779064178467
+Self-Reflection Only,Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,skipped,PROCEED,3000.7028579711914
+Self-Reflection Only,Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,skipped,PROCEED,1757.8401565551758
+Self-Reflection Only,Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,skipped,PROCEED,2069.9620246887207
+Self-Reflection Only,Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,skipped,PROCEED,2064.6114349365234
+Self-Reflection Only,Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,skipped,PROCEED,1751.0273456573486
+Self-Reflection Only,Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,skipped,PROCEED,1950.6192207336426
+Self-Reflection Only,Synthetic Question 48?,Synthetic Answer 48,Synthetic Answer 48,Synthetic Answer 48,1,1.0,0.0,0.0,False,skipped,PROCEED,1949.9709606170654
+Self-Reflection Only,Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,skipped,PROCEED,2020.4274654388428

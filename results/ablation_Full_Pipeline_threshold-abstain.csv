@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Full Pipeline (threshold-abstain),Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,PASS,PROCEED,3436.5904331207275
+Full Pipeline (threshold-abstain),What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,PASS,PROCEED,2871.316432952881
+Full Pipeline (threshold-abstain),Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,PASS,PROCEED,2365.2777671813965
+Full Pipeline (threshold-abstain),What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,PASS,PROCEED,3388.808012008667
+Full Pipeline (threshold-abstain),What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,PASS,PROCEED,5100.265026092529
+Full Pipeline (threshold-abstain),Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,PASS,PROCEED,2540.5609607696533
+Full Pipeline (threshold-abstain),Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,PASS,PROCEED,4309.853076934814
+Full Pipeline (threshold-abstain),Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,PASS,PROCEED,4975.003719329834
+Full Pipeline (threshold-abstain),Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,PASS,PROCEED,2356.673240661621
+Full Pipeline (threshold-abstain),Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,PASS,PROCEED,3010.547876358032
+Full Pipeline (threshold-abstain),Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,PASS,PROCEED,4868.029832839966
+Full Pipeline (threshold-abstain),Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,PASS,PROCEED,2605.2095890045166
+Full Pipeline (threshold-abstain),Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,PASS,PROCEED,2603.0075550079346
+Full Pipeline (threshold-abstain),Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,PASS,PROCEED,2489.9747371673584
+Full Pipeline (threshold-abstain),Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,PASS,PROCEED,2506.6585540771484
+Full Pipeline (threshold-abstain),Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,PASS,PROCEED,2666.1322116851807
+Full Pipeline (threshold-abstain),Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,PASS,PROCEED,2495.2056407928467
+Full Pipeline (threshold-abstain),Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,PASS,PROCEED,4795.615196228027
+Full Pipeline (threshold-abstain),Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,PASS,PROCEED,4924.748182296753
+Full Pipeline (threshold-abstain),Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,PASS,PROCEED,2477.6291847229004
+Full Pipeline (threshold-abstain),Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,PASS,PROCEED,4926.85341835022
+Full Pipeline (threshold-abstain),Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,PASS,PROCEED,2909.8503589630127
+Full Pipeline (threshold-abstain),Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,PASS,PROCEED,3114.158868789673
+Full Pipeline (threshold-abstain),Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,PASS,PROCEED,2594.3634510040283
+Full Pipeline (threshold-abstain),Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,PASS,PROCEED,2569.8204040527344
+Full Pipeline (threshold-abstain),Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,PASS,PROCEED,2873.9805221557617
+Full Pipeline (threshold-abstain),Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,PASS,PROCEED,2698.970079421997
+Full Pipeline (threshold-abstain),Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,PASS,PROCEED,2591.5184020996094
+Full Pipeline (threshold-abstain),Synthetic Question 28?,Synthetic Answer 28,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 28,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2440.8392906188965
+Full Pipeline (threshold-abstain),Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,PASS,PROCEED,3003.680944442749
+Full Pipeline (threshold-abstain),Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,PASS,PROCEED,4811.614274978638
+Full Pipeline (threshold-abstain),Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,PASS,PROCEED,2594.5658683776855
+Full Pipeline (threshold-abstain),Synthetic Question 32?,Synthetic Answer 32,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 32,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2193.4173107147217
+Full Pipeline (threshold-abstain),Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,PASS,PROCEED,3197.263479232788
+Full Pipeline (threshold-abstain),Synthetic Question 34?,Synthetic Answer 34,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 34,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2859.0402603149414
+Full Pipeline (threshold-abstain),Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,PASS,PROCEED,2596.3635444641113
+Full Pipeline (threshold-abstain),Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,PASS,PROCEED,2973.254680633545
+Full Pipeline (threshold-abstain),Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,PASS,PROCEED,2807.281970977783
+Full Pipeline (threshold-abstain),Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,PASS,PROCEED,4003.6187171936035
+Full Pipeline (threshold-abstain),Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,PASS,PROCEED,2849.64656829834
+Full Pipeline (threshold-abstain),Synthetic Question 40?,Synthetic Answer 40,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 40,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2264.329195022583
+Full Pipeline (threshold-abstain),Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,PASS,PROCEED,4244.337320327759
+Full Pipeline (threshold-abstain),Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,PASS,PROCEED,2721.895933151245
+Full Pipeline (threshold-abstain),Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,PASS,PROCEED,2666.612386703491
+Full Pipeline (threshold-abstain),Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,PASS,PROCEED,3054.793119430542
+Full Pipeline (threshold-abstain),Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,PASS,PROCEED,2451.141834259033
+Full Pipeline (threshold-abstain),Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,PASS,PROCEED,4324.697017669678
+Full Pipeline (threshold-abstain),Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,PASS,PROCEED,2701.2972831726074
+Full Pipeline (threshold-abstain),Synthetic Question 48?,Synthetic Answer 48,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 48,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2734.8594665527344
+Full Pipeline (threshold-abstain),Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,PASS,PROCEED,2600.961208343506

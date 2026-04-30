@@ -1,0 +1,2 @@
+config,EM,F1,hallucination_rate,contradiction_rate,abstention_rate,avg_latency_ms,n_questions
+Full Pipeline (contradiction-aware),0.84,0.8825952380952381,0.1,0.0,0.1,3288.8883781433105,50

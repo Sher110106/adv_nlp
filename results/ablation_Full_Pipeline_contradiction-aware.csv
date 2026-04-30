@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Full Pipeline (contradiction-aware),Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,PASS,PROCEED,3529.3314456939697
+Full Pipeline (contradiction-aware),What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,PASS,PROCEED,4931.206941604614
+Full Pipeline (contradiction-aware),Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,PASS,PROCEED,3307.950496673584
+Full Pipeline (contradiction-aware),What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,PASS,PROCEED,3225.4228591918945
+Full Pipeline (contradiction-aware),What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,PASS,PROCEED,3947.345018386841
+Full Pipeline (contradiction-aware),Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,PASS,PROCEED,2811.6893768310547
+Full Pipeline (contradiction-aware),Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,PASS,PROCEED,7178.1370639801025
+Full Pipeline (contradiction-aware),Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,PASS,PROCEED,3351.0470390319824
+Full Pipeline (contradiction-aware),Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,PASS,PROCEED,2995.4659938812256
+Full Pipeline (contradiction-aware),Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,PASS,PROCEED,2570.0438022613525
+Full Pipeline (contradiction-aware),Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,PASS,PROCEED,2967.358350753784
+Full Pipeline (contradiction-aware),Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,PASS,PROCEED,2139.0042304992676
+Full Pipeline (contradiction-aware),Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,PASS,PROCEED,2722.3405838012695
+Full Pipeline (contradiction-aware),Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,PASS,PROCEED,3463.8445377349854
+Full Pipeline (contradiction-aware),Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,PASS,PROCEED,3031.531810760498
+Full Pipeline (contradiction-aware),Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,PASS,PROCEED,4295.961618423462
+Full Pipeline (contradiction-aware),Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,PASS,PROCEED,3989.3646240234375
+Full Pipeline (contradiction-aware),Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,PASS,PROCEED,3471.0640907287598
+Full Pipeline (contradiction-aware),Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,PASS,PROCEED,5136.093616485596
+Full Pipeline (contradiction-aware),Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,PASS,PROCEED,2516.390323638916
+Full Pipeline (contradiction-aware),Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,PASS,PROCEED,5282.001495361328
+Full Pipeline (contradiction-aware),Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,PASS,PROCEED,2913.020133972168
+Full Pipeline (contradiction-aware),Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,PASS,PROCEED,3751.5687942504883
+Full Pipeline (contradiction-aware),Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,PASS,PROCEED,3166.973114013672
+Full Pipeline (contradiction-aware),Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,PASS,PROCEED,4148.403644561768
+Full Pipeline (contradiction-aware),Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,PASS,PROCEED,2768.315315246582
+Full Pipeline (contradiction-aware),Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,PASS,PROCEED,2598.289728164673
+Full Pipeline (contradiction-aware),Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,PASS,PROCEED,3314.298152923584
+Full Pipeline (contradiction-aware),Synthetic Question 28?,Synthetic Answer 28,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 28,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2497.6019859313965
+Full Pipeline (contradiction-aware),Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,PASS,PROCEED,4602.927207946777
+Full Pipeline (contradiction-aware),Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,PASS,PROCEED,5127.287864685059
+Full Pipeline (contradiction-aware),Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,PASS,PROCEED,3701.838731765747
+Full Pipeline (contradiction-aware),Synthetic Question 32?,Synthetic Answer 32,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 32,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2953.526496887207
+Full Pipeline (contradiction-aware),Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,PASS,PROCEED,4299.379110336304
+Full Pipeline (contradiction-aware),Synthetic Question 34?,Synthetic Answer 34,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 34,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2622.316598892212
+Full Pipeline (contradiction-aware),Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,PASS,PROCEED,2818.38059425354
+Full Pipeline (contradiction-aware),Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,PASS,PROCEED,2805.6912422180176
+Full Pipeline (contradiction-aware),Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,PASS,PROCEED,2491.0213947296143
+Full Pipeline (contradiction-aware),Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,PASS,PROCEED,2446.3202953338623
+Full Pipeline (contradiction-aware),Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,PASS,PROCEED,2764.7390365600586
+Full Pipeline (contradiction-aware),Synthetic Question 40?,Synthetic Answer 40,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 40,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2749.793291091919
+Full Pipeline (contradiction-aware),Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,PASS,PROCEED,3507.32684135437
+Full Pipeline (contradiction-aware),Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,PASS,PROCEED,1848.970651626587
+Full Pipeline (contradiction-aware),Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,PASS,PROCEED,2466.468334197998
+Full Pipeline (contradiction-aware),Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,PASS,PROCEED,2419.6605682373047
+Full Pipeline (contradiction-aware),Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,PASS,PROCEED,2604.494571685791
+Full Pipeline (contradiction-aware),Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,PASS,PROCEED,2102.2119522094727
+Full Pipeline (contradiction-aware),Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,PASS,PROCEED,2651.064872741699
+Full Pipeline (contradiction-aware),Synthetic Question 48?,Synthetic Answer 48,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 48,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2269.8190212249756
+Full Pipeline (contradiction-aware),Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,PASS,PROCEED,3170.114040374756

@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Sentence NLI Only,Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,skipped,skipped,1817.504644393921
+Sentence NLI Only,What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,skipped,skipped,770.026683807373
+Sentence NLI Only,Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,skipped,skipped,911.9002819061279
+Sentence NLI Only,What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,skipped,skipped,1273.9791870117188
+Sentence NLI Only,What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,skipped,skipped,832.9358100891113
+Sentence NLI Only,Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,skipped,skipped,780.5604934692383
+Sentence NLI Only,Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,skipped,skipped,3068.1772232055664
+Sentence NLI Only,Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,skipped,skipped,3533.223867416382
+Sentence NLI Only,Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,skipped,skipped,726.665735244751
+Sentence NLI Only,Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,skipped,skipped,775.3422260284424
+Sentence NLI Only,Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,skipped,skipped,710.132360458374
+Sentence NLI Only,Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,skipped,skipped,620.3906536102295
+Sentence NLI Only,Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,skipped,skipped,776.5979766845703
+Sentence NLI Only,Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,skipped,skipped,713.9277458190918
+Sentence NLI Only,Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,skipped,skipped,1068.422555923462
+Sentence NLI Only,Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,skipped,skipped,723.65403175354
+Sentence NLI Only,Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,skipped,skipped,833.5134983062744
+Sentence NLI Only,Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,skipped,skipped,715.3136730194092
+Sentence NLI Only,Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,skipped,skipped,806.328535079956
+Sentence NLI Only,Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,skipped,skipped,821.8653202056885
+Sentence NLI Only,Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,skipped,skipped,642.0142650604248
+Sentence NLI Only,Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,skipped,skipped,731.3928604125977
+Sentence NLI Only,Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,skipped,skipped,904.062032699585
+Sentence NLI Only,Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,skipped,skipped,849.7071266174316
+Sentence NLI Only,Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,skipped,skipped,901.1616706848145
+Sentence NLI Only,Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,skipped,skipped,713.0796909332275
+Sentence NLI Only,Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,skipped,skipped,778.8786888122559
+Sentence NLI Only,Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,skipped,skipped,1043.306589126587
+Sentence NLI Only,Synthetic Question 28?,Synthetic Answer 28,Synthetic Answer 28,Synthetic Answer 28,1,1.0,1.0,0.0,False,skipped,skipped,636.3537311553955
+Sentence NLI Only,Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,skipped,skipped,808.4595203399658
+Sentence NLI Only,Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,skipped,skipped,725.1062393188477
+Sentence NLI Only,Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,skipped,skipped,883.4245204925537
+Sentence NLI Only,Synthetic Question 32?,Synthetic Answer 32,Synthetic Answer 32,Synthetic Answer 32,1,1.0,1.0,0.0,False,skipped,skipped,906.0330390930176
+Sentence NLI Only,Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,skipped,skipped,759.0177059173584
+Sentence NLI Only,Synthetic Question 34?,Synthetic Answer 34,Synthetic Answer 34,Synthetic Answer 34,1,1.0,1.0,0.0,False,skipped,skipped,794.7883605957031
+Sentence NLI Only,Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,skipped,skipped,1041.3389205932617
+Sentence NLI Only,Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,skipped,skipped,613.4662628173828
+Sentence NLI Only,Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,skipped,skipped,709.9230289459229
+Sentence NLI Only,Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,skipped,skipped,3138.9458179473877
+Sentence NLI Only,Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,skipped,skipped,727.4997234344482
+Sentence NLI Only,Synthetic Question 40?,Synthetic Answer 40,Synthetic Answer 40,Synthetic Answer 40,1,1.0,1.0,0.0,False,skipped,skipped,743.0830001831055
+Sentence NLI Only,Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,skipped,skipped,727.4844646453857
+Sentence NLI Only,Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,skipped,skipped,669.0866947174072
+Sentence NLI Only,Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,skipped,skipped,636.0127925872803
+Sentence NLI Only,Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,skipped,skipped,754.4314861297607
+Sentence NLI Only,Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,skipped,skipped,3464.7953510284424
+Sentence NLI Only,Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,skipped,skipped,1267.8544521331787
+Sentence NLI Only,Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,skipped,skipped,1585.7348442077637
+Sentence NLI Only,Synthetic Question 48?,Synthetic Answer 48,Synthetic Answer 48,Synthetic Answer 48,1,1.0,1.0,0.0,False,skipped,skipped,796.2181568145752
+Sentence NLI Only,Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,skipped,skipped,693.1660175323486

@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Sentence NLI + Revision (no SR),Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,PASS,skipped,1790.3573513031006
+Sentence NLI + Revision (no SR),What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,PASS,skipped,880.185604095459
+Sentence NLI + Revision (no SR),Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,PASS,skipped,704.3681144714355
+Sentence NLI + Revision (no SR),What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,PASS,skipped,1095.895528793335
+Sentence NLI + Revision (no SR),What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,PASS,skipped,864.5725250244141
+Sentence NLI + Revision (no SR),Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,PASS,skipped,797.1038818359375
+Sentence NLI + Revision (no SR),Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,PASS,skipped,4117.483854293823
+Sentence NLI + Revision (no SR),Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,PASS,skipped,793.0514812469482
+Sentence NLI + Revision (no SR),Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,PASS,skipped,728.8041114807129
+Sentence NLI + Revision (no SR),Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,PASS,skipped,799.7097969055176
+Sentence NLI + Revision (no SR),Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,PASS,skipped,1090.1732444763184
+Sentence NLI + Revision (no SR),Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,PASS,skipped,715.8529758453369
+Sentence NLI + Revision (no SR),Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,PASS,skipped,787.672758102417
+Sentence NLI + Revision (no SR),Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,PASS,skipped,685.2273941040039
+Sentence NLI + Revision (no SR),Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,PASS,skipped,991.239070892334
+Sentence NLI + Revision (no SR),Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,PASS,skipped,760.5838775634766
+Sentence NLI + Revision (no SR),Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,PASS,skipped,781.8670272827148
+Sentence NLI + Revision (no SR),Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,PASS,skipped,1692.596435546875
+Sentence NLI + Revision (no SR),Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,PASS,skipped,926.5649318695068
+Sentence NLI + Revision (no SR),Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,PASS,skipped,660.9001159667969
+Sentence NLI + Revision (no SR),Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,PASS,skipped,987.9789352416992
+Sentence NLI + Revision (no SR),Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,PASS,skipped,753.9067268371582
+Sentence NLI + Revision (no SR),Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,PASS,skipped,751.6269683837891
+Sentence NLI + Revision (no SR),Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,PASS,skipped,692.6290988922119
+Sentence NLI + Revision (no SR),Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,PASS,skipped,777.2495746612549
+Sentence NLI + Revision (no SR),Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,PASS,skipped,764.3628120422363
+Sentence NLI + Revision (no SR),Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,PASS,skipped,969.3770408630371
+Sentence NLI + Revision (no SR),Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,PASS,skipped,585.4895114898682
+Sentence NLI + Revision (no SR),Synthetic Question 28?,Synthetic Answer 28,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 28,0,0.125,1.0,0.0,True,ABSTAIN,skipped,894.2165374755859
+Sentence NLI + Revision (no SR),Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,PASS,skipped,711.7483615875244
+Sentence NLI + Revision (no SR),Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,PASS,skipped,803.8380146026611
+Sentence NLI + Revision (no SR),Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,PASS,skipped,812.7651214599609
+Sentence NLI + Revision (no SR),Synthetic Question 32?,Synthetic Answer 32,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 32,0,0.125,1.0,0.0,True,ABSTAIN,skipped,825.8452415466309
+Sentence NLI + Revision (no SR),Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,PASS,skipped,761.9888782501221
+Sentence NLI + Revision (no SR),Synthetic Question 34?,Synthetic Answer 34,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 34,0,0.125,1.0,0.0,True,ABSTAIN,skipped,980.4627895355225
+Sentence NLI + Revision (no SR),Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,PASS,skipped,677.2933006286621
+Sentence NLI + Revision (no SR),Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,PASS,skipped,714.390754699707
+Sentence NLI + Revision (no SR),Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,PASS,skipped,643.5606479644775
+Sentence NLI + Revision (no SR),Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,PASS,skipped,578.2163143157959
+Sentence NLI + Revision (no SR),Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,PASS,skipped,1354.8409938812256
+Sentence NLI + Revision (no SR),Synthetic Question 40?,Synthetic Answer 40,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 40,0,0.125,1.0,0.0,True,ABSTAIN,skipped,745.4440593719482
+Sentence NLI + Revision (no SR),Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,PASS,skipped,646.4524269104004
+Sentence NLI + Revision (no SR),Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,PASS,skipped,642.2266960144043
+Sentence NLI + Revision (no SR),Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,PASS,skipped,667.1438217163086
+Sentence NLI + Revision (no SR),Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,PASS,skipped,779.0184020996094
+Sentence NLI + Revision (no SR),Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,PASS,skipped,734.6353530883789
+Sentence NLI + Revision (no SR),Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,PASS,skipped,705.3067684173584
+Sentence NLI + Revision (no SR),Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,PASS,skipped,2401.6501903533936
+Sentence NLI + Revision (no SR),Synthetic Question 48?,Synthetic Answer 48,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 48,0,0.125,1.0,0.0,True,ABSTAIN,skipped,788.8801097869873
+Sentence NLI + Revision (no SR),Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,PASS,skipped,704.8985958099365

@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+Full Pipeline (always-revise),Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,PASS,PROCEED,4434.175252914429
+Full Pipeline (always-revise),What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,PASS,PROCEED,2088.869094848633
+Full Pipeline (always-revise),Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,PASS,PROCEED,2293.7521934509277
+Full Pipeline (always-revise),What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,PASS,PROCEED,3109.5314025878906
+Full Pipeline (always-revise),What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,PASS,PROCEED,2571.3119506835938
+Full Pipeline (always-revise),Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,PASS,PROCEED,2893.0814266204834
+Full Pipeline (always-revise),Synthetic Question 6?,Synthetic Answer 6,Synthetic Answer 6,Synthetic Answer 6,1,1.0,0.0,0.0,False,PASS,PROCEED,2620.856523513794
+Full Pipeline (always-revise),Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,PASS,PROCEED,2714.712142944336
+Full Pipeline (always-revise),Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,PASS,PROCEED,2882.007360458374
+Full Pipeline (always-revise),Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,PASS,PROCEED,2537.70112991333
+Full Pipeline (always-revise),Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,PASS,PROCEED,2164.5641326904297
+Full Pipeline (always-revise),Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,PASS,PROCEED,2744.645357131958
+Full Pipeline (always-revise),Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,PASS,PROCEED,4936.42520904541
+Full Pipeline (always-revise),Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,PASS,PROCEED,2403.4976959228516
+Full Pipeline (always-revise),Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,PASS,PROCEED,3362.037420272827
+Full Pipeline (always-revise),Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,PASS,PROCEED,3156.669855117798
+Full Pipeline (always-revise),Synthetic Question 16?,Synthetic Answer 16,Synthetic Answer 16,Synthetic Answer 16,1,1.0,0.0,0.0,False,PASS,PROCEED,2634.7954273223877
+Full Pipeline (always-revise),Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,PASS,PROCEED,4047.031879425049
+Full Pipeline (always-revise),Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,PASS,PROCEED,5007.777214050293
+Full Pipeline (always-revise),Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,PASS,PROCEED,2890.2907371520996
+Full Pipeline (always-revise),Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,PASS,PROCEED,2501.636743545532
+Full Pipeline (always-revise),Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,PASS,PROCEED,2733.874559402466
+Full Pipeline (always-revise),Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,PASS,PROCEED,2532.331705093384
+Full Pipeline (always-revise),Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,PASS,PROCEED,5764.601707458496
+Full Pipeline (always-revise),Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,PASS,PROCEED,2895.46537399292
+Full Pipeline (always-revise),Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,PASS,PROCEED,2838.320732116699
+Full Pipeline (always-revise),Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,PASS,PROCEED,2602.642059326172
+Full Pipeline (always-revise),Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,PASS,PROCEED,2620.0478076934814
+Full Pipeline (always-revise),Synthetic Question 28?,Synthetic Answer 28,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 28,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2284.2235565185547
+Full Pipeline (always-revise),Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,PASS,PROCEED,5947.873830795288
+Full Pipeline (always-revise),Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,PASS,PROCEED,2444.2574977874756
+Full Pipeline (always-revise),Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,PASS,PROCEED,2716.8350219726562
+Full Pipeline (always-revise),Synthetic Question 32?,Synthetic Answer 32,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 32,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2839.534044265747
+Full Pipeline (always-revise),Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,PASS,PROCEED,2669.7795391082764
+Full Pipeline (always-revise),Synthetic Question 34?,Synthetic Answer 34,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 34,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,3783.24818611145
+Full Pipeline (always-revise),Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,PASS,PROCEED,3701.817750930786
+Full Pipeline (always-revise),Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,PASS,PROCEED,2653.7704467773438
+Full Pipeline (always-revise),Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,PASS,PROCEED,2372.7736473083496
+Full Pipeline (always-revise),Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,PASS,PROCEED,2404.7462940216064
+Full Pipeline (always-revise),Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,PASS,PROCEED,2289.677619934082
+Full Pipeline (always-revise),Synthetic Question 40?,Synthetic Answer 40,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 40,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2875.7693767547607
+Full Pipeline (always-revise),Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,PASS,PROCEED,5398.644924163818
+Full Pipeline (always-revise),Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,PASS,PROCEED,6128.079891204834
+Full Pipeline (always-revise),Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,PASS,PROCEED,3323.6072063446045
+Full Pipeline (always-revise),Synthetic Question 44?,Synthetic Answer 44,Synthetic Answer 44,Synthetic Answer 44,1,1.0,0.0,0.0,False,PASS,PROCEED,2917.973756790161
+Full Pipeline (always-revise),Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,PASS,PROCEED,2824.889898300171
+Full Pipeline (always-revise),Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,PASS,PROCEED,2569.4668292999268
+Full Pipeline (always-revise),Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,PASS,PROCEED,2588.486671447754
+Full Pipeline (always-revise),Synthetic Question 48?,Synthetic Answer 48,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 48,0,0.125,1.0,0.0,True,ABSTAIN,PROCEED,2278.759002685547
+Full Pipeline (always-revise),Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,PASS,PROCEED,3080.6612968444824

@@ -1,0 +1,51 @@
+config,question,ground_truth,predicted_answer,original_answer,EM,F1,hallucination_rate,contradiction_rate,was_abstained,action_taken,reflection_decision,latency_ms
+SR + Atomic NLI + Revision,Who invented the telephone?,Alexander Graham Bell,The telephone was invented by Alexander Graham Bell.,The telephone was invented by Alexander Graham Bell.,0,0.6,0.0,0.0,False,PASS,PROCEED,3437.2966289520264
+SR + Atomic NLI + Revision,What is the capital of France?,Paris,The capital of France is Paris.,The capital of France is Paris.,0,0.33333333333333337,0.0,0.0,False,PASS,PROCEED,2720.2160358428955
+SR + Atomic NLI + Revision,Who painted the Mona Lisa?,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,1,1.0,0.0,0.0,False,PASS,PROCEED,2614.433526992798
+SR + Atomic NLI + Revision,What planet is known as the Red Planet?,Mars,Mars,Mars,1,1.0,0.0,0.0,False,PASS,PROCEED,2418.964147567749
+SR + Atomic NLI + Revision,What is the largest mammal?,Blue Whale,The largest mammal is the Blue Whale.,The largest mammal is the Blue Whale.,0,0.5714285714285715,0.0,0.0,False,PASS,PROCEED,2528.7294387817383
+SR + Atomic NLI + Revision,Synthetic Question 5?,Synthetic Answer 5,Synthetic Answer 5,Synthetic Answer 5,1,1.0,0.0,0.0,False,PASS,PROCEED,3758.462905883789
+SR + Atomic NLI + Revision,Synthetic Question 6?,Synthetic Answer 6,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 6,0,0.125,1.0,1.0,True,ABSTAIN,PROCEED,2953.726291656494
+SR + Atomic NLI + Revision,Synthetic Question 7?,Synthetic Answer 7,Synthetic Answer 7,Synthetic Answer 7,1,1.0,0.0,0.0,False,PASS,PROCEED,2770.033359527588
+SR + Atomic NLI + Revision,Synthetic Question 8?,Synthetic Answer 8,Synthetic Answer 8,Synthetic Answer 8,1,1.0,0.0,0.0,False,PASS,PROCEED,2811.075448989868
+SR + Atomic NLI + Revision,Synthetic Question 9?,Synthetic Answer 9,Synthetic Answer 9,Synthetic Answer 9,1,1.0,0.0,0.0,False,PASS,PROCEED,3014.626979827881
+SR + Atomic NLI + Revision,Synthetic Question 10?,Synthetic Answer 10,Synthetic Answer 10,Synthetic Answer 10,1,1.0,0.0,0.0,False,PASS,PROCEED,3996.4640140533447
+SR + Atomic NLI + Revision,Synthetic Question 11?,Synthetic Answer 11,Synthetic Answer 11,Synthetic Answer 11,1,1.0,0.0,0.0,False,PASS,PROCEED,2974.5421409606934
+SR + Atomic NLI + Revision,Synthetic Question 12?,Synthetic Answer 12,Synthetic Answer 12,Synthetic Answer 12,1,1.0,0.0,0.0,False,PASS,PROCEED,3453.615427017212
+SR + Atomic NLI + Revision,Synthetic Question 13?,Synthetic Answer 13,Synthetic Answer 13,Synthetic Answer 13,1,1.0,0.0,0.0,False,PASS,PROCEED,3675.46010017395
+SR + Atomic NLI + Revision,Synthetic Question 14?,Synthetic Answer 14,Synthetic Answer 14,Synthetic Answer 14,1,1.0,0.0,0.0,False,PASS,PROCEED,3887.6748085021973
+SR + Atomic NLI + Revision,Synthetic Question 15?,Synthetic Answer 15,Synthetic Answer 15,Synthetic Answer 15,1,1.0,0.0,0.0,False,PASS,PROCEED,3038.23184967041
+SR + Atomic NLI + Revision,Synthetic Question 16?,Synthetic Answer 16,Synthetic Question 16 is referenced. (Note: some claims were removed due to insufficient evidence.),Synthetic Answer 16,0,0.23529411764705882,0.5,0.0,False,REVISE,PROCEED,5132.890939712524
+SR + Atomic NLI + Revision,Synthetic Question 17?,Synthetic Answer 17,Synthetic Answer 17,Synthetic Answer 17,1,1.0,0.0,0.0,False,PASS,PROCEED,2746.140956878662
+SR + Atomic NLI + Revision,Synthetic Question 18?,Synthetic Answer 18,Synthetic Answer 18,Synthetic Answer 18,1,1.0,0.0,0.0,False,PASS,PROCEED,2983.306646347046
+SR + Atomic NLI + Revision,Synthetic Question 19?,Synthetic Answer 19,Synthetic Answer 19,Synthetic Answer 19,1,1.0,0.0,0.0,False,PASS,PROCEED,2840.7769203186035
+SR + Atomic NLI + Revision,Synthetic Question 20?,Synthetic Answer 20,Synthetic Answer 20,Synthetic Answer 20,1,1.0,0.0,0.0,False,PASS,PROCEED,3138.731002807617
+SR + Atomic NLI + Revision,Synthetic Question 21?,Synthetic Answer 21,Synthetic Answer 21,Synthetic Answer 21,1,1.0,0.0,0.0,False,PASS,PROCEED,2803.067445755005
+SR + Atomic NLI + Revision,Synthetic Question 22?,Synthetic Answer 22,Synthetic Answer 22,Synthetic Answer 22,1,1.0,0.0,0.0,False,PASS,PROCEED,3750.0364780426025
+SR + Atomic NLI + Revision,Synthetic Question 23?,Synthetic Answer 23,Synthetic Answer 23,Synthetic Answer 23,1,1.0,0.0,0.0,False,PASS,PROCEED,3102.849006652832
+SR + Atomic NLI + Revision,Synthetic Question 24?,Synthetic Answer 24,Synthetic Answer 24,Synthetic Answer 24,1,1.0,0.0,0.0,False,PASS,PROCEED,2790.210008621216
+SR + Atomic NLI + Revision,Synthetic Question 25?,Synthetic Answer 25,Synthetic Answer 25,Synthetic Answer 25,1,1.0,0.0,0.0,False,PASS,PROCEED,3237.3979091644287
+SR + Atomic NLI + Revision,Synthetic Question 26?,Synthetic Answer 26,Synthetic Answer 26,Synthetic Answer 26,1,1.0,0.0,0.0,False,PASS,PROCEED,3375.7176399230957
+SR + Atomic NLI + Revision,Synthetic Question 27?,Synthetic Answer 27,Synthetic Answer 27,Synthetic Answer 27,1,1.0,0.0,0.0,False,PASS,PROCEED,3265.064001083374
+SR + Atomic NLI + Revision,Synthetic Question 28?,Synthetic Answer 28,Synthetic Answer 28,Synthetic Answer 28,1,1.0,0.0,0.0,False,PASS,PROCEED,3061.7544651031494
+SR + Atomic NLI + Revision,Synthetic Question 29?,Synthetic Answer 29,Synthetic Answer 29,Synthetic Answer 29,1,1.0,0.0,0.0,False,PASS,PROCEED,3144.305467605591
+SR + Atomic NLI + Revision,Synthetic Question 30?,Synthetic Answer 30,Synthetic Answer 30,Synthetic Answer 30,1,1.0,0.0,0.0,False,PASS,PROCEED,2959.082841873169
+SR + Atomic NLI + Revision,Synthetic Question 31?,Synthetic Answer 31,Synthetic Answer 31,Synthetic Answer 31,1,1.0,0.0,0.0,False,PASS,PROCEED,3464.4622802734375
+SR + Atomic NLI + Revision,Synthetic Question 32?,Synthetic Answer 32,Synthetic Answer 32,Synthetic Answer 32,1,1.0,0.0,0.0,False,PASS,PROCEED,3502.8295516967773
+SR + Atomic NLI + Revision,Synthetic Question 33?,Synthetic Answer 33,Synthetic Answer 33,Synthetic Answer 33,1,1.0,0.0,0.0,False,PASS,PROCEED,2615.5827045440674
+SR + Atomic NLI + Revision,Synthetic Question 34?,Synthetic Answer 34,Synthetic Question 34 is referenced. (Note: some claims were removed due to insufficient evidence.),Synthetic Answer 34,0,0.23529411764705882,0.5,0.0,False,REVISE,PROCEED,2809.311866760254
+SR + Atomic NLI + Revision,Synthetic Question 35?,Synthetic Answer 35,Synthetic Answer 35,Synthetic Answer 35,1,1.0,0.0,0.0,False,PASS,PROCEED,2838.395595550537
+SR + Atomic NLI + Revision,Synthetic Question 36?,Synthetic Answer 36,Synthetic Answer 36,Synthetic Answer 36,1,1.0,0.0,0.0,False,PASS,PROCEED,3328.385829925537
+SR + Atomic NLI + Revision,Synthetic Question 37?,Synthetic Answer 37,Synthetic Answer 37,Synthetic Answer 37,1,1.0,0.0,0.0,False,PASS,PROCEED,3527.7371406555176
+SR + Atomic NLI + Revision,Synthetic Question 38?,Synthetic Answer 38,Synthetic Answer 38,Synthetic Answer 38,1,1.0,0.0,0.0,False,PASS,PROCEED,2852.4746894836426
+SR + Atomic NLI + Revision,Synthetic Question 39?,Synthetic Answer 39,Synthetic Answer 39,Synthetic Answer 39,1,1.0,0.0,0.0,False,PASS,PROCEED,2698.5743045806885
+SR + Atomic NLI + Revision,Synthetic Question 40?,Synthetic Answer 40,"Based on the available evidence, I cannot provide a fully supported answer to this question.",Synthetic Answer 40,0,0.125,1.0,1.0,True,ABSTAIN,PROCEED,4021.8029022216797
+SR + Atomic NLI + Revision,Synthetic Question 41?,Synthetic Answer 41,Synthetic Answer 41,Synthetic Answer 41,1,1.0,0.0,0.0,False,PASS,PROCEED,2930.3088188171387
+SR + Atomic NLI + Revision,Synthetic Question 42?,Synthetic Answer 42,Synthetic Answer 42,Synthetic Answer 42,1,1.0,0.0,0.0,False,PASS,PROCEED,3711.2488746643066
+SR + Atomic NLI + Revision,Synthetic Question 43?,Synthetic Answer 43,Synthetic Answer 43,Synthetic Answer 43,1,1.0,0.0,0.0,False,PASS,PROCEED,3549.041986465454
+SR + Atomic NLI + Revision,Synthetic Question 44?,Synthetic Answer 44,Synthetic Question 44 is referenced. (Note: some claims were removed due to insufficient evidence.),Synthetic Answer 44,0,0.23529411764705882,0.5,0.0,False,REVISE,PROCEED,2966.5169715881348
+SR + Atomic NLI + Revision,Synthetic Question 45?,Synthetic Answer 45,Synthetic Answer 45,Synthetic Answer 45,1,1.0,0.0,0.0,False,PASS,PROCEED,3056.407928466797
+SR + Atomic NLI + Revision,Synthetic Question 46?,Synthetic Answer 46,Synthetic Answer 46,Synthetic Answer 46,1,1.0,0.0,0.0,False,PASS,PROCEED,2768.8302993774414
+SR + Atomic NLI + Revision,Synthetic Question 47?,Synthetic Answer 47,Synthetic Answer 47,Synthetic Answer 47,1,1.0,0.0,0.0,False,PASS,PROCEED,4517.347812652588
+SR + Atomic NLI + Revision,Synthetic Question 48?,Synthetic Answer 48,Synthetic Answer 48,Synthetic Answer 48,1,1.0,0.0,0.0,False,PASS,PROCEED,2922.374486923218
+SR + Atomic NLI + Revision,Synthetic Question 49?,Synthetic Answer 49,Synthetic Answer 49,Synthetic Answer 49,1,1.0,0.0,0.0,False,PASS,PROCEED,3856.3010692596436
