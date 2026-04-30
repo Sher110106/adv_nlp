@@ -1,0 +1,2 @@
+config,EM,F1,hallucination_rate,contradiction_rate,abstention_rate,avg_latency_ms,n_questions,pct_routed_atomic,EM_short,F1_short
+Atomic NLI Only,0.0,0.18652591760730325,0.12075540848040849,0.016920670995670996,0.0,6223.125013113022,1000,0.0,0.588,0.7586820752776635

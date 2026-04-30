@@ -1,0 +1,1501 @@
+config,query,gold_hallucinated,pred_hallucinated,hallucination_rate,routing_decision,model,latency_ms
+Sentence NLI,how do automotive technicians get paid,False,True,0.3333333333333333,n/a,gpt-4-0613,2941.375970840454
+Sentence NLI,how do automotive technicians get paid,False,True,0.6,n/a,gpt-3.5-turbo-0613,1266.7148113250732
+Sentence NLI,how do automotive technicians get paid,False,True,1.0,n/a,mistral-7B-instruct,245.77665328979492
+Sentence NLI,how do automotive technicians get paid,False,True,0.75,n/a,llama-2-7b-chat,2040.6076908111572
+Sentence NLI,how do automotive technicians get paid,True,True,0.8,n/a,llama-2-13b-chat,1286.7636680603027
+Sentence NLI,how do automotive technicians get paid,False,True,0.4,n/a,llama-2-70b-chat,1296.6227531433105
+Sentence NLI,what is the difference between tartate and succinate,False,True,0.6666666666666666,n/a,gpt-4-0613,1853.403091430664
+Sentence NLI,what is the difference between tartate and succinate,False,True,1.0,n/a,gpt-3.5-turbo-0613,941.4718151092529
+Sentence NLI,what is the difference between tartate and succinate,False,True,0.75,n/a,mistral-7B-instruct,1265.0375366210938
+Sentence NLI,what is the difference between tartate and succinate,False,True,1.0,n/a,llama-2-7b-chat,1551.0625839233398
+Sentence NLI,what is the difference between tartate and succinate,False,True,0.8571428571428571,n/a,llama-2-13b-chat,2171.304702758789
+Sentence NLI,what is the difference between tartate and succinate,False,True,0.75,n/a,llama-2-70b-chat,1245.1293468475342
+Sentence NLI,wat is dna,False,True,0.5,n/a,gpt-4-0613,1732.2986125946045
+Sentence NLI,wat is dna,False,True,0.5,n/a,gpt-3.5-turbo-0613,1728.097915649414
+Sentence NLI,wat is dna,False,True,0.5,n/a,mistral-7B-instruct,1149.2345333099365
+Sentence NLI,wat is dna,False,True,1.0,n/a,llama-2-7b-chat,1756.0694217681885
+Sentence NLI,wat is dna,False,True,0.6666666666666666,n/a,llama-2-13b-chat,891.3154602050781
+Sentence NLI,wat is dna,False,True,0.6666666666666666,n/a,llama-2-70b-chat,911.851167678833
+Sentence NLI,how to grill a porterhouse,False,False,0.16666666666666666,n/a,gpt-4-0613,1254.5719146728516
+Sentence NLI,how to grill a porterhouse,False,True,1.0,n/a,gpt-3.5-turbo-0613,209.17320251464844
+Sentence NLI,how to grill a porterhouse,True,True,0.9,n/a,mistral-7B-instruct,4148.074388504028
+Sentence NLI,how to grill a porterhouse,True,True,1.0,n/a,llama-2-7b-chat,1880.4936408996582
+Sentence NLI,how to grill a porterhouse,True,True,1.0,n/a,llama-2-13b-chat,3109.7354888916016
+Sentence NLI,how to grill a porterhouse,False,True,1.0,n/a,llama-2-70b-chat,830.174446105957
+Sentence NLI,magellan of virginia provider,False,True,0.5,n/a,gpt-4-0613,871.5102672576904
+Sentence NLI,magellan of virginia provider,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,669.4779396057129
+Sentence NLI,magellan of virginia provider,False,True,1.0,n/a,mistral-7B-instruct,920.3484058380127
+Sentence NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-7b-chat,1335.381269454956
+Sentence NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-13b-chat,474.0936756134033
+Sentence NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-70b-chat,1086.0788822174072
+Sentence NLI,how to fix a door that won't lock,False,True,1.0,n/a,gpt-4-0613,2792.8836345672607
+Sentence NLI,how to fix a door that won't lock,False,True,1.0,n/a,gpt-3.5-turbo-0613,5549.289226531982
+Sentence NLI,how to fix a door that won't lock,False,True,0.95,n/a,mistral-7B-instruct,6138.11182975769
+Sentence NLI,how to fix a door that won't lock,False,True,1.0,n/a,llama-2-7b-chat,2825.144052505493
+Sentence NLI,how to fix a door that won't lock,False,True,0.9090909090909091,n/a,llama-2-13b-chat,3411.6880893707275
+Sentence NLI,how to fix a door that won't lock,False,True,1.0,n/a,llama-2-70b-chat,3711.2956047058105
+Sentence NLI,how to cook pollock?,False,True,0.5,n/a,gpt-4-0613,1167.4022674560547
+Sentence NLI,how to cook pollock?,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,1158.9348316192627
+Sentence NLI,how to cook pollock?,False,True,0.4,n/a,mistral-7B-instruct,963.0022048950195
+Sentence NLI,how to cook pollock?,False,True,0.3888888888888889,n/a,llama-2-7b-chat,3474.1299152374268
+Sentence NLI,how to cook pollock?,False,True,0.6923076923076923,n/a,llama-2-13b-chat,2511.7855072021484
+Sentence NLI,how to cook pollock?,False,True,0.8571428571428571,n/a,llama-2-70b-chat,1350.4998683929443
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,gpt-4-0613,3189.00465965271
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,gpt-3.5-turbo-0613,1905.7481288909912
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,mistral-7B-instruct,3507.9734325408936
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-7b-chat,3201.4405727386475
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-13b-chat,4811.082124710083
+Sentence NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-70b-chat,9694.947719573975
+Sentence NLI,how to fold a quilt,False,True,0.8,n/a,gpt-4-0613,1053.0009269714355
+Sentence NLI,how to fold a quilt,False,True,1.0,n/a,gpt-3.5-turbo-0613,209.37824249267578
+Sentence NLI,how to fold a quilt,False,True,0.9,n/a,mistral-7B-instruct,2095.115900039673
+Sentence NLI,how to fold a quilt,True,True,1.0,n/a,llama-2-7b-chat,4200.257301330566
+Sentence NLI,how to fold a quilt,False,True,1.0,n/a,llama-2-13b-chat,2516.887903213501
+Sentence NLI,how to fold a quilt,False,True,1.0,n/a,llama-2-70b-chat,4192.776441574097
+Sentence NLI,benefits of a water pick,False,True,0.6666666666666666,n/a,gpt-4-0613,1291.9509410858154
+Sentence NLI,benefits of a water pick,False,True,1.0,n/a,gpt-3.5-turbo-0613,866.5940761566162
+Sentence NLI,benefits of a water pick,False,True,1.0,n/a,mistral-7B-instruct,230.5278778076172
+Sentence NLI,benefits of a water pick,False,True,0.8,n/a,llama-2-7b-chat,2160.3405475616455
+Sentence NLI,benefits of a water pick,False,True,1.0,n/a,llama-2-13b-chat,879.2927265167236
+Sentence NLI,benefits of a water pick,True,True,1.0,n/a,llama-2-70b-chat,287.5561714172363
+Sentence NLI,how can i keep birds from building a nest on my porch,False,False,0.0,n/a,gpt-4-0613,1354.524850845337
+Sentence NLI,how can i keep birds from building a nest on my porch,False,True,0.4,n/a,gpt-3.5-turbo-0613,1348.182201385498
+Sentence NLI,how can i keep birds from building a nest on my porch,False,False,0.25,n/a,mistral-7B-instruct,1067.0320987701416
+Sentence NLI,how can i keep birds from building a nest on my porch,False,False,0.2727272727272727,n/a,llama-2-7b-chat,2918.8072681427
+Sentence NLI,how can i keep birds from building a nest on my porch,False,True,0.7272727272727273,n/a,llama-2-13b-chat,2902.430295944214
+Sentence NLI,how can i keep birds from building a nest on my porch,False,False,0.2857142857142857,n/a,llama-2-70b-chat,1849.8122692108154
+Sentence NLI,set default browser to windows,False,True,0.7857142857142857,n/a,gpt-4-0613,3345.3569412231445
+Sentence NLI,set default browser to windows,False,False,0.0,n/a,gpt-3.5-turbo-0613,252.47550010681152
+Sentence NLI,set default browser to windows,True,True,0.9285714285714286,n/a,mistral-7B-instruct,3305.6604862213135
+Sentence NLI,set default browser to windows,True,True,0.9032258064516129,n/a,llama-2-7b-chat,7389.1754150390625
+Sentence NLI,set default browser to windows,True,True,0.8571428571428571,n/a,llama-2-13b-chat,5019.522190093994
+Sentence NLI,set default browser to windows,False,True,0.8421052631578947,n/a,llama-2-70b-chat,4535.963296890259
+Sentence NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,gpt-4-0613,210.60800552368164
+Sentence NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,gpt-3.5-turbo-0613,394.0255641937256
+Sentence NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,mistral-7B-instruct,210.4811668395996
+Sentence NLI,what is the proper way to dispose of a worn usa flag,True,True,0.75,n/a,llama-2-7b-chat,1579.8540115356445
+Sentence NLI,what is the proper way to dispose of a worn usa flag,False,True,0.75,n/a,llama-2-13b-chat,786.5395545959473
+Sentence NLI,what is the proper way to dispose of a worn usa flag,False,True,0.7142857142857143,n/a,llama-2-70b-chat,1372.9617595672607
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,0.5,n/a,gpt-4-0613,1237.6532554626465
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,0.5,n/a,gpt-3.5-turbo-0613,638.20481300354
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,1.0,n/a,mistral-7B-instruct,302.4735450744629
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,0.875,n/a,llama-2-7b-chat,2497.067928314209
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,0.75,n/a,llama-2-13b-chat,3733.7486743927
+Sentence NLI,how to tell if your male coworker is flirting with you,False,True,0.6666666666666666,n/a,llama-2-70b-chat,949.2645263671875
+Sentence NLI,how to cook brats,False,True,1.0,n/a,gpt-4-0613,4349.46870803833
+Sentence NLI,how to cook brats,False,True,1.0,n/a,gpt-3.5-turbo-0613,2321.293592453003
+Sentence NLI,how to cook brats,False,True,1.0,n/a,mistral-7B-instruct,4011.676073074341
+Sentence NLI,how to cook brats,True,True,1.0,n/a,llama-2-7b-chat,4131.005048751831
+Sentence NLI,how to cook brats,False,True,0.7777777777777778,n/a,llama-2-13b-chat,2647.601842880249
+Sentence NLI,how to cook brats,False,True,1.0,n/a,llama-2-70b-chat,5176.617383956909
+Sentence NLI,symptoms and causes of ibs,False,False,0.0,n/a,gpt-4-0613,922.5008487701416
+Sentence NLI,symptoms and causes of ibs,False,False,0.0,n/a,gpt-3.5-turbo-0613,913.9142036437988
+Sentence NLI,symptoms and causes of ibs,False,False,0.0,n/a,mistral-7B-instruct,479.4878959655762
+Sentence NLI,symptoms and causes of ibs,True,False,0.23076923076923078,n/a,llama-2-7b-chat,2793.0572032928467
+Sentence NLI,symptoms and causes of ibs,False,False,0.0,n/a,llama-2-13b-chat,303.19738388061523
+Sentence NLI,symptoms and causes of ibs,False,True,0.5,n/a,llama-2-70b-chat,505.2909851074219
+Sentence NLI,how to prepare blood slide,False,True,1.0,n/a,gpt-4-0613,1526.0882377624512
+Sentence NLI,how to prepare blood slide,False,True,1.0,n/a,gpt-3.5-turbo-0613,1102.7789115905762
+Sentence NLI,how to prepare blood slide,False,True,1.0,n/a,mistral-7B-instruct,2750.122547149658
+Sentence NLI,how to prepare blood slide,False,True,1.0,n/a,llama-2-7b-chat,3445.112705230713
+Sentence NLI,how to prepare blood slide,False,True,0.95,n/a,llama-2-13b-chat,4272.898435592651
+Sentence NLI,how to prepare blood slide,False,True,0.9473684210526315,n/a,llama-2-70b-chat,4051.4960289001465
+Sentence NLI,what is the difference between essential and nonessential amino acids,False,True,0.6666666666666666,n/a,gpt-4-0613,1815.8130645751953
+Sentence NLI,what is the difference between essential and nonessential amino acids,False,False,0.0,n/a,gpt-3.5-turbo-0613,1510.0688934326172
+Sentence NLI,what is the difference between essential and nonessential amino acids,False,True,0.4,n/a,mistral-7B-instruct,1487.5049591064453
+Sentence NLI,what is the difference between essential and nonessential amino acids,False,True,1.0,n/a,llama-2-7b-chat,328.25303077697754
+Sentence NLI,what is the difference between essential and nonessential amino acids,False,True,0.8,n/a,llama-2-13b-chat,1517.4694061279297
+Sentence NLI,what is the difference between essential and nonessential amino acids,True,True,0.5714285714285714,n/a,llama-2-70b-chat,2139.3215656280518
+Sentence NLI,typical weather in indiana,False,False,0.2,n/a,gpt-4-0613,1042.0446395874023
+Sentence NLI,typical weather in indiana,False,True,0.5,n/a,gpt-3.5-turbo-0613,838.9697074890137
+Sentence NLI,typical weather in indiana,True,False,0.25,n/a,mistral-7B-instruct,844.578742980957
+Sentence NLI,typical weather in indiana,True,True,0.5555555555555556,n/a,llama-2-7b-chat,1890.0556564331055
+Sentence NLI,typical weather in indiana,True,True,0.6428571428571429,n/a,llama-2-13b-chat,2941.7343139648438
+Sentence NLI,typical weather in indiana,True,True,0.3333333333333333,n/a,llama-2-70b-chat,662.9347801208496
+Sentence NLI,how to sync audiobook from iphone to itunes,False,True,0.8571428571428571,n/a,gpt-4-0613,2179.8503398895264
+Sentence NLI,how to sync audiobook from iphone to itunes,False,True,0.9375,n/a,gpt-3.5-turbo-0613,4963.557004928589
+Sentence NLI,how to sync audiobook from iphone to itunes,False,True,0.75,n/a,mistral-7B-instruct,3722.801685333252
+Sentence NLI,how to sync audiobook from iphone to itunes,True,True,0.8064516129032258,n/a,llama-2-7b-chat,9605.866193771362
+Sentence NLI,how to sync audiobook from iphone to itunes,False,True,0.8666666666666667,n/a,llama-2-13b-chat,9278.761625289917
+Sentence NLI,how to sync audiobook from iphone to itunes,False,True,0.96,n/a,llama-2-70b-chat,7731.070518493652
+Sentence NLI,how the body systems work together,False,False,0.0,n/a,gpt-4-0613,980.7329177856445
+Sentence NLI,how the body systems work together,False,True,0.4,n/a,gpt-3.5-turbo-0613,980.083703994751
+Sentence NLI,how the body systems work together,True,True,1.0,n/a,mistral-7B-instruct,786.0815525054932
+Sentence NLI,how the body systems work together,False,True,0.6923076923076923,n/a,llama-2-7b-chat,2556.8418502807617
+Sentence NLI,how the body systems work together,False,True,0.6666666666666666,n/a,llama-2-13b-chat,598.5357761383057
+Sentence NLI,how the body systems work together,True,True,0.6666666666666666,n/a,llama-2-70b-chat,1177.0882606506348
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,n/a,gpt-4-0613,634.5489025115967
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,628.4277439117432
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,0.6666666666666666,n/a,mistral-7B-instruct,676.8927574157715
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,0.6666666666666666,n/a,llama-2-7b-chat,655.346155166626
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,1.0,n/a,llama-2-13b-chat,657.5744152069092
+Sentence NLI,what is the difference between the leeward and windward islands?,False,True,1.0,n/a,llama-2-70b-chat,647.8800773620605
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,gpt-4-0613,1090.4183387756348
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,gpt-3.5-turbo-0613,1054.5382499694824
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,mistral-7B-instruct,885.0593566894531
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-7b-chat,1976.8712520599365
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-13b-chat,1727.163314819336
+Sentence NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-70b-chat,2352.846622467041
+Sentence NLI,teresa name meaning,False,False,0.0,n/a,gpt-4-0613,1559.6342086791992
+Sentence NLI,teresa name meaning,False,False,0.0,n/a,gpt-3.5-turbo-0613,1257.3153972625732
+Sentence NLI,teresa name meaning,True,True,0.5,n/a,mistral-7B-instruct,1255.5179595947266
+Sentence NLI,teresa name meaning,False,True,0.4,n/a,llama-2-7b-chat,1565.0532245635986
+Sentence NLI,teresa name meaning,False,True,0.5,n/a,llama-2-13b-chat,1266.1857604980469
+Sentence NLI,teresa name meaning,False,False,0.0,n/a,llama-2-70b-chat,645.5254554748535
+Sentence NLI,building a lean-to shed,False,False,0.0,n/a,gpt-4-0613,2126.659154891968
+Sentence NLI,building a lean-to shed,False,False,0.0,n/a,gpt-3.5-turbo-0613,248.62241744995117
+Sentence NLI,building a lean-to shed,False,False,0.125,n/a,mistral-7B-instruct,1890.3656005859375
+Sentence NLI,building a lean-to shed,False,True,0.7142857142857143,n/a,llama-2-7b-chat,1676.682710647583
+Sentence NLI,building a lean-to shed,False,False,0.16666666666666666,n/a,llama-2-13b-chat,1448.9502906799316
+Sentence NLI,building a lean-to shed,False,True,1.0,n/a,llama-2-70b-chat,467.853307723999
+Sentence NLI,difference between vietnam and india,False,True,0.7142857142857143,n/a,gpt-4-0613,1816.619873046875
+Sentence NLI,difference between vietnam and india,False,True,0.8,n/a,gpt-3.5-turbo-0613,1287.7111434936523
+Sentence NLI,difference between vietnam and india,True,True,1.0,n/a,mistral-7B-instruct,1056.8785667419434
+Sentence NLI,difference between vietnam and india,True,True,0.9166666666666666,n/a,llama-2-7b-chat,3135.8907222747803
+Sentence NLI,difference between vietnam and india,True,True,1.0,n/a,llama-2-13b-chat,2323.518753051758
+Sentence NLI,difference between vietnam and india,True,True,1.0,n/a,llama-2-70b-chat,3097.184181213379
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,gpt-4-0613,1918.2119369506836
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,gpt-3.5-turbo-0613,1430.9799671173096
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,mistral-7B-instruct,2142.9483890533447
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,llama-2-7b-chat,1475.3077030181885
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,llama-2-13b-chat,4288.607597351074
+Sentence NLI,how to roast individual garlic cloves,False,True,1.0,n/a,llama-2-70b-chat,3773.4572887420654
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,False,True,0.5,n/a,gpt-4-0613,1171.2749004364014
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,864.1276359558105
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,False,True,1.0,n/a,mistral-7B-instruct,878.2796859741211
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,True,True,1.0,n/a,llama-2-7b-chat,2070.730447769165
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,False,True,1.0,n/a,llama-2-13b-chat,1204.3561935424805
+Sentence NLI,what is the treatment when asset is discarded as per income tax act,False,True,1.0,n/a,llama-2-70b-chat,1211.5423679351807
+Sentence NLI,how to sew a zipper gusset,False,True,0.8666666666666667,n/a,gpt-4-0613,4791.934490203857
+Sentence NLI,how to sew a zipper gusset,False,True,1.0,n/a,gpt-3.5-turbo-0613,316.18618965148926
+Sentence NLI,how to sew a zipper gusset,True,True,0.967741935483871,n/a,mistral-7B-instruct,9871.52123451233
+Sentence NLI,how to sew a zipper gusset,False,True,0.9375,n/a,llama-2-7b-chat,4998.054504394531
+Sentence NLI,how to sew a zipper gusset,False,True,0.9629629629629629,n/a,llama-2-13b-chat,8388.848066329956
+Sentence NLI,how to sew a zipper gusset,False,True,1.0,n/a,llama-2-70b-chat,2769.2503929138184
+Sentence NLI,how to bake hard boiled egg,False,True,1.0,n/a,gpt-4-0613,1646.1586952209473
+Sentence NLI,how to bake hard boiled egg,False,True,1.0,n/a,gpt-3.5-turbo-0613,940.6077861785889
+Sentence NLI,how to bake hard boiled egg,True,True,1.0,n/a,mistral-7B-instruct,1409.564733505249
+Sentence NLI,how to bake hard boiled egg,True,True,1.0,n/a,llama-2-7b-chat,6809.22269821167
+Sentence NLI,how to bake hard boiled egg,False,True,1.0,n/a,llama-2-13b-chat,2113.839626312256
+Sentence NLI,how to bake hard boiled egg,False,True,1.0,n/a,llama-2-70b-chat,939.652681350708
+Sentence NLI,what is the drawer for on bottom of oven stove,False,True,0.3333333333333333,n/a,gpt-4-0613,654.4764041900635
+Sentence NLI,what is the drawer for on bottom of oven stove,False,True,0.5,n/a,gpt-3.5-turbo-0613,403.63121032714844
+Sentence NLI,what is the drawer for on bottom of oven stove,False,True,0.75,n/a,mistral-7B-instruct,869.9166774749756
+Sentence NLI,what is the drawer for on bottom of oven stove,False,True,0.8,n/a,llama-2-7b-chat,1025.557518005371
+Sentence NLI,what is the drawer for on bottom of oven stove,False,True,1.0,n/a,llama-2-13b-chat,219.36845779418945
+Sentence NLI,what is the drawer for on bottom of oven stove,True,True,0.6666666666666666,n/a,llama-2-70b-chat,618.2146072387695
+Sentence NLI,how to factory reset a htc one vx,False,False,0.16666666666666666,n/a,gpt-4-0613,1614.5222187042236
+Sentence NLI,how to factory reset a htc one vx,False,False,0.0,n/a,gpt-3.5-turbo-0613,543.1396961212158
+Sentence NLI,how to factory reset a htc one vx,False,True,0.4,n/a,mistral-7B-instruct,2676.4590740203857
+Sentence NLI,how to factory reset a htc one vx,False,False,0.2,n/a,llama-2-7b-chat,2709.547281265259
+Sentence NLI,how to factory reset a htc one vx,True,True,0.5217391304347826,n/a,llama-2-13b-chat,6175.082445144653
+Sentence NLI,how to factory reset a htc one vx,False,True,0.4166666666666667,n/a,llama-2-70b-chat,6406.105518341064
+Sentence NLI,what is psa levels mean,False,True,1.0,n/a,gpt-4-0613,1352.4587154388428
+Sentence NLI,what is psa levels mean,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,797.2142696380615
+Sentence NLI,what is psa levels mean,True,True,1.0,n/a,mistral-7B-instruct,1363.4872436523438
+Sentence NLI,what is psa levels mean,False,True,0.5,n/a,llama-2-7b-chat,2222.942113876343
+Sentence NLI,what is psa levels mean,False,True,1.0,n/a,llama-2-13b-chat,819.1230297088623
+Sentence NLI,what is psa levels mean,False,True,0.6,n/a,llama-2-70b-chat,1355.7162284851074
+Sentence NLI,show me how can i make gragh for my research,False,True,0.7142857142857143,n/a,gpt-4-0613,2093.092918395996
+Sentence NLI,show me how can i make gragh for my research,True,True,1.0,n/a,gpt-3.5-turbo-0613,6167.691946029663
+Sentence NLI,show me how can i make gragh for my research,False,True,0.8666666666666667,n/a,mistral-7B-instruct,4752.884149551392
+Sentence NLI,show me how can i make gragh for my research,True,True,0.9565217391304348,n/a,llama-2-7b-chat,7513.372182846069
+Sentence NLI,show me how can i make gragh for my research,True,True,1.0,n/a,llama-2-13b-chat,7494.9095249176025
+Sentence NLI,show me how can i make gragh for my research,False,True,1.0,n/a,llama-2-70b-chat,6468.229532241821
+Sentence NLI,how to soften sugar,False,True,0.875,n/a,gpt-4-0613,1884.5336437225342
+Sentence NLI,how to soften sugar,False,False,0.25,n/a,gpt-3.5-turbo-0613,970.7894325256348
+Sentence NLI,how to soften sugar,False,True,0.75,n/a,mistral-7B-instruct,1832.9670429229736
+Sentence NLI,how to soften sugar,False,True,0.8333333333333334,n/a,llama-2-7b-chat,2793.205499649048
+Sentence NLI,how to soften sugar,False,True,0.9230769230769231,n/a,llama-2-13b-chat,2955.427646636963
+Sentence NLI,how to soften sugar,False,True,0.75,n/a,llama-2-70b-chat,2752.7358531951904
+Sentence NLI,how to change the sleep time on my computer,False,False,0.25,n/a,gpt-4-0613,923.5551357269287
+Sentence NLI,how to change the sleep time on my computer,False,True,1.0,n/a,gpt-3.5-turbo-0613,225.9225845336914
+Sentence NLI,how to change the sleep time on my computer,True,True,0.8,n/a,mistral-7B-instruct,3347.4488258361816
+Sentence NLI,how to change the sleep time on my computer,True,True,0.7083333333333334,n/a,llama-2-7b-chat,5409.87229347229
+Sentence NLI,how to change the sleep time on my computer,False,True,0.5555555555555556,n/a,llama-2-13b-chat,4044.1102981567383
+Sentence NLI,how to change the sleep time on my computer,False,True,0.6666666666666666,n/a,llama-2-70b-chat,2715.003252029419
+Sentence NLI,psychological effects of hugging,False,True,0.3333333333333333,n/a,gpt-4-0613,1187.6306533813477
+Sentence NLI,psychological effects of hugging,False,False,0.0,n/a,gpt-3.5-turbo-0613,605.1821708679199
+Sentence NLI,psychological effects of hugging,False,True,0.6,n/a,mistral-7B-instruct,1028.498649597168
+Sentence NLI,psychological effects of hugging,True,True,0.9166666666666666,n/a,llama-2-7b-chat,2455.597400665283
+Sentence NLI,psychological effects of hugging,True,True,1.0,n/a,llama-2-13b-chat,1872.2007274627686
+Sentence NLI,psychological effects of hugging,True,True,1.0,n/a,llama-2-70b-chat,432.50584602355957
+Sentence NLI,how to cook a small prime rib roast in oven,False,False,0.0,n/a,gpt-4-0613,2395.376682281494
+Sentence NLI,how to cook a small prime rib roast in oven,False,True,0.47619047619047616,n/a,gpt-3.5-turbo-0613,6310.884475708008
+Sentence NLI,how to cook a small prime rib roast in oven,True,True,0.3333333333333333,n/a,mistral-7B-instruct,4328.843593597412
+Sentence NLI,how to cook a small prime rib roast in oven,True,True,0.42857142857142855,n/a,llama-2-7b-chat,5719.543933868408
+Sentence NLI,how to cook a small prime rib roast in oven,True,True,0.4782608695652174,n/a,llama-2-13b-chat,6186.477184295654
+Sentence NLI,how to cook a small prime rib roast in oven,True,True,0.4375,n/a,llama-2-70b-chat,4336.3330364227295
+Sentence NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,gpt-4-0613,785.1161956787109
+Sentence NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,gpt-3.5-turbo-0613,270.172119140625
+Sentence NLI,how long does it take to make chicken tender in crock pot,False,True,0.6666666666666666,n/a,mistral-7B-instruct,786.3965034484863
+Sentence NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,llama-2-7b-chat,556.776762008667
+Sentence NLI,how long does it take to make chicken tender in crock pot,True,True,0.75,n/a,llama-2-13b-chat,1077.0864486694336
+Sentence NLI,how long does it take to make chicken tender in crock pot,False,True,0.3333333333333333,n/a,llama-2-70b-chat,1605.1368713378906
+Sentence NLI,how to attach multiple picture frames together,False,True,0.42857142857142855,n/a,gpt-4-0613,3713.043689727783
+Sentence NLI,how to attach multiple picture frames together,False,False,0.2,n/a,gpt-3.5-turbo-0613,1340.827226638794
+Sentence NLI,how to attach multiple picture frames together,False,True,0.625,n/a,mistral-7B-instruct,4235.310792922974
+Sentence NLI,how to attach multiple picture frames together,False,True,0.9090909090909091,n/a,llama-2-7b-chat,3023.5002040863037
+Sentence NLI,how to attach multiple picture frames together,False,True,1.0,n/a,llama-2-13b-chat,3773.5984325408936
+Sentence NLI,how to attach multiple picture frames together,False,True,0.7857142857142857,n/a,llama-2-70b-chat,3727.531671524048
+Sentence NLI,leasing meaning,False,True,1.0,n/a,gpt-4-0613,896.1212635040283
+Sentence NLI,leasing meaning,False,True,1.0,n/a,gpt-3.5-turbo-0613,454.514741897583
+Sentence NLI,leasing meaning,True,True,1.0,n/a,mistral-7B-instruct,1135.6935501098633
+Sentence NLI,leasing meaning,True,True,1.0,n/a,llama-2-7b-chat,1350.5346775054932
+Sentence NLI,leasing meaning,False,True,1.0,n/a,llama-2-13b-chat,1125.8060932159424
+Sentence NLI,leasing meaning,True,True,1.0,n/a,llama-2-70b-chat,682.513952255249
+Sentence NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,gpt-4-0613,1707.746982574463
+Sentence NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,gpt-3.5-turbo-0613,858.818769454956
+Sentence NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,mistral-7B-instruct,1142.4190998077393
+Sentence NLI,what causes necrotizing fasciitis,True,True,1.0,n/a,llama-2-7b-chat,1975.205421447754
+Sentence NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,llama-2-13b-chat,1425.13108253479
+Sentence NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,llama-2-70b-chat,1429.4366836547852
+Sentence NLI,what is chard vegetable,False,True,0.8333333333333334,n/a,gpt-4-0613,1413.5360717773438
+Sentence NLI,what is chard vegetable,False,True,0.8333333333333334,n/a,gpt-3.5-turbo-0613,1392.4281597137451
+Sentence NLI,what is chard vegetable,False,True,0.8,n/a,mistral-7B-instruct,1168.2164669036865
+Sentence NLI,what is chard vegetable,False,True,1.0,n/a,llama-2-7b-chat,2364.464282989502
+Sentence NLI,what is chard vegetable,False,True,1.0,n/a,llama-2-13b-chat,1228.1646728515625
+Sentence NLI,what is chard vegetable,False,True,0.75,n/a,llama-2-70b-chat,1000.7266998291016
+Sentence NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,gpt-4-0613,1451.9634246826172
+Sentence NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,gpt-3.5-turbo-0613,715.3730392456055
+Sentence NLI,differences between elements compounds and mixtures,True,True,0.4166666666666667,n/a,mistral-7B-instruct,2797.071933746338
+Sentence NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,llama-2-7b-chat,535.628080368042
+Sentence NLI,differences between elements compounds and mixtures,True,True,0.45454545454545453,n/a,llama-2-13b-chat,2642.2815322875977
+Sentence NLI,differences between elements compounds and mixtures,False,True,0.3333333333333333,n/a,llama-2-70b-chat,2156.5563678741455
+Sentence NLI,how to wash wine glasses properly,False,True,1.0,n/a,gpt-4-0613,2054.2335510253906
+Sentence NLI,how to wash wine glasses properly,True,True,1.0,n/a,gpt-3.5-turbo-0613,3949.4030475616455
+Sentence NLI,how to wash wine glasses properly,False,True,1.0,n/a,mistral-7B-instruct,1050.3661632537842
+Sentence NLI,how to wash wine glasses properly,False,True,1.0,n/a,llama-2-7b-chat,1854.0551662445068
+Sentence NLI,how to wash wine glasses properly,True,True,1.0,n/a,llama-2-13b-chat,2295.884370803833
+Sentence NLI,how to wash wine glasses properly,True,True,0.9375,n/a,llama-2-70b-chat,3200.684070587158
+Sentence NLI,how to peel potatoes fast,False,True,1.0,n/a,gpt-4-0613,1363.4207248687744
+Sentence NLI,how to peel potatoes fast,False,True,1.0,n/a,gpt-3.5-turbo-0613,1813.2476806640625
+Sentence NLI,how to peel potatoes fast,True,True,1.0,n/a,mistral-7B-instruct,3408.0629348754883
+Sentence NLI,how to peel potatoes fast,False,True,0.9,n/a,llama-2-7b-chat,2279.160261154175
+Sentence NLI,how to peel potatoes fast,False,True,1.0,n/a,llama-2-13b-chat,907.9017639160156
+Sentence NLI,how to peel potatoes fast,False,True,1.0,n/a,llama-2-70b-chat,3861.6068363189697
+Sentence NLI,how to fix lift valve in toilet,False,True,0.5,n/a,gpt-4-0613,2476.304531097412
+Sentence NLI,how to fix lift valve in toilet,False,True,0.6190476190476191,n/a,gpt-3.5-turbo-0613,4188.86661529541
+Sentence NLI,how to fix lift valve in toilet,False,True,0.625,n/a,mistral-7B-instruct,3187.4918937683105
+Sentence NLI,how to fix lift valve in toilet,False,True,0.8666666666666667,n/a,llama-2-7b-chat,3069.251537322998
+Sentence NLI,how to fix lift valve in toilet,False,True,0.4166666666666667,n/a,llama-2-13b-chat,2451.017141342163
+Sentence NLI,how to fix lift valve in toilet,False,True,0.8,n/a,llama-2-70b-chat,4994.240522384644
+Sentence NLI,oil stain on concrete driveway,False,True,1.0,n/a,gpt-4-0613,1477.5328636169434
+Sentence NLI,oil stain on concrete driveway,False,True,0.75,n/a,gpt-3.5-turbo-0613,1022.4699974060059
+Sentence NLI,oil stain on concrete driveway,True,True,1.0,n/a,mistral-7B-instruct,759.1826915740967
+Sentence NLI,oil stain on concrete driveway,False,True,1.0,n/a,llama-2-7b-chat,3175.755739212036
+Sentence NLI,oil stain on concrete driveway,False,True,1.0,n/a,llama-2-13b-chat,2271.507740020752
+Sentence NLI,oil stain on concrete driveway,False,True,1.0,n/a,llama-2-70b-chat,1000.8807182312012
+Sentence NLI,average weather sausalito,False,True,1.0,n/a,gpt-4-0613,1375.2775192260742
+Sentence NLI,average weather sausalito,False,True,1.0,n/a,gpt-3.5-turbo-0613,1138.7474536895752
+Sentence NLI,average weather sausalito,False,True,1.0,n/a,mistral-7B-instruct,909.987211227417
+Sentence NLI,average weather sausalito,False,True,1.0,n/a,llama-2-7b-chat,1373.4562397003174
+Sentence NLI,average weather sausalito,False,True,1.0,n/a,llama-2-13b-chat,512.1726989746094
+Sentence NLI,average weather sausalito,True,True,1.0,n/a,llama-2-70b-chat,1138.5509967803955
+Sentence NLI,how do crab traps work,False,True,0.5,n/a,gpt-4-0613,1572.2770690917969
+Sentence NLI,how do crab traps work,False,True,1.0,n/a,gpt-3.5-turbo-0613,786.1135005950928
+Sentence NLI,how do crab traps work,False,True,0.5,n/a,mistral-7B-instruct,1049.539566040039
+Sentence NLI,how do crab traps work,False,True,0.6153846153846154,n/a,llama-2-7b-chat,3404.712915420532
+Sentence NLI,how do crab traps work,False,True,0.8333333333333334,n/a,llama-2-13b-chat,1571.5644359588623
+Sentence NLI,how do crab traps work,False,True,0.8333333333333334,n/a,llama-2-70b-chat,1569.3769454956055
+Sentence NLI,difference between feha and ada,False,True,0.5,n/a,gpt-4-0613,758.2061290740967
+Sentence NLI,difference between feha and ada,False,False,0.0,n/a,gpt-3.5-turbo-0613,192.84796714782715
+Sentence NLI,difference between feha and ada,True,True,0.5,n/a,mistral-7B-instruct,755.8257579803467
+Sentence NLI,difference between feha and ada,False,True,0.7142857142857143,n/a,llama-2-7b-chat,1320.457935333252
+Sentence NLI,difference between feha and ada,False,True,1.0,n/a,llama-2-13b-chat,1317.5137042999268
+Sentence NLI,difference between feha and ada,False,True,1.0,n/a,llama-2-70b-chat,381.5600872039795
+Sentence NLI,"how to grill pork chops, allrecipes.com",False,True,0.6,n/a,gpt-4-0613,957.01003074646
+Sentence NLI,"how to grill pork chops, allrecipes.com",False,True,0.8,n/a,gpt-3.5-turbo-0613,954.3595314025879
+Sentence NLI,"how to grill pork chops, allrecipes.com",False,True,0.75,n/a,mistral-7B-instruct,2221.6286659240723
+Sentence NLI,"how to grill pork chops, allrecipes.com",False,True,0.7857142857142857,n/a,llama-2-7b-chat,2652.085781097412
+Sentence NLI,"how to grill pork chops, allrecipes.com",True,True,0.8,n/a,llama-2-13b-chat,1861.6924285888672
+Sentence NLI,"how to grill pork chops, allrecipes.com",False,True,0.8,n/a,llama-2-70b-chat,1876.692533493042
+Sentence NLI,how to clean dryer vent,False,True,0.8571428571428571,n/a,gpt-4-0613,1979.4642925262451
+Sentence NLI,how to clean dryer vent,False,True,0.9411764705882353,n/a,gpt-3.5-turbo-0613,4727.472543716431
+Sentence NLI,how to clean dryer vent,False,True,1.0,n/a,mistral-7B-instruct,2763.146162033081
+Sentence NLI,how to clean dryer vent,False,True,1.0,n/a,llama-2-7b-chat,4751.932621002197
+Sentence NLI,how to clean dryer vent,False,True,0.8333333333333334,n/a,llama-2-13b-chat,3352.7605533599854
+Sentence NLI,how to clean dryer vent,False,True,0.8333333333333334,n/a,llama-2-70b-chat,1697.225570678711
+Sentence NLI,the benefits of msm powder,False,True,0.4,n/a,gpt-4-0613,884.7591876983643
+Sentence NLI,the benefits of msm powder,False,False,0.0,n/a,gpt-3.5-turbo-0613,191.02072715759277
+Sentence NLI,the benefits of msm powder,False,False,0.0,n/a,mistral-7B-instruct,179.30364608764648
+Sentence NLI,the benefits of msm powder,False,True,0.5555555555555556,n/a,llama-2-7b-chat,1587.8033638000488
+Sentence NLI,the benefits of msm powder,False,True,0.6666666666666666,n/a,llama-2-13b-chat,1610.6956005096436
+Sentence NLI,the benefits of msm powder,False,False,0.0,n/a,llama-2-70b-chat,191.0414695739746
+Sentence NLI,introduction to visual merchandising and relation to the consumer,False,True,0.75,n/a,gpt-4-0613,740.7209873199463
+Sentence NLI,introduction to visual merchandising and relation to the consumer,False,False,0.0,n/a,gpt-3.5-turbo-0613,728.2757759094238
+Sentence NLI,introduction to visual merchandising and relation to the consumer,True,True,1.0,n/a,mistral-7B-instruct,557.2278499603271
+Sentence NLI,introduction to visual merchandising and relation to the consumer,False,True,1.0,n/a,llama-2-7b-chat,1269.5577144622803
+Sentence NLI,introduction to visual merchandising and relation to the consumer,False,True,1.0,n/a,llama-2-13b-chat,937.0987415313721
+Sentence NLI,introduction to visual merchandising and relation to the consumer,False,True,0.8571428571428571,n/a,llama-2-70b-chat,1261.6267204284668
+Sentence NLI,earliest signs and symptoms of pregnancy,False,False,0.25,n/a,gpt-4-0613,726.9792556762695
+Sentence NLI,earliest signs and symptoms of pregnancy,False,True,1.0,n/a,gpt-3.5-turbo-0613,180.05776405334473
+Sentence NLI,earliest signs and symptoms of pregnancy,False,True,1.0,n/a,mistral-7B-instruct,365.0321960449219
+Sentence NLI,earliest signs and symptoms of pregnancy,True,True,1.0,n/a,llama-2-7b-chat,381.74962997436523
+Sentence NLI,earliest signs and symptoms of pregnancy,False,True,1.0,n/a,llama-2-13b-chat,1438.8651847839355
+Sentence NLI,earliest signs and symptoms of pregnancy,True,True,0.5,n/a,llama-2-70b-chat,382.2517395019531
+Sentence NLI,what is severe osteoporosis,False,True,1.0,n/a,gpt-4-0613,823.0025768280029
+Sentence NLI,what is severe osteoporosis,False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,816.7977333068848
+Sentence NLI,what is severe osteoporosis,False,True,0.5,n/a,mistral-7B-instruct,559.455156326294
+Sentence NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-7b-chat,1097.3544120788574
+Sentence NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-13b-chat,283.7715148925781
+Sentence NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-70b-chat,1090.8150672912598
+Sentence NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,gpt-4-0613,577.350378036499
+Sentence NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,gpt-3.5-turbo-0613,576.4791965484619
+Sentence NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,mistral-7B-instruct,189.53251838684082
+Sentence NLI,difference between an adverb clause and an adjective clause,True,True,1.0,n/a,llama-2-7b-chat,1146.0602283477783
+Sentence NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,llama-2-13b-chat,1749.410629272461
+Sentence NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,llama-2-70b-chat,590.8024311065674
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.125,n/a,gpt-4-0613,2382.97176361084
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,gpt-3.5-turbo-0613,889.6591663360596
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,mistral-7B-instruct,3267.077684402466
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.21052631578947367,n/a,llama-2-7b-chat,5627.029895782471
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.058823529411764705,n/a,llama-2-13b-chat,5027.147054672241
+Sentence NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,llama-2-70b-chat,3256.866693496704
+Sentence NLI,what is the proper way to fertilize your grass,False,True,0.6,n/a,gpt-4-0613,1897.4933624267578
+Sentence NLI,what is the proper way to fertilize your grass,False,True,0.9333333333333333,n/a,gpt-3.5-turbo-0613,2850.811004638672
+Sentence NLI,what is the proper way to fertilize your grass,False,True,0.8,n/a,mistral-7B-instruct,954.6782970428467
+Sentence NLI,what is the proper way to fertilize your grass,True,True,0.9,n/a,llama-2-7b-chat,1910.249948501587
+Sentence NLI,what is the proper way to fertilize your grass,True,True,0.9333333333333333,n/a,llama-2-13b-chat,2852.4131774902344
+Sentence NLI,what is the proper way to fertilize your grass,False,True,0.6666666666666666,n/a,llama-2-70b-chat,1141.5345668792725
+Sentence NLI,what are examples of potential and kinetic energy?,False,True,0.3333333333333333,n/a,gpt-4-0613,578.5822868347168
+Sentence NLI,what are examples of potential and kinetic energy?,True,True,0.5,n/a,gpt-3.5-turbo-0613,377.8233528137207
+Sentence NLI,what are examples of potential and kinetic energy?,False,True,1.0,n/a,mistral-7B-instruct,395.0316905975342
+Sentence NLI,what are examples of potential and kinetic energy?,True,True,1.0,n/a,llama-2-7b-chat,1524.4410037994385
+Sentence NLI,what are examples of potential and kinetic energy?,True,True,1.0,n/a,llama-2-13b-chat,1339.4718170166016
+Sentence NLI,what are examples of potential and kinetic energy?,True,True,1.0,n/a,llama-2-70b-chat,448.5013484954834
+Sentence NLI,how to make hot water heater circulate,False,True,0.6666666666666666,n/a,gpt-4-0613,1140.899419784546
+Sentence NLI,how to make hot water heater circulate,False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,574.1896629333496
+Sentence NLI,how to make hot water heater circulate,False,True,0.75,n/a,mistral-7B-instruct,766.9577598571777
+Sentence NLI,how to make hot water heater circulate,False,True,1.0,n/a,llama-2-7b-chat,1337.4743461608887
+Sentence NLI,how to make hot water heater circulate,False,True,1.0,n/a,llama-2-13b-chat,1344.7704315185547
+Sentence NLI,how to make hot water heater circulate,False,True,1.0,n/a,llama-2-70b-chat,585.913896560669
+Sentence NLI,what causes watermelons to explode,False,True,0.6666666666666666,n/a,gpt-4-0613,568.3019161224365
+Sentence NLI,what causes watermelons to explode,False,True,1.0,n/a,gpt-3.5-turbo-0613,191.93005561828613
+Sentence NLI,what causes watermelons to explode,False,True,1.0,n/a,mistral-7B-instruct,179.40735816955566
+Sentence NLI,what causes watermelons to explode,False,True,1.0,n/a,llama-2-7b-chat,763.2369995117188
+Sentence NLI,what causes watermelons to explode,False,True,1.0,n/a,llama-2-13b-chat,569.3795680999756
+Sentence NLI,what causes watermelons to explode,False,True,0.6666666666666666,n/a,llama-2-70b-chat,572.0438957214355
+Sentence NLI,avg cost to install a second floor in a house,False,True,0.5,n/a,gpt-4-0613,567.7785873413086
+Sentence NLI,avg cost to install a second floor in a house,False,True,1.0,n/a,gpt-3.5-turbo-0613,280.9464931488037
+Sentence NLI,avg cost to install a second floor in a house,False,True,1.0,n/a,mistral-7B-instruct,264.10508155822754
+Sentence NLI,avg cost to install a second floor in a house,True,True,1.0,n/a,llama-2-7b-chat,2254.5762062072754
+Sentence NLI,avg cost to install a second floor in a house,True,True,1.0,n/a,llama-2-13b-chat,818.4361457824707
+Sentence NLI,avg cost to install a second floor in a house,False,True,1.0,n/a,llama-2-70b-chat,1129.7919750213623
+Sentence NLI,how can i check taxes were filed,False,False,0.0,n/a,gpt-4-0613,1299.7157573699951
+Sentence NLI,how can i check taxes were filed,False,False,0.0,n/a,gpt-3.5-turbo-0613,1038.1848812103271
+Sentence NLI,how can i check taxes were filed,False,False,0.14285714285714285,n/a,mistral-7B-instruct,1822.4718570709229
+Sentence NLI,how can i check taxes were filed,False,True,0.36363636363636365,n/a,llama-2-7b-chat,2880.145788192749
+Sentence NLI,how can i check taxes were filed,True,False,0.21428571428571427,n/a,llama-2-13b-chat,3640.3324604034424
+Sentence NLI,how can i check taxes were filed,False,False,0.1,n/a,llama-2-70b-chat,2596.0171222686768
+Sentence NLI,what is the effect of carbon footprint,False,True,1.0,n/a,gpt-4-0613,904.6707153320312
+Sentence NLI,what is the effect of carbon footprint,True,True,1.0,n/a,gpt-3.5-turbo-0613,875.3726482391357
+Sentence NLI,what is the effect of carbon footprint,False,True,0.6666666666666666,n/a,mistral-7B-instruct,678.447961807251
+Sentence NLI,what is the effect of carbon footprint,True,True,1.0,n/a,llama-2-7b-chat,923.1305122375488
+Sentence NLI,what is the effect of carbon footprint,False,True,1.0,n/a,llama-2-13b-chat,901.6566276550293
+Sentence NLI,what is the effect of carbon footprint,True,True,1.0,n/a,llama-2-70b-chat,689.1710758209229
+Sentence NLI,how well do patterned rollers work,False,True,0.6666666666666666,n/a,gpt-4-0613,676.9180297851562
+Sentence NLI,how well do patterned rollers work,True,True,1.0,n/a,gpt-3.5-turbo-0613,904.4480323791504
+Sentence NLI,how well do patterned rollers work,True,True,1.0,n/a,mistral-7B-instruct,1356.8401336669922
+Sentence NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-7b-chat,1578.808307647705
+Sentence NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-13b-chat,2267.841339111328
+Sentence NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-70b-chat,908.4091186523438
+Sentence NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,gpt-4-0613,870.0699806213379
+Sentence NLI,how to boil potatoes for easy peeling,False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,665.7655239105225
+Sentence NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,mistral-7B-instruct,2555.283784866333
+Sentence NLI,how to boil potatoes for easy peeling,False,True,0.8181818181818182,n/a,llama-2-7b-chat,2374.2318153381348
+Sentence NLI,how to boil potatoes for easy peeling,False,True,0.875,n/a,llama-2-13b-chat,1725.2461910247803
+Sentence NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,llama-2-70b-chat,2774.9953269958496
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,gpt-4-0613,1917.987585067749
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,gpt-3.5-turbo-0613,1128.5061836242676
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,mistral-7B-instruct,258.2588195800781
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-7b-chat,1945.5797672271729
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-13b-chat,3258.6541175842285
+Sentence NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-70b-chat,2466.139078140259
+Sentence NLI,how to make ribs,False,True,0.8181818181818182,n/a,gpt-4-0613,2338.9952182769775
+Sentence NLI,how to make ribs,False,True,0.8571428571428571,n/a,gpt-3.5-turbo-0613,1487.8816604614258
+Sentence NLI,how to make ribs,True,True,0.9333333333333333,n/a,mistral-7B-instruct,3185.225248336792
+Sentence NLI,how to make ribs,False,True,0.9615384615384616,n/a,llama-2-7b-chat,5519.967079162598
+Sentence NLI,how to make ribs,False,True,1.0,n/a,llama-2-13b-chat,285.4304313659668
+Sentence NLI,how to make ribs,True,True,0.8571428571428571,n/a,llama-2-70b-chat,2995.0740337371826
+Sentence NLI,when you have a bowel movement do you lose weight,False,True,0.75,n/a,gpt-4-0613,1035.1743698120117
+Sentence NLI,when you have a bowel movement do you lose weight,False,True,1.0,n/a,gpt-3.5-turbo-0613,519.4222927093506
+Sentence NLI,when you have a bowel movement do you lose weight,True,True,0.6666666666666666,n/a,mistral-7B-instruct,773.6225128173828
+Sentence NLI,when you have a bowel movement do you lose weight,True,True,1.0,n/a,llama-2-7b-chat,1555.5860996246338
+Sentence NLI,when you have a bowel movement do you lose weight,False,True,0.5,n/a,llama-2-13b-chat,1042.3007011413574
+Sentence NLI,when you have a bowel movement do you lose weight,False,True,0.75,n/a,llama-2-70b-chat,1042.107343673706
+Sentence NLI,"what political, economic and social effects have on the united states",False,True,0.8571428571428571,n/a,gpt-4-0613,1344.209909439087
+Sentence NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,gpt-3.5-turbo-0613,598.4771251678467
+Sentence NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,mistral-7B-instruct,771.7609405517578
+Sentence NLI,"what political, economic and social effects have on the united states",True,True,1.0,n/a,llama-2-7b-chat,284.1305732727051
+Sentence NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,llama-2-13b-chat,1729.2118072509766
+Sentence NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,llama-2-70b-chat,2894.357442855835
+Sentence NLI,what is company goodwill and why important,False,False,0.0,n/a,gpt-4-0613,762.0983123779297
+Sentence NLI,what is company goodwill and why important,False,False,0.0,n/a,gpt-3.5-turbo-0613,761.2676620483398
+Sentence NLI,what is company goodwill and why important,False,True,0.3333333333333333,n/a,mistral-7B-instruct,575.6771564483643
+Sentence NLI,what is company goodwill and why important,False,True,0.42857142857142855,n/a,llama-2-7b-chat,1335.6938362121582
+Sentence NLI,what is company goodwill and why important,False,True,0.6,n/a,llama-2-13b-chat,957.822322845459
+Sentence NLI,what is company goodwill and why important,False,True,0.75,n/a,llama-2-70b-chat,770.24245262146
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,n/a,gpt-4-0613,546.6012954711914
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.5,n/a,gpt-3.5-turbo-0613,381.35361671447754
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.6666666666666666,n/a,mistral-7B-instruct,554.6755790710449
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,True,True,0.3333333333333333,n/a,llama-2-7b-chat,1099.7092723846436
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.3333333333333333,n/a,llama-2-13b-chat,569.0829753875732
+Sentence NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.3333333333333333,n/a,llama-2-70b-chat,558.9425563812256
+Sentence NLI,how to get antique effect on wood using normal paint,False,True,1.0,n/a,gpt-4-0613,2052.424192428589
+Sentence NLI,how to get antique effect on wood using normal paint,False,True,0.75,n/a,gpt-3.5-turbo-0613,1183.9525699615479
+Sentence NLI,how to get antique effect on wood using normal paint,True,True,0.9473684210526315,n/a,mistral-7B-instruct,5507.928848266602
+Sentence NLI,how to get antique effect on wood using normal paint,False,True,1.0,n/a,llama-2-7b-chat,4684.287548065186
+Sentence NLI,how to get antique effect on wood using normal paint,True,True,1.0,n/a,llama-2-13b-chat,4371.265411376953
+Sentence NLI,how to get antique effect on wood using normal paint,False,True,1.0,n/a,llama-2-70b-chat,3765.2392387390137
+Sentence NLI,what is the difference between a rock and a stone,False,False,0.25,n/a,gpt-4-0613,1112.0319366455078
+Sentence NLI,what is the difference between a rock and a stone,False,True,1.0,n/a,gpt-3.5-turbo-0613,1416.0261154174805
+Sentence NLI,what is the difference between a rock and a stone,True,True,1.0,n/a,mistral-7B-instruct,1134.962797164917
+Sentence NLI,what is the difference between a rock and a stone,False,True,0.75,n/a,llama-2-7b-chat,2285.273551940918
+Sentence NLI,what is the difference between a rock and a stone,False,True,0.6666666666666666,n/a,llama-2-13b-chat,1715.3894901275635
+Sentence NLI,what is the difference between a rock and a stone,False,True,0.8,n/a,llama-2-70b-chat,1425.4815578460693
+Sentence NLI,what food contains gluten,False,True,1.0,n/a,gpt-4-0613,450.33931732177734
+Sentence NLI,what food contains gluten,False,True,1.0,n/a,gpt-3.5-turbo-0613,253.88431549072266
+Sentence NLI,what food contains gluten,False,False,0.0,n/a,mistral-7B-instruct,223.5422134399414
+Sentence NLI,what food contains gluten,True,True,1.0,n/a,llama-2-7b-chat,1456.2890529632568
+Sentence NLI,what food contains gluten,False,True,1.0,n/a,llama-2-13b-chat,2157.9856872558594
+Sentence NLI,what food contains gluten,True,True,1.0,n/a,llama-2-70b-chat,643.9297199249268
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,gpt-4-0613,961.4531993865967
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,gpt-3.5-turbo-0613,190.77563285827637
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,mistral-7B-instruct,384.4027519226074
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,llama-2-7b-chat,3054.999828338623
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,llama-2-13b-chat,570.6264972686768
+Sentence NLI,what is dmso used for,False,True,1.0,n/a,llama-2-70b-chat,1920.4440116882324
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,0.8333333333333334,n/a,gpt-4-0613,1223.3307361602783
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,gpt-3.5-turbo-0613,409.684419631958
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,mistral-7B-instruct,2176.6505241394043
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,llama-2-7b-chat,2849.0898609161377
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,llama-2-13b-chat,3639.56356048584
+Sentence NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,llama-2-70b-chat,2814.3107891082764
+Sentence NLI,what is the normal b natriuretic peptide,False,False,0.0,n/a,gpt-4-0613,1087.8663063049316
+Sentence NLI,what is the normal b natriuretic peptide,False,False,0.0,n/a,gpt-3.5-turbo-0613,521.021842956543
+Sentence NLI,what is the normal b natriuretic peptide,False,True,0.5,n/a,mistral-7B-instruct,1043.0881977081299
+Sentence NLI,what is the normal b natriuretic peptide,True,False,0.25,n/a,llama-2-7b-chat,1044.177770614624
+Sentence NLI,what is the normal b natriuretic peptide,True,False,0.14285714285714285,n/a,llama-2-13b-chat,1867.548942565918
+Sentence NLI,what is the normal b natriuretic peptide,True,True,0.4,n/a,llama-2-70b-chat,1328.1381130218506
+Sentence NLI,why should we serve others,False,True,1.0,n/a,gpt-4-0613,1475.4016399383545
+Sentence NLI,why should we serve others,False,True,1.0,n/a,gpt-3.5-turbo-0613,886.7254257202148
+Sentence NLI,why should we serve others,False,True,1.0,n/a,mistral-7B-instruct,886.8567943572998
+Sentence NLI,why should we serve others,False,True,1.0,n/a,llama-2-7b-chat,2366.431713104248
+Sentence NLI,why should we serve others,False,True,1.0,n/a,llama-2-13b-chat,2654.6032428741455
+Sentence NLI,why should we serve others,False,True,1.0,n/a,llama-2-70b-chat,1769.7875499725342
+Sentence NLI,temperature bucharest,False,True,0.5,n/a,gpt-4-0613,784.2941284179688
+Sentence NLI,temperature bucharest,False,True,1.0,n/a,gpt-3.5-turbo-0613,192.71135330200195
+Sentence NLI,temperature bucharest,False,True,1.0,n/a,mistral-7B-instruct,189.56518173217773
+Sentence NLI,temperature bucharest,False,True,1.0,n/a,llama-2-7b-chat,779.7074317932129
+Sentence NLI,temperature bucharest,True,True,1.0,n/a,llama-2-13b-chat,594.8011875152588
+Sentence NLI,temperature bucharest,False,True,1.0,n/a,llama-2-70b-chat,387.97688484191895
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,gpt-4-0613,1432.4064254760742
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,gpt-3.5-turbo-0613,863.532304763794
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,mistral-7B-instruct,863.1134033203125
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-7b-chat,1454.9543857574463
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-13b-chat,2574.148654937744
+Sentence NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-70b-chat,3980.4253578186035
+Sentence NLI,how to make panko crumbs,False,True,0.7142857142857143,n/a,gpt-4-0613,1850.0463962554932
+Sentence NLI,how to make panko crumbs,False,True,1.0,n/a,gpt-3.5-turbo-0613,1060.2130889892578
+Atomic NLI,how do automotive technicians get paid,False,True,0.5,n/a,gpt-4-0613,13523.496389389038
+Atomic NLI,how do automotive technicians get paid,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,3762.631893157959
+Atomic NLI,how do automotive technicians get paid,False,True,1.0,n/a,mistral-7B-instruct,1617.9335117340088
+Atomic NLI,how do automotive technicians get paid,False,True,0.5,n/a,llama-2-7b-chat,7262.176275253296
+Atomic NLI,how do automotive technicians get paid,True,True,0.5714285714285714,n/a,llama-2-13b-chat,6385.0743770599365
+Atomic NLI,how do automotive technicians get paid,False,True,0.5714285714285714,n/a,llama-2-70b-chat,6686.536073684692
+Atomic NLI,what is the difference between tartate and succinate,False,True,0.9375,n/a,gpt-4-0613,10228.254556655884
+Atomic NLI,what is the difference between tartate and succinate,False,True,1.0,n/a,gpt-3.5-turbo-0613,6998.0833530426025
+Atomic NLI,what is the difference between tartate and succinate,False,True,0.8333333333333334,n/a,mistral-7B-instruct,7447.603225708008
+Atomic NLI,what is the difference between tartate and succinate,False,True,1.0,n/a,llama-2-7b-chat,7712.242841720581
+Atomic NLI,what is the difference between tartate and succinate,False,True,0.875,n/a,llama-2-13b-chat,4785.898208618164
+Atomic NLI,what is the difference between tartate and succinate,False,True,0.9,n/a,llama-2-70b-chat,7714.727401733398
+Atomic NLI,wat is dna,False,False,0.26666666666666666,n/a,gpt-4-0613,9550.968647003174
+Atomic NLI,wat is dna,False,False,0.2727272727272727,n/a,gpt-3.5-turbo-0613,7626.768112182617
+Atomic NLI,wat is dna,False,True,0.6,n/a,mistral-7B-instruct,7177.763938903809
+Atomic NLI,wat is dna,False,True,0.7272727272727273,n/a,llama-2-7b-chat,7775.79927444458
+Atomic NLI,wat is dna,False,True,0.4444444444444444,n/a,llama-2-13b-chat,6793.685436248779
+Atomic NLI,wat is dna,False,False,0.2727272727272727,n/a,llama-2-70b-chat,7394.665002822876
+Atomic NLI,how to grill a porterhouse,False,True,0.5,n/a,gpt-4-0613,7269.4432735443115
+Atomic NLI,how to grill a porterhouse,False,True,1.0,n/a,gpt-3.5-turbo-0613,998.0936050415039
+Atomic NLI,how to grill a porterhouse,True,True,0.9,n/a,mistral-7B-instruct,6820.209741592407
+Atomic NLI,how to grill a porterhouse,True,True,0.6,n/a,llama-2-7b-chat,6678.170919418335
+Atomic NLI,how to grill a porterhouse,True,False,0.25,n/a,llama-2-13b-chat,6372.844457626343
+Atomic NLI,how to grill a porterhouse,False,True,0.75,n/a,llama-2-70b-chat,2733.360528945923
+Atomic NLI,magellan of virginia provider,False,True,1.0,n/a,gpt-4-0613,6852.136850357056
+Atomic NLI,magellan of virginia provider,False,True,0.8571428571428571,n/a,gpt-3.5-turbo-0613,5731.564521789551
+Atomic NLI,magellan of virginia provider,False,True,1.0,n/a,mistral-7B-instruct,7631.96587562561
+Atomic NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-7b-chat,7323.925495147705
+Atomic NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-13b-chat,7163.328647613525
+Atomic NLI,magellan of virginia provider,False,True,1.0,n/a,llama-2-70b-chat,4481.2867641448975
+Atomic NLI,how to fix a door that won't lock,False,True,1.0,n/a,gpt-4-0613,9177.996635437012
+Atomic NLI,how to fix a door that won't lock,False,True,0.8888888888888888,n/a,gpt-3.5-turbo-0613,7504.956245422363
+Atomic NLI,how to fix a door that won't lock,False,True,0.8,n/a,mistral-7B-instruct,11453.888177871704
+Atomic NLI,how to fix a door that won't lock,False,True,0.9333333333333333,n/a,llama-2-7b-chat,11415.733337402344
+Atomic NLI,how to fix a door that won't lock,False,True,1.0,n/a,llama-2-13b-chat,6737.940073013306
+Atomic NLI,how to fix a door that won't lock,False,True,1.0,n/a,llama-2-70b-chat,9484.932899475098
+Atomic NLI,how to cook pollock?,False,True,0.4166666666666667,n/a,gpt-4-0613,6807.667970657349
+Atomic NLI,how to cook pollock?,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,6094.944477081299
+Atomic NLI,how to cook pollock?,False,True,0.625,n/a,mistral-7B-instruct,5411.840915679932
+Atomic NLI,how to cook pollock?,False,False,0.1111111111111111,n/a,llama-2-7b-chat,8010.350704193115
+Atomic NLI,how to cook pollock?,False,True,0.3333333333333333,n/a,llama-2-13b-chat,4420.470952987671
+Atomic NLI,how to cook pollock?,False,True,0.75,n/a,llama-2-70b-chat,5377.16817855835
+Atomic NLI,how to get plastic out of clothes dryer,False,True,0.9230769230769231,n/a,gpt-4-0613,10412.882328033447
+Atomic NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,gpt-3.5-turbo-0613,6723.075151443481
+Atomic NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,mistral-7B-instruct,10738.434553146362
+Atomic NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-7b-chat,6056.217193603516
+Atomic NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-13b-chat,8728.92951965332
+Atomic NLI,how to get plastic out of clothes dryer,False,True,1.0,n/a,llama-2-70b-chat,8127.278089523315
+Atomic NLI,how to fold a quilt,False,True,0.8888888888888888,n/a,gpt-4-0613,5601.280212402344
+Atomic NLI,how to fold a quilt,False,True,1.0,n/a,gpt-3.5-turbo-0613,3700.9360790252686
+Atomic NLI,how to fold a quilt,False,True,0.8,n/a,mistral-7B-instruct,5105.430841445923
+Atomic NLI,how to fold a quilt,True,True,0.4,n/a,llama-2-7b-chat,8457.445621490479
+Atomic NLI,how to fold a quilt,False,True,0.8571428571428571,n/a,llama-2-13b-chat,6443.856000900269
+Atomic NLI,how to fold a quilt,False,True,1.0,n/a,llama-2-70b-chat,3882.8203678131104
+Atomic NLI,benefits of a water pick,False,True,0.8181818181818182,n/a,gpt-4-0613,8137.359619140625
+Atomic NLI,benefits of a water pick,False,True,1.0,n/a,gpt-3.5-turbo-0613,4543.465614318848
+Atomic NLI,benefits of a water pick,False,True,1.0,n/a,mistral-7B-instruct,3109.9183559417725
+Atomic NLI,benefits of a water pick,False,True,0.5,n/a,llama-2-7b-chat,3656.1965942382812
+Atomic NLI,benefits of a water pick,False,True,1.0,n/a,llama-2-13b-chat,3417.9677963256836
+Atomic NLI,benefits of a water pick,True,True,1.0,n/a,llama-2-70b-chat,3189.08953666687
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.0,n/a,gpt-4-0613,6497.091293334961
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.2,n/a,gpt-3.5-turbo-0613,5034.726142883301
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.25,n/a,mistral-7B-instruct,4025.4406929016113
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.0,n/a,llama-2-7b-chat,8350.472688674927
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.25,n/a,llama-2-13b-chat,7109.979867935181
+Atomic NLI,how can i keep birds from building a nest on my porch,False,False,0.0,n/a,llama-2-70b-chat,2816.664218902588
+Atomic NLI,set default browser to windows,False,True,0.7,n/a,gpt-4-0613,7288.0260944366455
+Atomic NLI,set default browser to windows,False,False,0.0,n/a,gpt-3.5-turbo-0613,1416.5880680084229
+Atomic NLI,set default browser to windows,True,True,0.875,n/a,mistral-7B-instruct,7313.992261886597
+Atomic NLI,set default browser to windows,True,True,0.95,n/a,llama-2-7b-chat,15302.485466003418
+Atomic NLI,set default browser to windows,True,True,0.75,n/a,llama-2-13b-chat,9302.81925201416
+Atomic NLI,set default browser to windows,False,True,0.8333333333333334,n/a,llama-2-70b-chat,9085.057497024536
+Atomic NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,gpt-4-0613,2570.0631141662598
+Atomic NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,gpt-3.5-turbo-0613,2580.9943675994873
+Atomic NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,mistral-7B-instruct,3316.986322402954
+Atomic NLI,what is the proper way to dispose of a worn usa flag,True,False,0.16666666666666666,n/a,llama-2-7b-chat,3733.092784881592
+Atomic NLI,what is the proper way to dispose of a worn usa flag,False,False,0.25,n/a,llama-2-13b-chat,3504.0457248687744
+Atomic NLI,what is the proper way to dispose of a worn usa flag,False,False,0.0,n/a,llama-2-70b-chat,2410.374879837036
+Atomic NLI,how to tell if your male coworker is flirting with you,False,False,0.0,n/a,gpt-4-0613,4900.842189788818
+Atomic NLI,how to tell if your male coworker is flirting with you,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,5890.2435302734375
+Atomic NLI,how to tell if your male coworker is flirting with you,False,True,1.0,n/a,mistral-7B-instruct,1319.1642761230469
+Atomic NLI,how to tell if your male coworker is flirting with you,False,True,0.5714285714285714,n/a,llama-2-7b-chat,5151.857852935791
+Atomic NLI,how to tell if your male coworker is flirting with you,False,True,0.6,n/a,llama-2-13b-chat,9207.642316818237
+Atomic NLI,how to tell if your male coworker is flirting with you,False,True,0.7,n/a,llama-2-70b-chat,9340.321063995361
+Atomic NLI,how to cook brats,False,True,1.0,n/a,gpt-4-0613,7035.364151000977
+Atomic NLI,how to cook brats,False,True,1.0,n/a,gpt-3.5-turbo-0613,9128.275632858276
+Atomic NLI,how to cook brats,False,True,1.0,n/a,mistral-7B-instruct,7660.984754562378
+Atomic NLI,how to cook brats,True,True,0.9090909090909091,n/a,llama-2-7b-chat,7651.547908782959
+Atomic NLI,how to cook brats,False,True,1.0,n/a,llama-2-13b-chat,11007.587909698486
+Atomic NLI,how to cook brats,False,True,1.0,n/a,llama-2-70b-chat,8273.451805114746
+Atomic NLI,symptoms and causes of ibs,False,False,0.0,n/a,gpt-4-0613,15434.030532836914
+Atomic NLI,symptoms and causes of ibs,False,False,0.0,n/a,gpt-3.5-turbo-0613,13118.779420852661
+Atomic NLI,symptoms and causes of ibs,False,False,0.0,n/a,mistral-7B-instruct,7934.6418380737305
+Atomic NLI,symptoms and causes of ibs,True,False,0.07692307692307693,n/a,llama-2-7b-chat,9514.951705932617
+Atomic NLI,symptoms and causes of ibs,False,False,0.0,n/a,llama-2-13b-chat,10081.109046936035
+Atomic NLI,symptoms and causes of ibs,False,False,0.0,n/a,llama-2-70b-chat,12441.538572311401
+Atomic NLI,how to prepare blood slide,False,True,1.0,n/a,gpt-4-0613,9762.166500091553
+Atomic NLI,how to prepare blood slide,False,True,1.0,n/a,gpt-3.5-turbo-0613,5114.376544952393
+Atomic NLI,how to prepare blood slide,False,True,1.0,n/a,mistral-7B-instruct,5138.7505531311035
+Atomic NLI,how to prepare blood slide,False,True,0.7272727272727273,n/a,llama-2-7b-chat,6719.687938690186
+Atomic NLI,how to prepare blood slide,False,True,0.9166666666666666,n/a,llama-2-13b-chat,7786.956787109375
+Atomic NLI,how to prepare blood slide,False,True,0.9090909090909091,n/a,llama-2-70b-chat,6007.841110229492
+Atomic NLI,what is the difference between essential and nonessential amino acids,False,True,0.5,n/a,gpt-4-0613,6636.541128158569
+Atomic NLI,what is the difference between essential and nonessential amino acids,False,True,0.5,n/a,gpt-3.5-turbo-0613,5641.509771347046
+Atomic NLI,what is the difference between essential and nonessential amino acids,False,False,0.25,n/a,mistral-7B-instruct,5436.684846878052
+Atomic NLI,what is the difference between essential and nonessential amino acids,False,True,0.5,n/a,llama-2-7b-chat,9240.762948989868
+Atomic NLI,what is the difference between essential and nonessential amino acids,False,True,0.375,n/a,llama-2-13b-chat,3459.907293319702
+Atomic NLI,what is the difference between essential and nonessential amino acids,True,True,0.6923076923076923,n/a,llama-2-70b-chat,8131.495714187622
+Atomic NLI,typical weather in indiana,False,False,0.0,n/a,gpt-4-0613,4534.279584884644
+Atomic NLI,typical weather in indiana,False,False,0.2,n/a,gpt-3.5-turbo-0613,2921.956777572632
+Atomic NLI,typical weather in indiana,True,False,0.125,n/a,mistral-7B-instruct,4050.2116680145264
+Atomic NLI,typical weather in indiana,True,False,0.2,n/a,llama-2-7b-chat,5492.214202880859
+Atomic NLI,typical weather in indiana,True,True,0.7058823529411765,n/a,llama-2-13b-chat,8560.391187667847
+Atomic NLI,typical weather in indiana,True,False,0.18181818181818182,n/a,llama-2-70b-chat,6225.357532501221
+Atomic NLI,how to sync audiobook from iphone to itunes,False,True,0.7777777777777778,n/a,gpt-4-0613,5038.648366928101
+Atomic NLI,how to sync audiobook from iphone to itunes,False,True,0.5,n/a,gpt-3.5-turbo-0613,5872.194290161133
+Atomic NLI,how to sync audiobook from iphone to itunes,False,True,0.7142857142857143,n/a,mistral-7B-instruct,4440.987825393677
+Atomic NLI,how to sync audiobook from iphone to itunes,True,True,0.7222222222222222,n/a,llama-2-7b-chat,8583.648443222046
+Atomic NLI,how to sync audiobook from iphone to itunes,False,True,0.5555555555555556,n/a,llama-2-13b-chat,12721.154689788818
+Atomic NLI,how to sync audiobook from iphone to itunes,False,True,0.8461538461538461,n/a,llama-2-70b-chat,12952.10599899292
+Atomic NLI,how the body systems work together,False,True,0.6666666666666666,n/a,gpt-4-0613,8367.249011993408
+Atomic NLI,how the body systems work together,False,True,0.7058823529411765,n/a,gpt-3.5-turbo-0613,8221.763849258423
+Atomic NLI,how the body systems work together,True,True,0.6666666666666666,n/a,mistral-7B-instruct,3553.788423538208
+Atomic NLI,how the body systems work together,False,True,0.7727272727272727,n/a,llama-2-7b-chat,9299.561977386475
+Atomic NLI,how the body systems work together,False,True,0.5,n/a,llama-2-13b-chat,6582.321643829346
+Atomic NLI,how the body systems work together,True,True,0.7333333333333333,n/a,llama-2-70b-chat,6200.140714645386
+Atomic NLI,what is the difference between the leeward and windward islands?,False,True,0.5,n/a,gpt-4-0613,3945.0461864471436
+Atomic NLI,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,n/a,gpt-3.5-turbo-0613,3465.2023315429688
+Atomic NLI,what is the difference between the leeward and windward islands?,False,False,0.2857142857142857,n/a,mistral-7B-instruct,3582.4389457702637
+Atomic NLI,what is the difference between the leeward and windward islands?,False,True,0.8888888888888888,n/a,llama-2-7b-chat,4776.172637939453
+Atomic NLI,what is the difference between the leeward and windward islands?,False,True,0.8333333333333334,n/a,llama-2-13b-chat,4135.3113651275635
+Atomic NLI,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,n/a,llama-2-70b-chat,3566.671848297119
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,gpt-4-0613,4646.894454956055
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,gpt-3.5-turbo-0613,3938.971757888794
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,mistral-7B-instruct,3481.5990924835205
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-7b-chat,4218.4929847717285
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-13b-chat,3954.124927520752
+Atomic NLI,how are water shares transferred,False,True,1.0,n/a,llama-2-70b-chat,3718.019723892212
+Atomic NLI,teresa name meaning,False,False,0.0,n/a,gpt-4-0613,6415.57502746582
+Atomic NLI,teresa name meaning,False,False,0.0,n/a,gpt-3.5-turbo-0613,5377.420902252197
+Atomic NLI,teresa name meaning,True,False,0.1,n/a,mistral-7B-instruct,5201.9171714782715
+Atomic NLI,teresa name meaning,False,False,0.0,n/a,llama-2-7b-chat,2842.1406745910645
+Atomic NLI,teresa name meaning,False,False,0.0,n/a,llama-2-13b-chat,3982.6700687408447
+Atomic NLI,teresa name meaning,False,False,0.0,n/a,llama-2-70b-chat,5593.751668930054
+Atomic NLI,building a lean-to shed,False,False,0.07142857142857142,n/a,gpt-4-0613,8240.102052688599
+Atomic NLI,building a lean-to shed,False,False,0.0,n/a,gpt-3.5-turbo-0613,5150.543689727783
+Atomic NLI,building a lean-to shed,False,False,0.07142857142857142,n/a,mistral-7B-instruct,8250.6422996521
+Atomic NLI,building a lean-to shed,False,True,0.3333333333333333,n/a,llama-2-7b-chat,4580.334663391113
+Atomic NLI,building a lean-to shed,False,False,0.0,n/a,llama-2-13b-chat,6576.534986495972
+Atomic NLI,building a lean-to shed,False,True,1.0,n/a,llama-2-70b-chat,1424.15452003479
+Atomic NLI,difference between vietnam and india,False,True,0.9166666666666666,n/a,gpt-4-0613,6523.914337158203
+Atomic NLI,difference between vietnam and india,False,True,0.8333333333333334,n/a,gpt-3.5-turbo-0613,3260.0061893463135
+Atomic NLI,difference between vietnam and india,True,True,1.0,n/a,mistral-7B-instruct,3423.4161376953125
+Atomic NLI,difference between vietnam and india,True,True,0.9090909090909091,n/a,llama-2-7b-chat,5758.727312088013
+Atomic NLI,difference between vietnam and india,True,True,0.875,n/a,llama-2-13b-chat,5135.709762573242
+Atomic NLI,difference between vietnam and india,True,True,1.0,n/a,llama-2-70b-chat,5029.682159423828
+Atomic NLI,how to roast individual garlic cloves,False,True,1.0,n/a,gpt-4-0613,7732.433319091797
+Atomic NLI,how to roast individual garlic cloves,False,True,1.0,n/a,gpt-3.5-turbo-0613,5906.259298324585
+Atomic NLI,how to roast individual garlic cloves,False,True,1.0,n/a,mistral-7B-instruct,7754.755258560181
+Atomic NLI,how to roast individual garlic cloves,False,True,0.7777777777777778,n/a,llama-2-7b-chat,5114.789962768555
+Atomic NLI,how to roast individual garlic cloves,False,True,0.9090909090909091,n/a,llama-2-13b-chat,7246.004819869995
+Atomic NLI,how to roast individual garlic cloves,False,True,0.9285714285714286,n/a,llama-2-70b-chat,8543.60318183899
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,False,True,0.75,n/a,gpt-4-0613,4235.665082931519
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,False,True,0.75,n/a,gpt-3.5-turbo-0613,3012.7251148223877
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,False,True,0.6666666666666666,n/a,mistral-7B-instruct,3530.4739475250244
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,True,True,1.0,n/a,llama-2-7b-chat,4906.008243560791
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,False,True,1.0,n/a,llama-2-13b-chat,4329.097270965576
+Atomic NLI,what is the treatment when asset is discarded as per income tax act,False,True,1.0,n/a,llama-2-70b-chat,5101.507902145386
+Atomic NLI,how to sew a zipper gusset,False,True,0.9411764705882353,n/a,gpt-4-0613,10395.264148712158
+Atomic NLI,how to sew a zipper gusset,False,True,1.0,n/a,gpt-3.5-turbo-0613,1147.1893787384033
+Atomic NLI,how to sew a zipper gusset,True,True,0.9230769230769231,n/a,mistral-7B-instruct,14159.041404724121
+Atomic NLI,how to sew a zipper gusset,False,True,0.8461538461538461,n/a,llama-2-7b-chat,8978.1813621521
+Atomic NLI,how to sew a zipper gusset,False,True,0.9230769230769231,n/a,llama-2-13b-chat,10319.729089736938
+Atomic NLI,how to sew a zipper gusset,False,True,1.0,n/a,llama-2-70b-chat,8869.904041290283
+Atomic NLI,how to bake hard boiled egg,False,True,1.0,n/a,gpt-4-0613,6308.8624477386475
+Atomic NLI,how to bake hard boiled egg,False,True,1.0,n/a,gpt-3.5-turbo-0613,3881.556987762451
+Atomic NLI,how to bake hard boiled egg,True,True,0.9285714285714286,n/a,mistral-7B-instruct,7478.445053100586
+Atomic NLI,how to bake hard boiled egg,True,True,1.0,n/a,llama-2-7b-chat,4194.06795501709
+Atomic NLI,how to bake hard boiled egg,False,True,1.0,n/a,llama-2-13b-chat,5748.990535736084
+Atomic NLI,how to bake hard boiled egg,False,True,1.0,n/a,llama-2-70b-chat,2028.108835220337
+Atomic NLI,what is the drawer for on bottom of oven stove,False,True,0.5,n/a,gpt-4-0613,3339.5700454711914
+Atomic NLI,what is the drawer for on bottom of oven stove,False,True,0.5,n/a,gpt-3.5-turbo-0613,1566.3533210754395
+Atomic NLI,what is the drawer for on bottom of oven stove,False,True,0.5,n/a,mistral-7B-instruct,2762.5739574432373
+Atomic NLI,what is the drawer for on bottom of oven stove,False,True,0.8,n/a,llama-2-7b-chat,3231.8241596221924
+Atomic NLI,what is the drawer for on bottom of oven stove,False,False,0.0,n/a,llama-2-13b-chat,1648.6899852752686
+Atomic NLI,what is the drawer for on bottom of oven stove,True,True,0.5,n/a,llama-2-70b-chat,2073.9471912384033
+Atomic NLI,how to factory reset a htc one vx,False,False,0.0,n/a,gpt-4-0613,7060.398578643799
+Atomic NLI,how to factory reset a htc one vx,False,False,0.0,n/a,gpt-3.5-turbo-0613,3330.8799266815186
+Atomic NLI,how to factory reset a htc one vx,False,True,0.4,n/a,mistral-7B-instruct,4238.303184509277
+Atomic NLI,how to factory reset a htc one vx,False,False,0.0,n/a,llama-2-7b-chat,5495.802640914917
+Atomic NLI,how to factory reset a htc one vx,True,True,0.3076923076923077,n/a,llama-2-13b-chat,9318.788290023804
+Atomic NLI,how to factory reset a htc one vx,False,False,0.1,n/a,llama-2-70b-chat,5607.025146484375
+Atomic NLI,what is psa levels mean,False,True,0.7272727272727273,n/a,gpt-4-0613,6368.229627609253
+Atomic NLI,what is psa levels mean,False,True,0.5,n/a,gpt-3.5-turbo-0613,3011.4123821258545
+Atomic NLI,what is psa levels mean,True,True,0.9090909090909091,n/a,mistral-7B-instruct,8072.165727615356
+Atomic NLI,what is psa levels mean,False,True,0.6428571428571429,n/a,llama-2-7b-chat,9730.111598968506
+Atomic NLI,what is psa levels mean,False,True,0.8,n/a,llama-2-13b-chat,4259.20844078064
+Atomic NLI,what is psa levels mean,False,True,0.6363636363636364,n/a,llama-2-70b-chat,7221.579790115356
+Atomic NLI,show me how can i make gragh for my research,False,True,0.8,n/a,gpt-4-0613,6665.041923522949
+Atomic NLI,show me how can i make gragh for my research,True,True,0.8571428571428571,n/a,gpt-3.5-turbo-0613,9498.61478805542
+Atomic NLI,show me how can i make gragh for my research,False,True,0.7,n/a,mistral-7B-instruct,6728.172302246094
+Atomic NLI,show me how can i make gragh for my research,True,True,0.9230769230769231,n/a,llama-2-7b-chat,8533.955812454224
+Atomic NLI,show me how can i make gragh for my research,True,True,1.0,n/a,llama-2-13b-chat,12077.68726348877
+Atomic NLI,show me how can i make gragh for my research,False,True,0.8666666666666667,n/a,llama-2-70b-chat,8804.46457862854
+Atomic NLI,how to soften sugar,False,True,0.7777777777777778,n/a,gpt-4-0613,6479.125499725342
+Atomic NLI,how to soften sugar,False,False,0.16666666666666666,n/a,gpt-3.5-turbo-0613,3759.72843170166
+Atomic NLI,how to soften sugar,False,True,0.6666666666666666,n/a,mistral-7B-instruct,7017.908811569214
+Atomic NLI,how to soften sugar,False,True,0.7,n/a,llama-2-7b-chat,6504.871368408203
+Atomic NLI,how to soften sugar,False,False,0.3,n/a,llama-2-13b-chat,7060.037612915039
+Atomic NLI,how to soften sugar,False,False,0.2,n/a,llama-2-70b-chat,6802.539348602295
+Atomic NLI,how to change the sleep time on my computer,False,True,0.6,n/a,gpt-4-0613,2807.746171951294
+Atomic NLI,how to change the sleep time on my computer,False,True,1.0,n/a,gpt-3.5-turbo-0613,998.1119632720947
+Atomic NLI,how to change the sleep time on my computer,True,True,0.6153846153846154,n/a,mistral-7B-instruct,9016.077280044556
+Atomic NLI,how to change the sleep time on my computer,True,False,0.23529411764705882,n/a,llama-2-7b-chat,11599.60412979126
+Atomic NLI,how to change the sleep time on my computer,False,True,0.6,n/a,llama-2-13b-chat,6546.620607376099
+Atomic NLI,how to change the sleep time on my computer,False,False,0.125,n/a,llama-2-70b-chat,4307.015180587769
+Atomic NLI,psychological effects of hugging,False,False,0.2,n/a,gpt-4-0613,4022.237777709961
+Atomic NLI,psychological effects of hugging,False,False,0.125,n/a,gpt-3.5-turbo-0613,3888.740062713623
+Atomic NLI,psychological effects of hugging,False,False,0.18181818181818182,n/a,mistral-7B-instruct,5669.395446777344
+Atomic NLI,psychological effects of hugging,True,True,0.8,n/a,llama-2-7b-chat,2508.1663131713867
+Atomic NLI,psychological effects of hugging,True,True,0.7777777777777778,n/a,llama-2-13b-chat,4329.706430435181
+Atomic NLI,psychological effects of hugging,True,True,0.6666666666666666,n/a,llama-2-70b-chat,3154.832124710083
+Atomic NLI,how to cook a small prime rib roast in oven,False,False,0.0,n/a,gpt-4-0613,6164.416551589966
+Atomic NLI,how to cook a small prime rib roast in oven,False,False,0.18181818181818182,n/a,gpt-3.5-turbo-0613,7170.388698577881
+Atomic NLI,how to cook a small prime rib roast in oven,True,False,0.1,n/a,mistral-7B-instruct,7348.912477493286
+Atomic NLI,how to cook a small prime rib roast in oven,True,False,0.3,n/a,llama-2-7b-chat,13980.887174606323
+Atomic NLI,how to cook a small prime rib roast in oven,True,False,0.21428571428571427,n/a,llama-2-13b-chat,9735.903024673462
+Atomic NLI,how to cook a small prime rib roast in oven,True,True,0.5294117647058824,n/a,llama-2-70b-chat,12339.245319366455
+Atomic NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,gpt-4-0613,2990.7891750335693
+Atomic NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,gpt-3.5-turbo-0613,2051.292896270752
+Atomic NLI,how long does it take to make chicken tender in crock pot,False,True,0.3333333333333333,n/a,mistral-7B-instruct,2882.6675415039062
+Atomic NLI,how long does it take to make chicken tender in crock pot,False,True,0.3333333333333333,n/a,llama-2-7b-chat,3862.1044158935547
+Atomic NLI,how long does it take to make chicken tender in crock pot,True,False,0.25,n/a,llama-2-13b-chat,2552.7429580688477
+Atomic NLI,how long does it take to make chicken tender in crock pot,False,False,0.0,n/a,llama-2-70b-chat,3136.491298675537
+Atomic NLI,how to attach multiple picture frames together,False,False,0.17647058823529413,n/a,gpt-4-0613,9162.87899017334
+Atomic NLI,how to attach multiple picture frames together,False,False,0.2857142857142857,n/a,gpt-3.5-turbo-0613,4961.963891983032
+Atomic NLI,how to attach multiple picture frames together,False,False,0.25,n/a,mistral-7B-instruct,6740.450620651245
+Atomic NLI,how to attach multiple picture frames together,False,True,0.5625,n/a,llama-2-7b-chat,9992.00963973999
+Atomic NLI,how to attach multiple picture frames together,False,False,0.3,n/a,llama-2-13b-chat,5790.488958358765
+Atomic NLI,how to attach multiple picture frames together,False,True,0.5555555555555556,n/a,llama-2-70b-chat,5615.109443664551
+Atomic NLI,leasing meaning,False,True,1.0,n/a,gpt-4-0613,5101.157903671265
+Atomic NLI,leasing meaning,False,True,1.0,n/a,gpt-3.5-turbo-0613,3044.1219806671143
+Atomic NLI,leasing meaning,True,True,1.0,n/a,mistral-7B-instruct,5219.159364700317
+Atomic NLI,leasing meaning,True,True,1.0,n/a,llama-2-7b-chat,4203.439712524414
+Atomic NLI,leasing meaning,False,True,1.0,n/a,llama-2-13b-chat,4480.432510375977
+Atomic NLI,leasing meaning,True,True,1.0,n/a,llama-2-70b-chat,5763.297319412231
+Atomic NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,gpt-4-0613,11093.745708465576
+Atomic NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,gpt-3.5-turbo-0613,4117.475748062134
+Atomic NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,mistral-7B-instruct,8059.863805770874
+Atomic NLI,what causes necrotizing fasciitis,True,True,1.0,n/a,llama-2-7b-chat,3091.414213180542
+Atomic NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,llama-2-13b-chat,4325.844049453735
+Atomic NLI,what causes necrotizing fasciitis,False,True,1.0,n/a,llama-2-70b-chat,5911.193132400513
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,gpt-4-0613,6404.771089553833
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,gpt-3.5-turbo-0613,5443.581104278564
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,mistral-7B-instruct,4685.646295547485
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,llama-2-7b-chat,7097.898960113525
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,llama-2-13b-chat,7149.507999420166
+Atomic NLI,what is chard vegetable,False,True,1.0,n/a,llama-2-70b-chat,6146.270513534546
+Atomic NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,gpt-4-0613,8365.904569625854
+Atomic NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,gpt-3.5-turbo-0613,4662.328720092773
+Atomic NLI,differences between elements compounds and mixtures,True,False,0.25,n/a,mistral-7B-instruct,6999.454498291016
+Atomic NLI,differences between elements compounds and mixtures,False,False,0.0,n/a,llama-2-7b-chat,4892.184495925903
+Atomic NLI,differences between elements compounds and mixtures,True,False,0.21428571428571427,n/a,llama-2-13b-chat,7646.9104290008545
+Atomic NLI,differences between elements compounds and mixtures,False,True,0.3888888888888889,n/a,llama-2-70b-chat,7768.637418746948
+Atomic NLI,how to wash wine glasses properly,False,True,0.8181818181818182,n/a,gpt-4-0613,7045.440673828125
+Atomic NLI,how to wash wine glasses properly,True,True,1.0,n/a,gpt-3.5-turbo-0613,6955.541133880615
+Atomic NLI,how to wash wine glasses properly,False,True,1.0,n/a,mistral-7B-instruct,6717.621326446533
+Atomic NLI,how to wash wine glasses properly,False,True,0.625,n/a,llama-2-7b-chat,4804.262638092041
+Atomic NLI,how to wash wine glasses properly,True,True,0.9285714285714286,n/a,llama-2-13b-chat,7960.657835006714
+Atomic NLI,how to wash wine glasses properly,True,True,0.9090909090909091,n/a,llama-2-70b-chat,6356.537103652954
+Atomic NLI,how to peel potatoes fast,False,True,1.0,n/a,gpt-4-0613,5692.486763000488
+Atomic NLI,how to peel potatoes fast,False,True,0.8571428571428571,n/a,gpt-3.5-turbo-0613,4885.526895523071
+Atomic NLI,how to peel potatoes fast,True,True,0.9,n/a,mistral-7B-instruct,5702.583312988281
+Atomic NLI,how to peel potatoes fast,False,True,0.75,n/a,llama-2-7b-chat,3333.484411239624
+Atomic NLI,how to peel potatoes fast,False,True,0.6666666666666666,n/a,llama-2-13b-chat,2615.067958831787
+Atomic NLI,how to peel potatoes fast,False,True,1.0,n/a,llama-2-70b-chat,4902.998208999634
+Atomic NLI,how to fix lift valve in toilet,False,True,0.6,n/a,gpt-4-0613,8361.400842666626
+Atomic NLI,how to fix lift valve in toilet,False,True,0.46153846153846156,n/a,gpt-3.5-turbo-0613,7270.479917526245
+Atomic NLI,how to fix lift valve in toilet,False,True,0.5,n/a,mistral-7B-instruct,6188.474893569946
+Atomic NLI,how to fix lift valve in toilet,False,True,0.5555555555555556,n/a,llama-2-7b-chat,5811.3744258880615
+Atomic NLI,how to fix lift valve in toilet,False,True,0.45454545454545453,n/a,llama-2-13b-chat,5535.700798034668
+Atomic NLI,how to fix lift valve in toilet,False,True,0.6,n/a,llama-2-70b-chat,7362.5757694244385
+Atomic NLI,oil stain on concrete driveway,False,True,1.0,n/a,gpt-4-0613,7018.864631652832
+Atomic NLI,oil stain on concrete driveway,False,True,1.0,n/a,gpt-3.5-turbo-0613,7757.575273513794
+Atomic NLI,oil stain on concrete driveway,True,True,1.0,n/a,mistral-7B-instruct,4430.995225906372
+Atomic NLI,oil stain on concrete driveway,False,True,1.0,n/a,llama-2-7b-chat,6602.91600227356
+Atomic NLI,oil stain on concrete driveway,False,True,0.625,n/a,llama-2-13b-chat,6278.887510299683
+Atomic NLI,oil stain on concrete driveway,False,True,1.0,n/a,llama-2-70b-chat,4984.367370605469
+Atomic NLI,average weather sausalito,False,True,0.9,n/a,gpt-4-0613,6060.112237930298
+Atomic NLI,average weather sausalito,False,True,0.875,n/a,gpt-3.5-turbo-0613,4791.882753372192
+Atomic NLI,average weather sausalito,False,True,1.0,n/a,mistral-7B-instruct,4353.631258010864
+Atomic NLI,average weather sausalito,False,True,0.875,n/a,llama-2-7b-chat,4779.940366744995
+Atomic NLI,average weather sausalito,False,True,1.0,n/a,llama-2-13b-chat,4103.903532028198
+Atomic NLI,average weather sausalito,True,True,0.9090909090909091,n/a,llama-2-70b-chat,6816.7173862457275
+Atomic NLI,how do crab traps work,False,True,0.5384615384615384,n/a,gpt-4-0613,8211.404800415039
+Atomic NLI,how do crab traps work,False,True,1.0,n/a,gpt-3.5-turbo-0613,2806.701183319092
+Atomic NLI,how do crab traps work,False,True,0.4444444444444444,n/a,mistral-7B-instruct,5767.064571380615
+Atomic NLI,how do crab traps work,False,True,0.5384615384615384,n/a,llama-2-7b-chat,8360.211610794067
+Atomic NLI,how do crab traps work,False,True,0.8181818181818182,n/a,llama-2-13b-chat,6167.364597320557
+Atomic NLI,how do crab traps work,False,True,0.625,n/a,llama-2-70b-chat,4860.019207000732
+Atomic NLI,difference between feha and ada,False,True,0.5714285714285714,n/a,gpt-4-0613,3980.093002319336
+Atomic NLI,difference between feha and ada,False,True,0.5,n/a,gpt-3.5-turbo-0613,2043.5140132904053
+Atomic NLI,difference between feha and ada,True,True,0.3333333333333333,n/a,mistral-7B-instruct,4274.491786956787
+Atomic NLI,difference between feha and ada,False,True,0.5,n/a,llama-2-7b-chat,3765.6166553497314
+Atomic NLI,difference between feha and ada,False,True,0.6666666666666666,n/a,llama-2-13b-chat,5103.371858596802
+Atomic NLI,difference between feha and ada,False,True,0.8333333333333334,n/a,llama-2-70b-chat,3784.5425605773926
+Atomic NLI,"how to grill pork chops, allrecipes.com",False,True,0.8888888888888888,n/a,gpt-4-0613,4362.518787384033
+Atomic NLI,"how to grill pork chops, allrecipes.com",False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,4277.962207794189
+Atomic NLI,"how to grill pork chops, allrecipes.com",False,True,0.6666666666666666,n/a,mistral-7B-instruct,4526.815176010132
+Atomic NLI,"how to grill pork chops, allrecipes.com",False,True,0.75,n/a,llama-2-7b-chat,3827.7840614318848
+Atomic NLI,"how to grill pork chops, allrecipes.com",True,True,0.75,n/a,llama-2-13b-chat,6494.714975357056
+Atomic NLI,"how to grill pork chops, allrecipes.com",False,True,0.8,n/a,llama-2-70b-chat,4584.904193878174
+Atomic NLI,how to clean dryer vent,False,True,0.75,n/a,gpt-4-0613,6779.113054275513
+Atomic NLI,how to clean dryer vent,False,True,0.9230769230769231,n/a,gpt-3.5-turbo-0613,7295.737028121948
+Atomic NLI,how to clean dryer vent,False,True,1.0,n/a,mistral-7B-instruct,3054.4188022613525
+Atomic NLI,how to clean dryer vent,False,True,0.4,n/a,llama-2-7b-chat,6647.468090057373
+Atomic NLI,how to clean dryer vent,False,True,1.0,n/a,llama-2-13b-chat,5400.761365890503
+Atomic NLI,how to clean dryer vent,False,True,0.875,n/a,llama-2-70b-chat,4681.516885757446
+Atomic NLI,the benefits of msm powder,False,False,0.1111111111111111,n/a,gpt-4-0613,4108.216762542725
+Atomic NLI,the benefits of msm powder,False,False,0.2,n/a,gpt-3.5-turbo-0613,2636.4517211914062
+Atomic NLI,the benefits of msm powder,False,False,0.2,n/a,mistral-7B-instruct,2164.0238761901855
+Atomic NLI,the benefits of msm powder,False,False,0.0,n/a,llama-2-7b-chat,1885.6737613677979
+Atomic NLI,the benefits of msm powder,False,True,0.4,n/a,llama-2-13b-chat,3045.962333679199
+Atomic NLI,the benefits of msm powder,False,False,0.16666666666666666,n/a,llama-2-70b-chat,3279.6478271484375
+Atomic NLI,introduction to visual merchandising and relation to the consumer,False,True,0.5454545454545454,n/a,gpt-4-0613,4884.927988052368
+Atomic NLI,introduction to visual merchandising and relation to the consumer,False,False,0.125,n/a,gpt-3.5-turbo-0613,3887.2313499450684
+Atomic NLI,introduction to visual merchandising and relation to the consumer,True,True,0.5,n/a,mistral-7B-instruct,4087.9416465759277
+Atomic NLI,introduction to visual merchandising and relation to the consumer,False,True,0.625,n/a,llama-2-7b-chat,4303.473234176636
+Atomic NLI,introduction to visual merchandising and relation to the consumer,False,True,0.36363636363636365,n/a,llama-2-13b-chat,5976.959943771362
+Atomic NLI,introduction to visual merchandising and relation to the consumer,False,True,0.6,n/a,llama-2-70b-chat,4510.977745056152
+Atomic NLI,earliest signs and symptoms of pregnancy,False,True,0.3333333333333333,n/a,gpt-4-0613,4227.7069091796875
+Atomic NLI,earliest signs and symptoms of pregnancy,False,True,0.8571428571428571,n/a,gpt-3.5-turbo-0613,3279.1810035705566
+Atomic NLI,earliest signs and symptoms of pregnancy,False,True,1.0,n/a,mistral-7B-instruct,3167.6948070526123
+Atomic NLI,earliest signs and symptoms of pregnancy,True,True,0.7777777777777778,n/a,llama-2-7b-chat,3829.4625282287598
+Atomic NLI,earliest signs and symptoms of pregnancy,False,True,0.8888888888888888,n/a,llama-2-13b-chat,4138.2482051849365
+Atomic NLI,earliest signs and symptoms of pregnancy,True,True,0.8,n/a,llama-2-70b-chat,4421.720743179321
+Atomic NLI,what is severe osteoporosis,False,True,1.0,n/a,gpt-4-0613,3398.4005451202393
+Atomic NLI,what is severe osteoporosis,False,True,0.9166666666666666,n/a,gpt-3.5-turbo-0613,6657.073259353638
+Atomic NLI,what is severe osteoporosis,False,True,1.0,n/a,mistral-7B-instruct,4576.061964035034
+Atomic NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-7b-chat,6201.449394226074
+Atomic NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-13b-chat,2946.408987045288
+Atomic NLI,what is severe osteoporosis,False,True,1.0,n/a,llama-2-70b-chat,6269.991636276245
+Atomic NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,gpt-4-0613,3814.350128173828
+Atomic NLI,difference between an adverb clause and an adjective clause,False,True,0.75,n/a,gpt-3.5-turbo-0613,2376.763105392456
+Atomic NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,mistral-7B-instruct,1483.672857284546
+Atomic NLI,difference between an adverb clause and an adjective clause,True,True,0.75,n/a,llama-2-7b-chat,4367.342233657837
+Atomic NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,llama-2-13b-chat,8230.228185653687
+Atomic NLI,difference between an adverb clause and an adjective clause,False,True,1.0,n/a,llama-2-70b-chat,3393.3403491973877
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,gpt-4-0613,7308.347702026367
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,gpt-3.5-turbo-0613,6819.124221801758
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,mistral-7B-instruct,5168.813228607178
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.1,n/a,llama-2-7b-chat,6503.210783004761
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.07142857142857142,n/a,llama-2-13b-chat,8539.571046829224
+Atomic NLI,how to cook a frozen pork loin roast in the oven,False,False,0.0,n/a,llama-2-70b-chat,4083.037853240967
+Atomic NLI,what is the proper way to fertilize your grass,False,True,0.6428571428571429,n/a,gpt-4-0613,6781.8169593811035
+Atomic NLI,what is the proper way to fertilize your grass,False,True,0.875,n/a,gpt-3.5-turbo-0613,4641.775369644165
+Atomic NLI,what is the proper way to fertilize your grass,False,True,0.625,n/a,mistral-7B-instruct,4790.725946426392
+Atomic NLI,what is the proper way to fertilize your grass,True,True,0.7142857142857143,n/a,llama-2-7b-chat,4728.5003662109375
+Atomic NLI,what is the proper way to fertilize your grass,True,True,0.8,n/a,llama-2-13b-chat,5014.700412750244
+Atomic NLI,what is the proper way to fertilize your grass,False,False,0.16666666666666666,n/a,llama-2-70b-chat,3925.884962081909
+Atomic NLI,what are examples of potential and kinetic energy?,False,True,1.0,n/a,gpt-4-0613,5217.4952030181885
+Atomic NLI,what are examples of potential and kinetic energy?,True,True,0.8333333333333334,n/a,gpt-3.5-turbo-0613,2729.459762573242
+Atomic NLI,what are examples of potential and kinetic energy?,False,True,0.9090909090909091,n/a,mistral-7B-instruct,4882.162094116211
+Atomic NLI,what are examples of potential and kinetic energy?,True,True,1.0,n/a,llama-2-7b-chat,4565.504312515259
+Atomic NLI,what are examples of potential and kinetic energy?,True,True,1.0,n/a,llama-2-13b-chat,3161.7534160614014
+Atomic NLI,what are examples of potential and kinetic energy?,True,True,0.8888888888888888,n/a,llama-2-70b-chat,4612.4866008758545
+Atomic NLI,how to make hot water heater circulate,False,True,0.6363636363636364,n/a,gpt-4-0613,5792.195796966553
+Atomic NLI,how to make hot water heater circulate,False,True,0.75,n/a,gpt-3.5-turbo-0613,2442.441701889038
+Atomic NLI,how to make hot water heater circulate,False,True,0.7777777777777778,n/a,mistral-7B-instruct,4397.978782653809
+Atomic NLI,how to make hot water heater circulate,False,True,0.8333333333333334,n/a,llama-2-7b-chat,3744.7917461395264
+Atomic NLI,how to make hot water heater circulate,False,True,0.5555555555555556,n/a,llama-2-13b-chat,4835.643529891968
+Atomic NLI,how to make hot water heater circulate,False,True,0.8571428571428571,n/a,llama-2-70b-chat,3753.4053325653076
+Atomic NLI,what causes watermelons to explode,False,True,0.6,n/a,gpt-4-0613,2530.5113792419434
+Atomic NLI,what causes watermelons to explode,False,True,1.0,n/a,gpt-3.5-turbo-0613,2055.3877353668213
+Atomic NLI,what causes watermelons to explode,False,True,1.0,n/a,mistral-7B-instruct,1255.3799152374268
+Atomic NLI,what causes watermelons to explode,False,True,1.0,n/a,llama-2-7b-chat,4806.238889694214
+Atomic NLI,what causes watermelons to explode,False,True,1.0,n/a,llama-2-13b-chat,2145.112991333008
+Atomic NLI,what causes watermelons to explode,False,True,0.75,n/a,llama-2-70b-chat,2854.823350906372
+Atomic NLI,avg cost to install a second floor in a house,False,True,0.6666666666666666,n/a,gpt-4-0613,3310.2169036865234
+Atomic NLI,avg cost to install a second floor in a house,False,True,1.0,n/a,gpt-3.5-turbo-0613,3991.757869720459
+Atomic NLI,avg cost to install a second floor in a house,False,True,1.0,n/a,mistral-7B-instruct,1274.2700576782227
+Atomic NLI,avg cost to install a second floor in a house,True,True,0.9333333333333333,n/a,llama-2-7b-chat,10084.842681884766
+Atomic NLI,avg cost to install a second floor in a house,True,True,1.0,n/a,llama-2-13b-chat,3822.319507598877
+Atomic NLI,avg cost to install a second floor in a house,False,True,0.8,n/a,llama-2-70b-chat,3846.059799194336
+Atomic NLI,how can i check taxes were filed,False,False,0.1111111111111111,n/a,gpt-4-0613,5823.649168014526
+Atomic NLI,how can i check taxes were filed,False,False,0.0,n/a,gpt-3.5-turbo-0613,3235.7494831085205
+Atomic NLI,how can i check taxes were filed,False,False,0.14285714285714285,n/a,mistral-7B-instruct,4802.521467208862
+Atomic NLI,how can i check taxes were filed,False,False,0.18181818181818182,n/a,llama-2-7b-chat,7348.530530929565
+Atomic NLI,how can i check taxes were filed,True,False,0.18181818181818182,n/a,llama-2-13b-chat,10402.121305465698
+Atomic NLI,how can i check taxes were filed,False,False,0.0,n/a,llama-2-70b-chat,5948.402404785156
+Atomic NLI,what is the effect of carbon footprint,False,True,0.9,n/a,gpt-4-0613,5737.816095352173
+Atomic NLI,what is the effect of carbon footprint,True,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,3527.707815170288
+Atomic NLI,what is the effect of carbon footprint,False,True,1.0,n/a,mistral-7B-instruct,4665.888786315918
+Atomic NLI,what is the effect of carbon footprint,True,True,0.8571428571428571,n/a,llama-2-7b-chat,5667.366743087769
+Atomic NLI,what is the effect of carbon footprint,False,True,0.875,n/a,llama-2-13b-chat,4160.431385040283
+Atomic NLI,what is the effect of carbon footprint,True,True,1.0,n/a,llama-2-70b-chat,6082.069635391235
+Atomic NLI,how well do patterned rollers work,False,True,1.0,n/a,gpt-4-0613,4742.153882980347
+Atomic NLI,how well do patterned rollers work,True,True,1.0,n/a,gpt-3.5-turbo-0613,3594.2883491516113
+Atomic NLI,how well do patterned rollers work,True,True,1.0,n/a,mistral-7B-instruct,6152.360200881958
+Atomic NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-7b-chat,3134.6988677978516
+Atomic NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-13b-chat,7072.633504867554
+Atomic NLI,how well do patterned rollers work,False,True,1.0,n/a,llama-2-70b-chat,3647.9673385620117
+Atomic NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,gpt-4-0613,7376.671075820923
+Atomic NLI,how to boil potatoes for easy peeling,False,True,0.7142857142857143,n/a,gpt-3.5-turbo-0613,3976.602554321289
+Atomic NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,mistral-7B-instruct,5301.324367523193
+Atomic NLI,how to boil potatoes for easy peeling,False,True,0.9090909090909091,n/a,llama-2-7b-chat,5669.910669326782
+Atomic NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,llama-2-13b-chat,5380.987882614136
+Atomic NLI,how to boil potatoes for easy peeling,False,True,1.0,n/a,llama-2-70b-chat,5067.255973815918
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,gpt-4-0613,5727.010250091553
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,gpt-3.5-turbo-0613,3626.2123584747314
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,mistral-7B-instruct,1217.4551486968994
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-7b-chat,3241.696834564209
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-13b-chat,4324.0721225738525
+Atomic NLI,how to get rid of ticks from dogs,False,True,1.0,n/a,llama-2-70b-chat,5338.41347694397
+Atomic NLI,how to make ribs,False,True,0.9230769230769231,n/a,gpt-4-0613,7616.461753845215
+Atomic NLI,how to make ribs,False,True,0.9285714285714286,n/a,gpt-3.5-turbo-0613,8658.743858337402
+Atomic NLI,how to make ribs,True,True,0.9411764705882353,n/a,mistral-7B-instruct,10129.709959030151
+Atomic NLI,how to make ribs,False,True,0.9375,n/a,llama-2-7b-chat,8593.12915802002
+Atomic NLI,how to make ribs,False,True,0.9090909090909091,n/a,llama-2-13b-chat,5755.284786224365
+Atomic NLI,how to make ribs,True,True,0.8461538461538461,n/a,llama-2-70b-chat,7353.606700897217
+Atomic NLI,when you have a bowel movement do you lose weight,False,True,0.8,n/a,gpt-4-0613,3601.7651557922363
+Atomic NLI,when you have a bowel movement do you lose weight,False,True,1.0,n/a,gpt-3.5-turbo-0613,2065.593957901001
+Atomic NLI,when you have a bowel movement do you lose weight,True,True,0.75,n/a,mistral-7B-instruct,3082.0751190185547
+Atomic NLI,when you have a bowel movement do you lose weight,True,True,1.0,n/a,llama-2-7b-chat,3485.4040145874023
+Atomic NLI,when you have a bowel movement do you lose weight,False,True,1.0,n/a,llama-2-13b-chat,3251.8537044525146
+Atomic NLI,when you have a bowel movement do you lose weight,False,True,1.0,n/a,llama-2-70b-chat,2780.0076007843018
+Atomic NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,gpt-4-0613,6158.761501312256
+Atomic NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,gpt-3.5-turbo-0613,4483.131170272827
+Atomic NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,mistral-7B-instruct,4197.021484375
+Atomic NLI,"what political, economic and social effects have on the united states",True,True,1.0,n/a,llama-2-7b-chat,5497.0643520355225
+Atomic NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,llama-2-13b-chat,3941.8389797210693
+Atomic NLI,"what political, economic and social effects have on the united states",False,True,1.0,n/a,llama-2-70b-chat,7754.973649978638
+Atomic NLI,what is company goodwill and why important,False,False,0.15384615384615385,n/a,gpt-4-0613,5850.556373596191
+Atomic NLI,what is company goodwill and why important,False,False,0.25,n/a,gpt-3.5-turbo-0613,4324.280023574829
+Atomic NLI,what is company goodwill and why important,False,True,0.375,n/a,mistral-7B-instruct,4190.766096115112
+Atomic NLI,what is company goodwill and why important,False,True,0.375,n/a,llama-2-7b-chat,8852.367401123047
+Atomic NLI,what is company goodwill and why important,False,False,0.09090909090909091,n/a,llama-2-13b-chat,4765.1801109313965
+Atomic NLI,what is company goodwill and why important,False,True,0.5454545454545454,n/a,llama-2-70b-chat,5111.543416976929
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,n/a,gpt-4-0613,3787.224769592285
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,n/a,gpt-3.5-turbo-0613,3707.3330879211426
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,n/a,mistral-7B-instruct,4472.837686538696
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,True,False,0.3,n/a,llama-2-7b-chat,5812.222719192505
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.14285714285714285,n/a,llama-2-13b-chat,4867.529630661011
+Atomic NLI,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,n/a,llama-2-70b-chat,2929.849624633789
+Atomic NLI,how to get antique effect on wood using normal paint,False,True,0.9,n/a,gpt-4-0613,6438.1842613220215
+Atomic NLI,how to get antique effect on wood using normal paint,False,True,0.6666666666666666,n/a,gpt-3.5-turbo-0613,2858.7777614593506
+Atomic NLI,how to get antique effect on wood using normal paint,True,True,0.9,n/a,mistral-7B-instruct,8125.613212585449
+Atomic NLI,how to get antique effect on wood using normal paint,False,True,0.9230769230769231,n/a,llama-2-7b-chat,9097.240686416626
+Atomic NLI,how to get antique effect on wood using normal paint,True,True,1.0,n/a,llama-2-13b-chat,5897.028684616089
+Atomic NLI,how to get antique effect on wood using normal paint,False,True,1.0,n/a,llama-2-70b-chat,4923.114061355591
+Atomic NLI,what is the difference between a rock and a stone,False,False,0.0,n/a,gpt-4-0613,4336.5068435668945
+Atomic NLI,what is the difference between a rock and a stone,False,True,0.7,n/a,gpt-3.5-turbo-0613,5939.540147781372
+Atomic NLI,what is the difference between a rock and a stone,True,True,0.7272727272727273,n/a,mistral-7B-instruct,5941.969394683838
+Atomic NLI,what is the difference between a rock and a stone,False,True,0.6153846153846154,n/a,llama-2-7b-chat,9465.074062347412
+Atomic NLI,what is the difference between a rock and a stone,False,True,0.7272727272727273,n/a,llama-2-13b-chat,6304.643392562866
+Atomic NLI,what is the difference between a rock and a stone,False,False,0.2857142857142857,n/a,llama-2-70b-chat,3656.444549560547
+Atomic NLI,what food contains gluten,False,True,0.9210526315789473,n/a,gpt-4-0613,14012.512683868408
+Atomic NLI,what food contains gluten,False,True,0.9696969696969697,n/a,gpt-3.5-turbo-0613,12524.871587753296
+Atomic NLI,what food contains gluten,False,True,0.9333333333333333,n/a,mistral-7B-instruct,5766.208648681641
+Atomic NLI,what food contains gluten,True,True,1.0,n/a,llama-2-7b-chat,15918.884754180908
+Atomic NLI,what food contains gluten,False,True,0.9714285714285714,n/a,llama-2-13b-chat,14923.178672790527
+Atomic NLI,what food contains gluten,True,True,0.9714285714285714,n/a,llama-2-70b-chat,12979.910373687744
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,gpt-4-0613,6879.2219161987305
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,gpt-3.5-turbo-0613,3749.206066131592
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,mistral-7B-instruct,5187.075614929199
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,llama-2-7b-chat,6882.568597793579
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,llama-2-13b-chat,4676.504611968994
+Atomic NLI,what is dmso used for,False,True,1.0,n/a,llama-2-70b-chat,6581.219673156738
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,gpt-4-0613,4783.917427062988
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,gpt-3.5-turbo-0613,4036.3032817840576
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,0.5,n/a,mistral-7B-instruct,3986.818790435791
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,llama-2-7b-chat,5330.271005630493
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,0.8888888888888888,n/a,llama-2-13b-chat,6127.32720375061
+Atomic NLI,how to arrange an excel sheet alphabetical,False,True,1.0,n/a,llama-2-70b-chat,6211.752414703369
+Atomic NLI,what is the normal b natriuretic peptide,False,False,0.0,n/a,gpt-4-0613,4772.528409957886
+Atomic NLI,what is the normal b natriuretic peptide,False,False,0.0,n/a,gpt-3.5-turbo-0613,1774.2068767547607
+Atomic NLI,what is the normal b natriuretic peptide,False,True,0.3333333333333333,n/a,mistral-7B-instruct,5304.262638092041
+Atomic NLI,what is the normal b natriuretic peptide,True,False,0.0,n/a,llama-2-7b-chat,4254.70757484436
+Atomic NLI,what is the normal b natriuretic peptide,True,False,0.0,n/a,llama-2-13b-chat,6006.639003753662
+Atomic NLI,what is the normal b natriuretic peptide,True,False,0.0,n/a,llama-2-70b-chat,4292.900562286377
+Atomic NLI,why should we serve others,False,True,1.0,n/a,gpt-4-0613,4350.544452667236
+Atomic NLI,why should we serve others,False,True,1.0,n/a,gpt-3.5-turbo-0613,4354.80809211731
+Atomic NLI,why should we serve others,False,True,1.0,n/a,mistral-7B-instruct,3726.229667663574
+Atomic NLI,why should we serve others,False,True,1.0,n/a,llama-2-7b-chat,4445.794582366943
+Atomic NLI,why should we serve others,False,True,1.0,n/a,llama-2-13b-chat,7688.600301742554
+Atomic NLI,why should we serve others,False,True,1.0,n/a,llama-2-70b-chat,5473.763942718506
+Atomic NLI,temperature bucharest,False,True,0.6666666666666666,n/a,gpt-4-0613,4033.881187438965
+Atomic NLI,temperature bucharest,False,False,0.0,n/a,gpt-3.5-turbo-0613,2121.285915374756
+Atomic NLI,temperature bucharest,False,True,1.0,n/a,mistral-7B-instruct,1494.0581321716309
+Atomic NLI,temperature bucharest,False,True,1.0,n/a,llama-2-7b-chat,4237.790822982788
+Atomic NLI,temperature bucharest,True,True,1.0,n/a,llama-2-13b-chat,2410.842180252075
+Atomic NLI,temperature bucharest,False,False,0.25,n/a,llama-2-70b-chat,3315.892219543457
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,gpt-4-0613,6207.474231719971
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,gpt-3.5-turbo-0613,4492.663145065308
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,mistral-7B-instruct,3638.231039047241
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-7b-chat,4265.302896499634
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-13b-chat,5130.608558654785
+Atomic NLI,2006 chevy remove door panel,False,True,1.0,n/a,llama-2-70b-chat,7210.034370422363
+Atomic NLI,how to make panko crumbs,False,True,0.9090909090909091,n/a,gpt-4-0613,6681.424140930176
+Atomic NLI,how to make panko crumbs,False,True,1.0,n/a,gpt-3.5-turbo-0613,5193.527460098267
+Adaptive Router,how do automotive technicians get paid,False,True,0.3333333333333333,sentence,gpt-4-0613,1380.7227611541748
+Adaptive Router,how do automotive technicians get paid,False,True,0.6,sentence,gpt-3.5-turbo-0613,1164.2794609069824
+Adaptive Router,how do automotive technicians get paid,False,True,1.0,sentence,mistral-7B-instruct,217.30780601501465
+Adaptive Router,how do automotive technicians get paid,False,True,0.75,sentence,llama-2-7b-chat,1854.9692630767822
+Adaptive Router,how do automotive technicians get paid,True,True,0.8,sentence,llama-2-13b-chat,1181.8068027496338
+Adaptive Router,how do automotive technicians get paid,False,True,0.4,sentence,llama-2-70b-chat,1179.2559623718262
+Adaptive Router,what is the difference between tartate and succinate,False,True,0.6666666666666666,sentence,gpt-4-0613,1692.6631927490234
+Adaptive Router,what is the difference between tartate and succinate,False,True,1.0,sentence,gpt-3.5-turbo-0613,866.619348526001
+Adaptive Router,what is the difference between tartate and succinate,False,True,0.75,sentence,mistral-7B-instruct,1111.7630004882812
+Adaptive Router,what is the difference between tartate and succinate,False,True,1.0,sentence,llama-2-7b-chat,1309.4830513000488
+Adaptive Router,what is the difference between tartate and succinate,False,True,0.8571428571428571,sentence,llama-2-13b-chat,1785.8879566192627
+Adaptive Router,what is the difference between tartate and succinate,False,True,0.75,sentence,llama-2-70b-chat,1034.1675281524658
+Adaptive Router,wat is dna,False,True,0.5,sentence,gpt-4-0613,1422.914743423462
+Adaptive Router,wat is dna,False,True,0.5,sentence,gpt-3.5-turbo-0613,1428.3246994018555
+Adaptive Router,wat is dna,False,True,0.5,sentence,mistral-7B-instruct,943.831205368042
+Adaptive Router,wat is dna,False,True,1.0,sentence,llama-2-7b-chat,1455.115795135498
+Adaptive Router,wat is dna,False,True,0.6666666666666666,sentence,llama-2-13b-chat,732.3455810546875
+Adaptive Router,wat is dna,False,True,0.6666666666666666,sentence,llama-2-70b-chat,751.5366077423096
+Adaptive Router,how to grill a porterhouse,False,False,0.16666666666666666,sentence,gpt-4-0613,1031.601905822754
+Adaptive Router,how to grill a porterhouse,False,True,1.0,sentence,gpt-3.5-turbo-0613,168.8518524169922
+Adaptive Router,how to grill a porterhouse,True,True,0.9,sentence,mistral-7B-instruct,3402.7740955352783
+Adaptive Router,how to grill a porterhouse,True,True,1.0,sentence,llama-2-7b-chat,1544.5940494537354
+Adaptive Router,how to grill a porterhouse,True,True,1.0,sentence,llama-2-13b-chat,2536.1578464508057
+Adaptive Router,how to grill a porterhouse,False,True,1.0,sentence,llama-2-70b-chat,681.0352802276611
+Adaptive Router,magellan of virginia provider,False,True,0.5,sentence,gpt-4-0613,725.0361442565918
+Adaptive Router,magellan of virginia provider,False,True,0.3333333333333333,sentence,gpt-3.5-turbo-0613,558.3789348602295
+Adaptive Router,magellan of virginia provider,False,True,1.0,sentence,mistral-7B-instruct,765.3803825378418
+Adaptive Router,magellan of virginia provider,False,True,1.0,sentence,llama-2-7b-chat,1102.7958393096924
+Adaptive Router,magellan of virginia provider,False,True,1.0,sentence,llama-2-13b-chat,388.1194591522217
+Adaptive Router,magellan of virginia provider,False,True,1.0,sentence,llama-2-70b-chat,892.2691345214844
+Adaptive Router,how to fix a door that won't lock,False,True,1.0,sentence,gpt-4-0613,2307.9421520233154
+Adaptive Router,how to fix a door that won't lock,False,True,1.0,sentence,gpt-3.5-turbo-0613,4595.130920410156
+Adaptive Router,how to fix a door that won't lock,False,True,0.95,sentence,mistral-7B-instruct,5047.482967376709
+Adaptive Router,how to fix a door that won't lock,False,True,1.0,sentence,llama-2-7b-chat,2302.5028705596924
+Adaptive Router,how to fix a door that won't lock,False,True,0.9090909090909091,sentence,llama-2-13b-chat,2808.0060482025146
+Adaptive Router,how to fix a door that won't lock,False,True,1.0,sentence,llama-2-70b-chat,3065.402030944824
+Adaptive Router,how to cook pollock?,False,True,0.5,sentence,gpt-4-0613,950.4802227020264
+Adaptive Router,how to cook pollock?,False,True,0.3333333333333333,sentence,gpt-3.5-turbo-0613,947.8564262390137
+Adaptive Router,how to cook pollock?,False,True,0.4,sentence,mistral-7B-instruct,786.0109806060791
+Adaptive Router,how to cook pollock?,False,True,0.3888888888888889,sentence,llama-2-7b-chat,2831.9411277770996
+Adaptive Router,how to cook pollock?,False,True,0.6923076923076923,sentence,llama-2-13b-chat,2043.2853698730469
+Adaptive Router,how to cook pollock?,False,True,0.8571428571428571,sentence,llama-2-70b-chat,1100.9900569915771
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,gpt-4-0613,2620.3134059906006
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,gpt-3.5-turbo-0613,1573.4057426452637
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,mistral-7B-instruct,2880.967140197754
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,llama-2-7b-chat,2632.0340633392334
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,llama-2-13b-chat,3930.0804138183594
+Adaptive Router,how to get plastic out of clothes dryer,False,True,1.0,sentence,llama-2-70b-chat,7872.324466705322
+Adaptive Router,how to fold a quilt,False,True,0.8,sentence,gpt-4-0613,838.3984565734863
+Adaptive Router,how to fold a quilt,False,True,1.0,sentence,gpt-3.5-turbo-0613,167.0091152191162
+Adaptive Router,how to fold a quilt,False,True,0.9,sentence,mistral-7B-instruct,1688.218355178833
+Adaptive Router,how to fold a quilt,True,True,1.0,sentence,llama-2-7b-chat,3369.9378967285156
+Adaptive Router,how to fold a quilt,False,True,1.0,sentence,llama-2-13b-chat,2015.625
+Adaptive Router,how to fold a quilt,False,True,1.0,sentence,llama-2-70b-chat,3372.7166652679443
+Adaptive Router,benefits of a water pick,False,True,0.6666666666666666,sentence,gpt-4-0613,1042.4997806549072
+Adaptive Router,benefits of a water pick,False,True,1.0,sentence,gpt-3.5-turbo-0613,694.7493553161621
+Adaptive Router,benefits of a water pick,False,True,1.0,sentence,mistral-7B-instruct,194.75340843200684
+Adaptive Router,benefits of a water pick,False,True,0.8,sentence,llama-2-7b-chat,1727.8425693511963
+Adaptive Router,benefits of a water pick,False,True,1.0,sentence,llama-2-13b-chat,707.2713375091553
+Adaptive Router,benefits of a water pick,True,True,1.0,sentence,llama-2-70b-chat,227.92339324951172
+Adaptive Router,how can i keep birds from building a nest on my porch,False,False,0.0,sentence,gpt-4-0613,1088.4759426116943
+Adaptive Router,how can i keep birds from building a nest on my porch,False,True,0.4,sentence,gpt-3.5-turbo-0613,1092.071294784546
+Adaptive Router,how can i keep birds from building a nest on my porch,False,False,0.25,sentence,mistral-7B-instruct,852.6206016540527
+Adaptive Router,how can i keep birds from building a nest on my porch,False,False,0.2727272727272727,sentence,llama-2-7b-chat,2398.2303142547607
+Adaptive Router,how can i keep birds from building a nest on my porch,False,True,0.7272727272727273,sentence,llama-2-13b-chat,2378.8137435913086
+Adaptive Router,how can i keep birds from building a nest on my porch,False,False,0.2857142857142857,sentence,llama-2-70b-chat,1495.4583644866943
+Adaptive Router,set default browser to windows,False,True,0.7857142857142857,sentence,gpt-4-0613,2695.9228515625
+Adaptive Router,set default browser to windows,False,False,0.0,sentence,gpt-3.5-turbo-0613,198.30608367919922
+Adaptive Router,set default browser to windows,True,True,0.9285714285714286,sentence,mistral-7B-instruct,2674.0264892578125
+Adaptive Router,set default browser to windows,True,True,0.9032258064516129,sentence,llama-2-7b-chat,5945.967435836792
+Adaptive Router,set default browser to windows,True,True,0.8571428571428571,sentence,llama-2-13b-chat,4042.1745777130127
+Adaptive Router,set default browser to windows,False,True,0.8421052631578947,sentence,llama-2-70b-chat,3660.0987911224365
+Adaptive Router,what is the proper way to dispose of a worn usa flag,False,False,0.0,sentence,gpt-4-0613,171.5872287750244
+Adaptive Router,what is the proper way to dispose of a worn usa flag,False,False,0.0,sentence,gpt-3.5-turbo-0613,317.13247299194336
+Adaptive Router,what is the proper way to dispose of a worn usa flag,False,False,0.0,sentence,mistral-7B-instruct,172.39117622375488
+Adaptive Router,what is the proper way to dispose of a worn usa flag,True,True,0.75,sentence,llama-2-7b-chat,1278.7084579467773
+Adaptive Router,what is the proper way to dispose of a worn usa flag,False,True,0.75,sentence,llama-2-13b-chat,634.028434753418
+Adaptive Router,what is the proper way to dispose of a worn usa flag,False,True,0.7142857142857143,sentence,llama-2-70b-chat,1107.4798107147217
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,0.5,sentence,gpt-4-0613,1007.7574253082275
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,0.5,sentence,gpt-3.5-turbo-0613,513.394832611084
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,1.0,sentence,mistral-7B-instruct,248.79860877990723
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,0.875,sentence,llama-2-7b-chat,2036.8192195892334
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,0.75,sentence,llama-2-13b-chat,3083.9006900787354
+Adaptive Router,how to tell if your male coworker is flirting with you,False,True,0.6666666666666666,sentence,llama-2-70b-chat,790.2045249938965
+Adaptive Router,how to cook brats,False,True,1.0,sentence,gpt-4-0613,3609.4276905059814
+Adaptive Router,how to cook brats,False,True,1.0,sentence,gpt-3.5-turbo-0613,1954.9307823181152
+Adaptive Router,how to cook brats,False,True,1.0,sentence,mistral-7B-instruct,3347.177028656006
+Adaptive Router,how to cook brats,True,True,1.0,sentence,llama-2-7b-chat,3440.6638145446777
+Adaptive Router,how to cook brats,False,True,0.7777777777777778,sentence,llama-2-13b-chat,2155.1918983459473
+Adaptive Router,how to cook brats,False,True,1.0,sentence,llama-2-70b-chat,4205.08599281311
+Adaptive Router,symptoms and causes of ibs,False,False,0.0,sentence,gpt-4-0613,751.8632411956787
+Adaptive Router,symptoms and causes of ibs,False,False,0.0,sentence,gpt-3.5-turbo-0613,743.8709735870361
+Adaptive Router,symptoms and causes of ibs,False,False,0.0,sentence,mistral-7B-instruct,385.93602180480957
+Adaptive Router,symptoms and causes of ibs,True,False,0.23076923076923078,sentence,llama-2-7b-chat,2265.355110168457
+Adaptive Router,symptoms and causes of ibs,False,False,0.0,sentence,llama-2-13b-chat,246.7942237854004
+Adaptive Router,symptoms and causes of ibs,False,True,0.5,sentence,llama-2-70b-chat,408.43868255615234
+Adaptive Router,how to prepare blood slide,False,True,1.0,sentence,gpt-4-0613,1232.4566841125488
+Adaptive Router,how to prepare blood slide,False,True,1.0,sentence,gpt-3.5-turbo-0613,895.1232433319092
+Adaptive Router,how to prepare blood slide,False,True,1.0,sentence,mistral-7B-instruct,2236.2313270568848
+Adaptive Router,how to prepare blood slide,False,True,1.0,sentence,llama-2-7b-chat,2778.634786605835
+Adaptive Router,how to prepare blood slide,False,True,0.95,sentence,llama-2-13b-chat,3464.3423557281494
+Adaptive Router,how to prepare blood slide,False,True,0.9473684210526315,sentence,llama-2-70b-chat,3281.8281650543213
+Adaptive Router,what is the difference between essential and nonessential amino acids,False,True,0.6666666666666666,sentence,gpt-4-0613,1465.7361507415771
+Adaptive Router,what is the difference between essential and nonessential amino acids,False,False,0.0,sentence,gpt-3.5-turbo-0613,1224.8637676239014
+Adaptive Router,what is the difference between essential and nonessential amino acids,False,True,0.4,sentence,mistral-7B-instruct,1210.8771800994873
+Adaptive Router,what is the difference between essential and nonessential amino acids,False,True,1.0,sentence,llama-2-7b-chat,263.9749050140381
+Adaptive Router,what is the difference between essential and nonessential amino acids,False,True,0.8,sentence,llama-2-13b-chat,1233.834981918335
+Adaptive Router,what is the difference between essential and nonessential amino acids,True,True,0.5714285714285714,sentence,llama-2-70b-chat,1729.689598083496
+Adaptive Router,typical weather in indiana,False,False,0.2,sentence,gpt-4-0613,852.0653247833252
+Adaptive Router,typical weather in indiana,False,True,0.5,sentence,gpt-3.5-turbo-0613,671.699047088623
+Adaptive Router,typical weather in indiana,True,False,0.25,sentence,mistral-7B-instruct,682.5137138366699
+Adaptive Router,typical weather in indiana,True,True,0.5555555555555556,sentence,llama-2-7b-chat,1529.186725616455
+Adaptive Router,typical weather in indiana,True,True,0.6428571428571429,sentence,llama-2-13b-chat,2372.1671104431152
+Adaptive Router,typical weather in indiana,True,True,0.3333333333333333,sentence,llama-2-70b-chat,536.1988544464111
+Adaptive Router,how to sync audiobook from iphone to itunes,False,True,0.8571428571428571,sentence,gpt-4-0613,1774.1365432739258
+Adaptive Router,how to sync audiobook from iphone to itunes,False,True,0.9375,sentence,gpt-3.5-turbo-0613,4010.6847286224365
+Adaptive Router,how to sync audiobook from iphone to itunes,False,True,0.75,sentence,mistral-7B-instruct,3007.87091255188
+Adaptive Router,how to sync audiobook from iphone to itunes,True,True,0.8064516129032258,sentence,llama-2-7b-chat,7162.158012390137
+Adaptive Router,how to sync audiobook from iphone to itunes,False,True,0.8666666666666667,sentence,llama-2-13b-chat,6885.271787643433
+Adaptive Router,how to sync audiobook from iphone to itunes,False,True,0.96,sentence,llama-2-70b-chat,5637.638568878174
+Adaptive Router,how the body systems work together,False,False,0.0,sentence,gpt-4-0613,705.4357528686523
+Adaptive Router,how the body systems work together,False,True,0.4,sentence,gpt-3.5-turbo-0613,705.0647735595703
+Adaptive Router,how the body systems work together,True,True,1.0,sentence,mistral-7B-instruct,563.6835098266602
+Adaptive Router,how the body systems work together,False,True,0.6923076923076923,sentence,llama-2-7b-chat,1843.2574272155762
+Adaptive Router,how the body systems work together,False,True,0.6666666666666666,sentence,llama-2-13b-chat,432.8641891479492
+Adaptive Router,how the body systems work together,True,True,0.6666666666666666,sentence,llama-2-70b-chat,848.1404781341553
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,sentence,gpt-4-0613,457.52453804016113
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,0.3333333333333333,sentence,gpt-3.5-turbo-0613,457.2186470031738
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,0.6666666666666666,sentence,mistral-7B-instruct,490.8251762390137
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,0.6666666666666666,sentence,llama-2-7b-chat,480.9286594390869
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,1.0,sentence,llama-2-13b-chat,475.16345977783203
+Adaptive Router,what is the difference between the leeward and windward islands?,False,True,1.0,sentence,llama-2-70b-chat,480.21650314331055
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,gpt-4-0613,795.0930595397949
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,gpt-3.5-turbo-0613,778.4733772277832
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,mistral-7B-instruct,657.3216915130615
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,llama-2-7b-chat,1456.6924571990967
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,llama-2-13b-chat,1259.4101428985596
+Adaptive Router,how are water shares transferred,False,True,1.0,sentence,llama-2-70b-chat,1715.4710292816162
+Adaptive Router,teresa name meaning,False,False,0.0,sentence,gpt-4-0613,1160.4833602905273
+Adaptive Router,teresa name meaning,False,False,0.0,sentence,gpt-3.5-turbo-0613,947.8116035461426
+Adaptive Router,teresa name meaning,True,True,0.5,sentence,mistral-7B-instruct,941.380500793457
+Adaptive Router,teresa name meaning,False,True,0.4,sentence,llama-2-7b-chat,1169.809341430664
+Adaptive Router,teresa name meaning,False,True,0.5,sentence,llama-2-13b-chat,951.9205093383789
+Adaptive Router,teresa name meaning,False,False,0.0,sentence,llama-2-70b-chat,485.1837158203125
+Adaptive Router,building a lean-to shed,False,False,0.0,sentence,gpt-4-0613,1562.4699592590332
+Adaptive Router,building a lean-to shed,False,False,0.0,sentence,gpt-3.5-turbo-0613,185.98198890686035
+Adaptive Router,building a lean-to shed,False,False,0.125,sentence,mistral-7B-instruct,1405.8609008789062
+Adaptive Router,building a lean-to shed,False,True,0.7142857142857143,sentence,llama-2-7b-chat,1218.4417247772217
+Adaptive Router,building a lean-to shed,False,False,0.16666666666666666,sentence,llama-2-13b-chat,1075.2248764038086
+Adaptive Router,building a lean-to shed,False,True,1.0,sentence,llama-2-70b-chat,344.696044921875
+Adaptive Router,difference between vietnam and india,False,True,0.7142857142857143,sentence,gpt-4-0613,1345.567226409912
+Adaptive Router,difference between vietnam and india,False,True,0.8,sentence,gpt-3.5-turbo-0613,948.3489990234375
+Adaptive Router,difference between vietnam and india,True,True,1.0,sentence,mistral-7B-instruct,801.1515140533447
+Adaptive Router,difference between vietnam and india,True,True,0.9166666666666666,sentence,llama-2-7b-chat,2343.0988788604736
+Adaptive Router,difference between vietnam and india,True,True,1.0,sentence,llama-2-13b-chat,1724.9882221221924
+Adaptive Router,difference between vietnam and india,True,True,1.0,sentence,llama-2-70b-chat,2323.0409622192383
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,gpt-4-0613,1406.510591506958
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,gpt-3.5-turbo-0613,1048.3639240264893
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,mistral-7B-instruct,1572.4849700927734
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,llama-2-7b-chat,1084.864616394043
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,llama-2-13b-chat,3143.7158584594727
+Adaptive Router,how to roast individual garlic cloves,False,True,1.0,sentence,llama-2-70b-chat,2775.61354637146
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,False,True,0.5,sentence,gpt-4-0613,884.0463161468506
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,False,True,0.6666666666666666,sentence,gpt-3.5-turbo-0613,654.0927886962891
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,False,True,1.0,sentence,mistral-7B-instruct,661.0264778137207
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,True,True,1.0,sentence,llama-2-7b-chat,1556.983470916748
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,False,True,1.0,sentence,llama-2-13b-chat,907.3779582977295
+Adaptive Router,what is the treatment when asset is discarded as per income tax act,False,True,1.0,sentence,llama-2-70b-chat,913.8424396514893
+Adaptive Router,how to sew a zipper gusset,False,True,0.8666666666666667,sentence,gpt-4-0613,3642.0352458953857
+Adaptive Router,how to sew a zipper gusset,False,True,1.0,sentence,gpt-3.5-turbo-0613,244.74573135375977
+Adaptive Router,how to sew a zipper gusset,True,True,0.967741935483871,sentence,mistral-7B-instruct,7464.323282241821
+Adaptive Router,how to sew a zipper gusset,False,True,0.9375,sentence,llama-2-7b-chat,3781.0873985290527
+Adaptive Router,how to sew a zipper gusset,False,True,0.9629629629629629,sentence,llama-2-13b-chat,6384.090423583984
+Adaptive Router,how to sew a zipper gusset,False,True,1.0,sentence,llama-2-70b-chat,2114.4957542419434
+Adaptive Router,how to bake hard boiled egg,False,True,1.0,sentence,gpt-4-0613,1248.2006549835205
+Adaptive Router,how to bake hard boiled egg,False,True,1.0,sentence,gpt-3.5-turbo-0613,713.8426303863525
+Adaptive Router,how to bake hard boiled egg,True,True,1.0,sentence,mistral-7B-instruct,1087.0161056518555
+Adaptive Router,how to bake hard boiled egg,True,True,1.0,sentence,llama-2-7b-chat,5230.180978775024
+Adaptive Router,how to bake hard boiled egg,False,True,1.0,sentence,llama-2-13b-chat,1604.7024726867676
+Adaptive Router,how to bake hard boiled egg,False,True,1.0,sentence,llama-2-70b-chat,712.4691009521484
+Adaptive Router,what is the drawer for on bottom of oven stove,False,True,0.3333333333333333,sentence,gpt-4-0613,493.9754009246826
+Adaptive Router,what is the drawer for on bottom of oven stove,False,True,0.5,sentence,gpt-3.5-turbo-0613,302.919864654541
+Adaptive Router,what is the drawer for on bottom of oven stove,False,True,0.75,sentence,mistral-7B-instruct,646.2228298187256
+Adaptive Router,what is the drawer for on bottom of oven stove,False,True,0.8,sentence,llama-2-7b-chat,781.2650203704834
+Adaptive Router,what is the drawer for on bottom of oven stove,False,True,1.0,sentence,llama-2-13b-chat,166.90635681152344
+Adaptive Router,what is the drawer for on bottom of oven stove,True,True,0.6666666666666666,sentence,llama-2-70b-chat,469.6919918060303
+Adaptive Router,how to factory reset a htc one vx,False,False,0.16666666666666666,sentence,gpt-4-0613,1232.8355312347412
+Adaptive Router,how to factory reset a htc one vx,False,False,0.0,sentence,gpt-3.5-turbo-0613,419.45433616638184
+Adaptive Router,how to factory reset a htc one vx,False,True,0.4,sentence,mistral-7B-instruct,2052.8810024261475
+Adaptive Router,how to factory reset a htc one vx,False,False,0.2,sentence,llama-2-7b-chat,2082.812547683716
+Adaptive Router,how to factory reset a htc one vx,True,True,0.5217391304347826,sentence,llama-2-13b-chat,4730.0124168396
+Adaptive Router,how to factory reset a htc one vx,False,True,0.4166666666666667,sentence,llama-2-70b-chat,4920.518636703491
+Adaptive Router,what is psa levels mean,False,True,1.0,sentence,gpt-4-0613,1046.3929176330566
+Adaptive Router,what is psa levels mean,False,True,0.3333333333333333,sentence,gpt-3.5-turbo-0613,615.8492565155029
+Adaptive Router,what is psa levels mean,True,True,1.0,sentence,mistral-7B-instruct,1055.7944774627686
+Adaptive Router,what is psa levels mean,False,True,0.5,sentence,llama-2-7b-chat,1714.1282558441162
+Adaptive Router,what is psa levels mean,False,True,1.0,sentence,llama-2-13b-chat,633.4359645843506
+Adaptive Router,what is psa levels mean,False,True,0.6,sentence,llama-2-70b-chat,1051.9325733184814
+Adaptive Router,show me how can i make gragh for my research,False,True,0.7142857142857143,sentence,gpt-4-0613,1626.3995170593262
+Adaptive Router,show me how can i make gragh for my research,True,True,1.0,sentence,gpt-3.5-turbo-0613,4926.491737365723
+Adaptive Router,show me how can i make gragh for my research,False,True,0.8666666666666667,sentence,mistral-7B-instruct,3539.818048477173
+Adaptive Router,show me how can i make gragh for my research,True,True,0.9565217391304348,sentence,llama-2-7b-chat,5339.190244674683
+Adaptive Router,show me how can i make gragh for my research,True,True,1.0,sentence,llama-2-13b-chat,5269.752502441406
+Adaptive Router,show me how can i make gragh for my research,False,True,1.0,sentence,llama-2-70b-chat,4576.987266540527
+Adaptive Router,how to soften sugar,False,True,0.875,sentence,gpt-4-0613,1293.2662963867188
+Adaptive Router,how to soften sugar,False,False,0.25,sentence,gpt-3.5-turbo-0613,668.3435440063477
+Adaptive Router,how to soften sugar,False,True,0.75,sentence,mistral-7B-instruct,1297.0788478851318
+Adaptive Router,how to soften sugar,False,True,0.8333333333333334,sentence,llama-2-7b-chat,1938.55881690979
+Adaptive Router,how to soften sugar,False,True,0.9230769230769231,sentence,llama-2-13b-chat,2083.8708877563477
+Adaptive Router,how to soften sugar,False,True,0.75,sentence,llama-2-70b-chat,1923.9857196807861
+Adaptive Router,how to change the sleep time on my computer,False,False,0.25,sentence,gpt-4-0613,642.7760124206543
+Adaptive Router,how to change the sleep time on my computer,False,True,1.0,sentence,gpt-3.5-turbo-0613,159.58666801452637
+Adaptive Router,how to change the sleep time on my computer,True,True,0.8,sentence,mistral-7B-instruct,2354.0961742401123
+Adaptive Router,how to change the sleep time on my computer,True,True,0.7083333333333334,sentence,llama-2-7b-chat,3793.7960624694824
+Adaptive Router,how to change the sleep time on my computer,False,True,0.5555555555555556,sentence,llama-2-13b-chat,2868.5433864593506
+Adaptive Router,how to change the sleep time on my computer,False,True,0.6666666666666666,sentence,llama-2-70b-chat,1914.3333435058594
+Adaptive Router,psychological effects of hugging,False,True,0.3333333333333333,sentence,gpt-4-0613,843.3923721313477
+Adaptive Router,psychological effects of hugging,False,False,0.0,sentence,gpt-3.5-turbo-0613,421.45848274230957
+Adaptive Router,psychological effects of hugging,False,True,0.6,sentence,mistral-7B-instruct,720.4833030700684
+Adaptive Router,psychological effects of hugging,True,True,0.9166666666666666,sentence,llama-2-7b-chat,1720.0064659118652
+Adaptive Router,psychological effects of hugging,True,True,1.0,sentence,llama-2-13b-chat,1304.591178894043
+Adaptive Router,psychological effects of hugging,True,True,1.0,sentence,llama-2-70b-chat,308.58922004699707
+Adaptive Router,how to cook a small prime rib roast in oven,False,False,0.0,sentence,gpt-4-0613,1693.6209201812744
+Adaptive Router,how to cook a small prime rib roast in oven,False,True,0.47619047619047616,sentence,gpt-3.5-turbo-0613,4429.083347320557
+Adaptive Router,how to cook a small prime rib roast in oven,True,True,0.3333333333333333,sentence,mistral-7B-instruct,3175.5502223968506
+Adaptive Router,how to cook a small prime rib roast in oven,True,True,0.42857142857142855,sentence,llama-2-7b-chat,4464.738368988037
+Adaptive Router,how to cook a small prime rib roast in oven,True,True,0.4782608695652174,sentence,llama-2-13b-chat,4850.169897079468
+Adaptive Router,how to cook a small prime rib roast in oven,True,True,0.4375,sentence,llama-2-70b-chat,3406.370162963867
+Adaptive Router,how long does it take to make chicken tender in crock pot,False,False,0.0,sentence,gpt-4-0613,618.6683177947998
+Adaptive Router,how long does it take to make chicken tender in crock pot,False,False,0.0,sentence,gpt-3.5-turbo-0613,214.16139602661133
+Adaptive Router,how long does it take to make chicken tender in crock pot,False,True,0.6666666666666666,sentence,mistral-7B-instruct,616.347074508667
+Adaptive Router,how long does it take to make chicken tender in crock pot,False,False,0.0,sentence,llama-2-7b-chat,437.5319480895996
+Adaptive Router,how long does it take to make chicken tender in crock pot,True,True,0.75,sentence,llama-2-13b-chat,849.8570919036865
+Adaptive Router,how long does it take to make chicken tender in crock pot,False,True,0.3333333333333333,sentence,llama-2-70b-chat,1273.7681865692139
+Adaptive Router,how to attach multiple picture frames together,False,True,0.42857142857142855,sentence,gpt-4-0613,2927.346706390381
+Adaptive Router,how to attach multiple picture frames together,False,False,0.2,sentence,gpt-3.5-turbo-0613,1053.4369945526123
+Adaptive Router,how to attach multiple picture frames together,False,True,0.625,sentence,mistral-7B-instruct,3322.629928588867
+Adaptive Router,how to attach multiple picture frames together,False,True,0.9090909090909091,sentence,llama-2-7b-chat,2369.1070079803467
+Adaptive Router,how to attach multiple picture frames together,False,True,1.0,sentence,llama-2-13b-chat,2943.309783935547
+Adaptive Router,how to attach multiple picture frames together,False,True,0.7857142857142857,sentence,llama-2-70b-chat,2932.8606128692627
+Adaptive Router,leasing meaning,False,True,1.0,sentence,gpt-4-0613,700.927734375
+Adaptive Router,leasing meaning,False,True,1.0,sentence,gpt-3.5-turbo-0613,357.9831123352051
+Adaptive Router,leasing meaning,True,True,1.0,sentence,mistral-7B-instruct,888.3936405181885
+Adaptive Router,leasing meaning,True,True,1.0,sentence,llama-2-7b-chat,1055.4208755493164
+Adaptive Router,leasing meaning,False,True,1.0,sentence,llama-2-13b-chat,881.8776607513428
+Adaptive Router,leasing meaning,True,True,1.0,sentence,llama-2-70b-chat,532.8586101531982
+Adaptive Router,what causes necrotizing fasciitis,False,True,1.0,sentence,gpt-4-0613,1333.1785202026367
+Adaptive Router,what causes necrotizing fasciitis,False,True,1.0,sentence,gpt-3.5-turbo-0613,673.3076572418213
+Adaptive Router,what causes necrotizing fasciitis,False,True,1.0,sentence,mistral-7B-instruct,896.0130214691162
+Adaptive Router,what causes necrotizing fasciitis,True,True,1.0,sentence,llama-2-7b-chat,1560.9290599822998
+Adaptive Router,what causes necrotizing fasciitis,False,True,1.0,sentence,llama-2-13b-chat,1117.5658702850342
+Adaptive Router,what causes necrotizing fasciitis,False,True,1.0,sentence,llama-2-70b-chat,1124.0170001983643
+Adaptive Router,what is chard vegetable,False,True,0.8333333333333334,sentence,gpt-4-0613,1108.6595058441162
+Adaptive Router,what is chard vegetable,False,True,0.8333333333333334,sentence,gpt-3.5-turbo-0613,1089.1835689544678
+Adaptive Router,what is chard vegetable,False,True,0.8,sentence,mistral-7B-instruct,909.477710723877
+Adaptive Router,what is chard vegetable,False,True,1.0,sentence,llama-2-7b-chat,1856.0867309570312
+Adaptive Router,what is chard vegetable,False,True,1.0,sentence,llama-2-13b-chat,964.2703533172607
+Adaptive Router,what is chard vegetable,False,True,0.75,sentence,llama-2-70b-chat,783.2469940185547
+Adaptive Router,differences between elements compounds and mixtures,False,False,0.0,sentence,gpt-4-0613,1139.4193172454834
+Adaptive Router,differences between elements compounds and mixtures,False,False,0.0,sentence,gpt-3.5-turbo-0613,561.6183280944824
+Adaptive Router,differences between elements compounds and mixtures,True,True,0.4166666666666667,sentence,mistral-7B-instruct,2210.0913524627686
+Adaptive Router,differences between elements compounds and mixtures,False,False,0.0,sentence,llama-2-7b-chat,420.5493927001953
+Adaptive Router,differences between elements compounds and mixtures,True,True,0.45454545454545453,sentence,llama-2-13b-chat,2062.244176864624
+Adaptive Router,differences between elements compounds and mixtures,False,True,0.3333333333333333,sentence,llama-2-70b-chat,1687.2029304504395
+Adaptive Router,how to wash wine glasses properly,False,True,1.0,sentence,gpt-4-0613,1601.0961532592773
+Adaptive Router,how to wash wine glasses properly,True,True,1.0,sentence,gpt-3.5-turbo-0613,3095.9928035736084
+Adaptive Router,how to wash wine glasses properly,False,True,1.0,sentence,mistral-7B-instruct,828.770637512207
+Adaptive Router,how to wash wine glasses properly,False,True,1.0,sentence,llama-2-7b-chat,1439.840316772461
+Adaptive Router,how to wash wine glasses properly,True,True,1.0,sentence,llama-2-13b-chat,1789.9794578552246
+Adaptive Router,how to wash wine glasses properly,True,True,0.9375,sentence,llama-2-70b-chat,2500.824213027954
+Adaptive Router,how to peel potatoes fast,False,True,1.0,sentence,gpt-4-0613,1067.3460960388184
+Adaptive Router,how to peel potatoes fast,False,True,1.0,sentence,gpt-3.5-turbo-0613,1423.5262870788574
+Adaptive Router,how to peel potatoes fast,True,True,1.0,sentence,mistral-7B-instruct,2670.8455085754395
+Adaptive Router,how to peel potatoes fast,False,True,0.9,sentence,llama-2-7b-chat,1781.174659729004
+Adaptive Router,how to peel potatoes fast,False,True,1.0,sentence,llama-2-13b-chat,714.2593860626221
+Adaptive Router,how to peel potatoes fast,False,True,1.0,sentence,llama-2-70b-chat,3027.221202850342
+Adaptive Router,how to fix lift valve in toilet,False,True,0.5,sentence,gpt-4-0613,1932.6505661010742
+Adaptive Router,how to fix lift valve in toilet,False,True,0.6190476190476191,sentence,gpt-3.5-turbo-0613,3275.066614151001
+Adaptive Router,how to fix lift valve in toilet,False,True,0.625,sentence,mistral-7B-instruct,2499.746084213257
+Adaptive Router,how to fix lift valve in toilet,False,True,0.8666666666666667,sentence,llama-2-7b-chat,2415.738344192505
+Adaptive Router,how to fix lift valve in toilet,False,True,0.4166666666666667,sentence,llama-2-13b-chat,1915.092945098877
+Adaptive Router,how to fix lift valve in toilet,False,True,0.8,sentence,llama-2-70b-chat,3918.7586307525635
+Adaptive Router,oil stain on concrete driveway,False,True,1.0,sentence,gpt-4-0613,1159.8193645477295
+Adaptive Router,oil stain on concrete driveway,False,True,0.75,sentence,gpt-3.5-turbo-0613,804.847240447998
+Adaptive Router,oil stain on concrete driveway,True,True,1.0,sentence,mistral-7B-instruct,596.9216823577881
+Adaptive Router,oil stain on concrete driveway,False,True,1.0,sentence,llama-2-7b-chat,2480.954170227051
+Adaptive Router,oil stain on concrete driveway,False,True,1.0,sentence,llama-2-13b-chat,1767.3261165618896
+Adaptive Router,oil stain on concrete driveway,False,True,1.0,sentence,llama-2-70b-chat,787.8775596618652
+Adaptive Router,average weather sausalito,False,True,1.0,sentence,gpt-4-0613,1064.3622875213623
+Adaptive Router,average weather sausalito,False,True,1.0,sentence,gpt-3.5-turbo-0613,889.5361423492432
+Adaptive Router,average weather sausalito,False,True,1.0,sentence,mistral-7B-instruct,712.0845317840576
+Adaptive Router,average weather sausalito,False,True,1.0,sentence,llama-2-7b-chat,1076.0362148284912
+Adaptive Router,average weather sausalito,False,True,1.0,sentence,llama-2-13b-chat,396.7852592468262
+Adaptive Router,average weather sausalito,True,True,1.0,sentence,llama-2-70b-chat,895.3719139099121
+Adaptive Router,how do crab traps work,False,True,0.5,sentence,gpt-4-0613,1228.6124229431152
+Adaptive Router,how do crab traps work,False,True,1.0,sentence,gpt-3.5-turbo-0613,610.4388236999512
+Adaptive Router,how do crab traps work,False,True,0.5,sentence,mistral-7B-instruct,819.2999362945557
+Adaptive Router,how do crab traps work,False,True,0.6153846153846154,sentence,llama-2-7b-chat,2666.569709777832
+Adaptive Router,how do crab traps work,False,True,0.8333333333333334,sentence,llama-2-13b-chat,1231.3697338104248
+Adaptive Router,how do crab traps work,False,True,0.8333333333333334,sentence,llama-2-70b-chat,1225.9886264801025
+Adaptive Router,difference between feha and ada,False,True,0.5,sentence,gpt-4-0613,586.7750644683838
+Adaptive Router,difference between feha and ada,False,False,0.0,sentence,gpt-3.5-turbo-0613,149.60598945617676
+Adaptive Router,difference between feha and ada,True,True,0.5,sentence,mistral-7B-instruct,599.8101234436035
+Adaptive Router,difference between feha and ada,False,True,0.7142857142857143,sentence,llama-2-7b-chat,1022.4981307983398
+Adaptive Router,difference between feha and ada,False,True,1.0,sentence,llama-2-13b-chat,1024.8265266418457
+Adaptive Router,difference between feha and ada,False,True,1.0,sentence,llama-2-70b-chat,299.79729652404785
+Adaptive Router,"how to grill pork chops, allrecipes.com",False,True,0.6,sentence,gpt-4-0613,745.0714111328125
+Adaptive Router,"how to grill pork chops, allrecipes.com",False,True,0.8,sentence,gpt-3.5-turbo-0613,740.7021522521973
+Adaptive Router,"how to grill pork chops, allrecipes.com",False,True,0.75,sentence,mistral-7B-instruct,1728.2958030700684
+Adaptive Router,"how to grill pork chops, allrecipes.com",False,True,0.7857142857142857,sentence,llama-2-7b-chat,2068.1796073913574
+Adaptive Router,"how to grill pork chops, allrecipes.com",True,True,0.8,sentence,llama-2-13b-chat,1454.7679424285889
+Adaptive Router,"how to grill pork chops, allrecipes.com",False,True,0.8,sentence,llama-2-70b-chat,1467.6902294158936
+Adaptive Router,how to clean dryer vent,False,True,0.8571428571428571,sentence,gpt-4-0613,1548.0413436889648
+Adaptive Router,how to clean dryer vent,False,True,0.9411764705882353,sentence,gpt-3.5-turbo-0613,3740.382432937622
+Adaptive Router,how to clean dryer vent,False,True,1.0,sentence,mistral-7B-instruct,2174.1943359375
+Adaptive Router,how to clean dryer vent,False,True,1.0,sentence,llama-2-7b-chat,3734.0588569641113
+Adaptive Router,how to clean dryer vent,False,True,0.8333333333333334,sentence,llama-2-13b-chat,2645.216226577759
+Adaptive Router,how to clean dryer vent,False,True,0.8333333333333334,sentence,llama-2-70b-chat,1353.2304763793945
+Adaptive Router,the benefits of msm powder,False,True,0.4,sentence,gpt-4-0613,693.7801837921143
+Adaptive Router,the benefits of msm powder,False,False,0.0,sentence,gpt-3.5-turbo-0613,150.49076080322266
+Adaptive Router,the benefits of msm powder,False,False,0.0,sentence,mistral-7B-instruct,141.04962348937988
+Adaptive Router,the benefits of msm powder,False,True,0.5555555555555556,sentence,llama-2-7b-chat,1240.2541637420654
+Adaptive Router,the benefits of msm powder,False,True,0.6666666666666666,sentence,llama-2-13b-chat,1246.1659908294678
+Adaptive Router,the benefits of msm powder,False,False,0.0,sentence,llama-2-70b-chat,151.2441635131836
+Adaptive Router,introduction to visual merchandising and relation to the consumer,False,True,0.75,sentence,gpt-4-0613,580.021858215332
+Adaptive Router,introduction to visual merchandising and relation to the consumer,False,False,0.0,sentence,gpt-3.5-turbo-0613,576.1435031890869
+Adaptive Router,introduction to visual merchandising and relation to the consumer,True,True,1.0,sentence,mistral-7B-instruct,444.35715675354004
+Adaptive Router,introduction to visual merchandising and relation to the consumer,False,True,1.0,sentence,llama-2-7b-chat,1005.3987503051758
+Adaptive Router,introduction to visual merchandising and relation to the consumer,False,True,1.0,sentence,llama-2-13b-chat,742.6364421844482
+Adaptive Router,introduction to visual merchandising and relation to the consumer,False,True,0.8571428571428571,sentence,llama-2-70b-chat,997.6837635040283
+Adaptive Router,earliest signs and symptoms of pregnancy,False,False,0.25,sentence,gpt-4-0613,578.7539482116699
+Adaptive Router,earliest signs and symptoms of pregnancy,False,True,1.0,sentence,gpt-3.5-turbo-0613,143.6471939086914
+Adaptive Router,earliest signs and symptoms of pregnancy,False,True,1.0,sentence,mistral-7B-instruct,294.3394184112549
+Adaptive Router,earliest signs and symptoms of pregnancy,True,True,1.0,sentence,llama-2-7b-chat,307.5878620147705
+Adaptive Router,earliest signs and symptoms of pregnancy,False,True,1.0,sentence,llama-2-13b-chat,1148.4079360961914
+Adaptive Router,earliest signs and symptoms of pregnancy,True,True,0.5,sentence,llama-2-70b-chat,312.8671646118164
+Adaptive Router,what is severe osteoporosis,False,True,1.0,sentence,gpt-4-0613,665.20094871521
+Adaptive Router,what is severe osteoporosis,False,True,0.6666666666666666,sentence,gpt-3.5-turbo-0613,661.8108749389648
+Adaptive Router,what is severe osteoporosis,False,True,0.5,sentence,mistral-7B-instruct,453.55677604675293
+Adaptive Router,what is severe osteoporosis,False,True,1.0,sentence,llama-2-7b-chat,889.9743556976318
+Adaptive Router,what is severe osteoporosis,False,True,1.0,sentence,llama-2-13b-chat,228.4262180328369
+Adaptive Router,what is severe osteoporosis,False,True,1.0,sentence,llama-2-70b-chat,889.014482498169
+Adaptive Router,difference between an adverb clause and an adjective clause,False,True,1.0,sentence,gpt-4-0613,470.3638553619385
+Adaptive Router,difference between an adverb clause and an adjective clause,False,True,1.0,sentence,gpt-3.5-turbo-0613,470.503568649292
+Adaptive Router,difference between an adverb clause and an adjective clause,False,True,1.0,sentence,mistral-7B-instruct,153.88083457946777
+Adaptive Router,difference between an adverb clause and an adjective clause,True,True,1.0,sentence,llama-2-7b-chat,937.298059463501
+Adaptive Router,difference between an adverb clause and an adjective clause,False,True,1.0,sentence,llama-2-13b-chat,1434.2002868652344
+Adaptive Router,difference between an adverb clause and an adjective clause,False,True,1.0,sentence,llama-2-70b-chat,488.3227348327637
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.125,sentence,gpt-4-0613,1999.9468326568604
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.0,sentence,gpt-3.5-turbo-0613,745.030403137207
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.0,sentence,mistral-7B-instruct,2785.4349613189697
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.21052631578947367,sentence,llama-2-7b-chat,4868.602991104126
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.058823529411764705,sentence,llama-2-13b-chat,4427.82998085022
+Adaptive Router,how to cook a frozen pork loin roast in the oven,False,False,0.0,sentence,llama-2-70b-chat,2864.0480041503906
+Adaptive Router,what is the proper way to fertilize your grass,False,True,0.6,sentence,gpt-4-0613,1649.3847370147705
+Adaptive Router,what is the proper way to fertilize your grass,False,True,0.9333333333333333,sentence,gpt-3.5-turbo-0613,2476.109504699707
+Adaptive Router,what is the proper way to fertilize your grass,False,True,0.8,sentence,mistral-7B-instruct,828.0684947967529
+Adaptive Router,what is the proper way to fertilize your grass,True,True,0.9,sentence,llama-2-7b-chat,1652.9004573822021
+Adaptive Router,what is the proper way to fertilize your grass,True,True,0.9333333333333333,sentence,llama-2-13b-chat,2478.381395339966
+Adaptive Router,what is the proper way to fertilize your grass,False,True,0.6666666666666666,sentence,llama-2-70b-chat,988.7099266052246
+Adaptive Router,what are examples of potential and kinetic energy?,False,True,0.3333333333333333,sentence,gpt-4-0613,493.5429096221924
+Adaptive Router,what are examples of potential and kinetic energy?,True,True,0.5,sentence,gpt-3.5-turbo-0613,333.3122730255127
+Adaptive Router,what are examples of potential and kinetic energy?,False,True,1.0,sentence,mistral-7B-instruct,347.93710708618164
+Adaptive Router,what are examples of potential and kinetic energy?,True,True,1.0,sentence,llama-2-7b-chat,1316.2343502044678
+Adaptive Router,what are examples of potential and kinetic energy?,True,True,1.0,sentence,llama-2-13b-chat,1155.2095413208008
+Adaptive Router,what are examples of potential and kinetic energy?,True,True,1.0,sentence,llama-2-70b-chat,386.2588405609131
+Adaptive Router,how to make hot water heater circulate,False,True,0.6666666666666666,sentence,gpt-4-0613,989.6972179412842
+Adaptive Router,how to make hot water heater circulate,False,True,0.6666666666666666,sentence,gpt-3.5-turbo-0613,497.88904190063477
+Adaptive Router,how to make hot water heater circulate,False,True,0.75,sentence,mistral-7B-instruct,666.8648719787598
+Adaptive Router,how to make hot water heater circulate,False,True,1.0,sentence,llama-2-7b-chat,1156.5570831298828
+Adaptive Router,how to make hot water heater circulate,False,True,1.0,sentence,llama-2-13b-chat,1173.0191707611084
+Adaptive Router,how to make hot water heater circulate,False,True,1.0,sentence,llama-2-70b-chat,503.5390853881836
+Adaptive Router,what causes watermelons to explode,False,True,0.6666666666666666,sentence,gpt-4-0613,491.1458492279053
+Adaptive Router,what causes watermelons to explode,False,True,1.0,sentence,gpt-3.5-turbo-0613,167.33717918395996
+Adaptive Router,what causes watermelons to explode,False,True,1.0,sentence,mistral-7B-instruct,155.8513641357422
+Adaptive Router,what causes watermelons to explode,False,True,1.0,sentence,llama-2-7b-chat,654.6509265899658
+Adaptive Router,what causes watermelons to explode,False,True,1.0,sentence,llama-2-13b-chat,497.9395866394043
+Adaptive Router,what causes watermelons to explode,False,True,0.6666666666666666,sentence,llama-2-70b-chat,498.19397926330566
+Adaptive Router,avg cost to install a second floor in a house,False,True,0.5,sentence,gpt-4-0613,490.41032791137695
+Adaptive Router,avg cost to install a second floor in a house,False,True,1.0,sentence,gpt-3.5-turbo-0613,244.10295486450195
+Adaptive Router,avg cost to install a second floor in a house,False,True,1.0,sentence,mistral-7B-instruct,231.72545433044434
+Adaptive Router,avg cost to install a second floor in a house,True,True,1.0,sentence,llama-2-7b-chat,1961.0588550567627
+Adaptive Router,avg cost to install a second floor in a house,True,True,1.0,sentence,llama-2-13b-chat,712.6858234405518
+Adaptive Router,avg cost to install a second floor in a house,False,True,1.0,sentence,llama-2-70b-chat,989.628791809082
+Adaptive Router,how can i check taxes were filed,False,False,0.0,sentence,gpt-4-0613,1141.9336795806885
+Adaptive Router,how can i check taxes were filed,False,False,0.0,sentence,gpt-3.5-turbo-0613,914.6466255187988
+Adaptive Router,how can i check taxes were filed,False,False,0.14285714285714285,sentence,mistral-7B-instruct,1601.510763168335
+Adaptive Router,how can i check taxes were filed,False,True,0.36363636363636365,sentence,llama-2-7b-chat,2540.7228469848633
+Adaptive Router,how can i check taxes were filed,True,False,0.21428571428571427,sentence,llama-2-13b-chat,3189.5694732666016
+Adaptive Router,how can i check taxes were filed,False,False,0.1,sentence,llama-2-70b-chat,2284.1951847076416
+Adaptive Router,what is the effect of carbon footprint,False,True,1.0,sentence,gpt-4-0613,790.7378673553467
+Adaptive Router,what is the effect of carbon footprint,True,True,1.0,sentence,gpt-3.5-turbo-0613,770.0610160827637
+Adaptive Router,what is the effect of carbon footprint,False,True,0.6666666666666666,sentence,mistral-7B-instruct,595.2892303466797
+Adaptive Router,what is the effect of carbon footprint,True,True,1.0,sentence,llama-2-7b-chat,819.4491863250732
+Adaptive Router,what is the effect of carbon footprint,False,True,1.0,sentence,llama-2-13b-chat,790.8110618591309
+Adaptive Router,what is the effect of carbon footprint,True,True,1.0,sentence,llama-2-70b-chat,605.9556007385254
+Adaptive Router,how well do patterned rollers work,False,True,0.6666666666666666,sentence,gpt-4-0613,594.2492485046387
+Adaptive Router,how well do patterned rollers work,True,True,1.0,sentence,gpt-3.5-turbo-0613,790.686845779419
+Adaptive Router,how well do patterned rollers work,True,True,1.0,sentence,mistral-7B-instruct,1191.3948059082031
+Adaptive Router,how well do patterned rollers work,False,True,1.0,sentence,llama-2-7b-chat,1382.800817489624
+Adaptive Router,how well do patterned rollers work,False,True,1.0,sentence,llama-2-13b-chat,1989.8979663848877
+Adaptive Router,how well do patterned rollers work,False,True,1.0,sentence,llama-2-70b-chat,790.4503345489502
+Adaptive Router,how to boil potatoes for easy peeling,False,True,1.0,sentence,gpt-4-0613,766.9353485107422
+Adaptive Router,how to boil potatoes for easy peeling,False,True,0.6666666666666666,sentence,gpt-3.5-turbo-0613,576.9259929656982
+Adaptive Router,how to boil potatoes for easy peeling,False,True,1.0,sentence,mistral-7B-instruct,2236.0079288482666
+Adaptive Router,how to boil potatoes for easy peeling,False,True,0.8181818181818182,sentence,llama-2-7b-chat,2093.1594371795654
+Adaptive Router,how to boil potatoes for easy peeling,False,True,0.875,sentence,llama-2-13b-chat,1506.286859512329
+Adaptive Router,how to boil potatoes for easy peeling,False,True,1.0,sentence,llama-2-70b-chat,2428.172826766968
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,gpt-4-0613,1684.633493423462
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,gpt-3.5-turbo-0613,994.9173927307129
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,mistral-7B-instruct,222.55492210388184
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,llama-2-7b-chat,1716.080665588379
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,llama-2-13b-chat,2874.3181228637695
+Adaptive Router,how to get rid of ticks from dogs,False,True,1.0,sentence,llama-2-70b-chat,2168.3576107025146
+Adaptive Router,how to make ribs,False,True,0.8181818181818182,sentence,gpt-4-0613,2049.896717071533
+Adaptive Router,how to make ribs,False,True,0.8571428571428571,sentence,gpt-3.5-turbo-0613,1303.3900260925293
+Adaptive Router,how to make ribs,True,True,0.9333333333333333,sentence,mistral-7B-instruct,2797.415256500244
+Adaptive Router,how to make ribs,False,True,0.9615384615384616,sentence,llama-2-7b-chat,4833.974838256836
+Adaptive Router,how to make ribs,False,True,1.0,sentence,llama-2-13b-chat,247.33853340148926
+Adaptive Router,how to make ribs,True,True,0.8571428571428571,sentence,llama-2-70b-chat,2625.163793563843
+Adaptive Router,when you have a bowel movement do you lose weight,False,True,0.75,sentence,gpt-4-0613,905.1930904388428
+Adaptive Router,when you have a bowel movement do you lose weight,False,True,1.0,sentence,gpt-3.5-turbo-0613,456.59756660461426
+Adaptive Router,when you have a bowel movement do you lose weight,True,True,0.6666666666666666,sentence,mistral-7B-instruct,681.3366413116455
+Adaptive Router,when you have a bowel movement do you lose weight,True,True,1.0,sentence,llama-2-7b-chat,1363.5177612304688
+Adaptive Router,when you have a bowel movement do you lose weight,False,True,0.5,sentence,llama-2-13b-chat,909.5444679260254
+Adaptive Router,when you have a bowel movement do you lose weight,False,True,0.75,sentence,llama-2-70b-chat,906.4433574676514
+Adaptive Router,"what political, economic and social effects have on the united states",False,True,0.8571428571428571,sentence,gpt-4-0613,1176.9030094146729
+Adaptive Router,"what political, economic and social effects have on the united states",False,True,1.0,sentence,gpt-3.5-turbo-0613,514.0810012817383
+Adaptive Router,"what political, economic and social effects have on the united states",False,True,1.0,sentence,mistral-7B-instruct,670.4862117767334
+Adaptive Router,"what political, economic and social effects have on the united states",True,True,1.0,sentence,llama-2-7b-chat,250.26178359985352
+Adaptive Router,"what political, economic and social effects have on the united states",False,True,1.0,sentence,llama-2-13b-chat,1509.1986656188965
+Adaptive Router,"what political, economic and social effects have on the united states",False,True,1.0,sentence,llama-2-70b-chat,2525.013208389282
+Adaptive Router,what is company goodwill and why important,False,False,0.0,sentence,gpt-4-0613,665.8499240875244
+Adaptive Router,what is company goodwill and why important,False,False,0.0,sentence,gpt-3.5-turbo-0613,665.3933525085449
+Adaptive Router,what is company goodwill and why important,False,True,0.3333333333333333,sentence,mistral-7B-instruct,501.2187957763672
+Adaptive Router,what is company goodwill and why important,False,True,0.42857142857142855,sentence,llama-2-7b-chat,1165.0581359863281
+Adaptive Router,what is company goodwill and why important,False,True,0.6,sentence,llama-2-13b-chat,834.7256183624268
+Adaptive Router,what is company goodwill and why important,False,True,0.75,sentence,llama-2-70b-chat,671.952486038208
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,False,0.0,sentence,gpt-4-0613,478.67417335510254
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.5,sentence,gpt-3.5-turbo-0613,332.25345611572266
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.6666666666666666,sentence,mistral-7B-instruct,485.0764274597168
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,True,True,0.3333333333333333,sentence,llama-2-7b-chat,953.3016681671143
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.3333333333333333,sentence,llama-2-13b-chat,497.74742126464844
+Adaptive Router,What’s the difference between ad hominem fallacy and the poisoning the well fallacy?,False,True,0.3333333333333333,sentence,llama-2-70b-chat,485.07165908813477
+Adaptive Router,how to get antique effect on wood using normal paint,False,True,1.0,sentence,gpt-4-0613,1837.2526168823242
+Adaptive Router,how to get antique effect on wood using normal paint,False,True,0.75,sentence,gpt-3.5-turbo-0613,1036.2415313720703
+Adaptive Router,how to get antique effect on wood using normal paint,True,True,0.9473684210526315,sentence,mistral-7B-instruct,4844.370365142822
+Adaptive Router,how to get antique effect on wood using normal paint,False,True,1.0,sentence,llama-2-7b-chat,4093.869924545288
+Adaptive Router,how to get antique effect on wood using normal paint,True,True,1.0,sentence,llama-2-13b-chat,3832.2014808654785
+Adaptive Router,how to get antique effect on wood using normal paint,False,True,1.0,sentence,llama-2-70b-chat,3306.119918823242
+Adaptive Router,what is the difference between a rock and a stone,False,False,0.25,sentence,gpt-4-0613,971.804141998291
+Adaptive Router,what is the difference between a rock and a stone,False,True,1.0,sentence,gpt-3.5-turbo-0613,1241.1434650421143
+Adaptive Router,what is the difference between a rock and a stone,True,True,1.0,sentence,mistral-7B-instruct,998.924970626831
+Adaptive Router,what is the difference between a rock and a stone,False,True,0.75,sentence,llama-2-7b-chat,2000.058650970459
+Adaptive Router,what is the difference between a rock and a stone,False,True,0.6666666666666666,sentence,llama-2-13b-chat,1499.2761611938477
+Adaptive Router,what is the difference between a rock and a stone,False,True,0.8,sentence,llama-2-70b-chat,1243.1280612945557
+Adaptive Router,what food contains gluten,False,True,1.0,sentence,gpt-4-0613,394.378662109375
+Adaptive Router,what food contains gluten,False,True,1.0,sentence,gpt-3.5-turbo-0613,219.06328201293945
+Adaptive Router,what food contains gluten,False,False,0.0,sentence,mistral-7B-instruct,197.65067100524902
+Adaptive Router,what food contains gluten,True,True,1.0,sentence,llama-2-7b-chat,1271.9471454620361
+Adaptive Router,what food contains gluten,False,True,1.0,sentence,llama-2-13b-chat,1879.4703483581543
+Adaptive Router,what food contains gluten,True,True,1.0,sentence,llama-2-70b-chat,562.7739429473877
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,gpt-4-0613,836.2078666687012
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,gpt-3.5-turbo-0613,167.86956787109375
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,mistral-7B-instruct,335.6468677520752
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,llama-2-7b-chat,2659.672498703003
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,llama-2-13b-chat,500.7450580596924
+Adaptive Router,what is dmso used for,False,True,1.0,sentence,llama-2-70b-chat,1664.3085479736328
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,0.8333333333333334,sentence,gpt-4-0613,1061.2263679504395
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,1.0,sentence,gpt-3.5-turbo-0613,354.6018600463867
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,1.0,sentence,mistral-7B-instruct,1938.4498596191406
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,1.0,sentence,llama-2-7b-chat,2508.9328289031982
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,1.0,sentence,llama-2-13b-chat,3173.0422973632812
+Adaptive Router,how to arrange an excel sheet alphabetical,False,True,1.0,sentence,llama-2-70b-chat,2507.4260234832764
+Adaptive Router,what is the normal b natriuretic peptide,False,False,0.0,sentence,gpt-4-0613,966.435432434082
+Adaptive Router,what is the normal b natriuretic peptide,False,False,0.0,sentence,gpt-3.5-turbo-0613,464.26892280578613
+Adaptive Router,what is the normal b natriuretic peptide,False,True,0.5,sentence,mistral-7B-instruct,927.8874397277832
+Adaptive Router,what is the normal b natriuretic peptide,True,False,0.25,sentence,llama-2-7b-chat,928.7059307098389
+Adaptive Router,what is the normal b natriuretic peptide,True,False,0.14285714285714285,sentence,llama-2-13b-chat,1664.7181510925293
+Adaptive Router,what is the normal b natriuretic peptide,True,True,0.4,sentence,llama-2-70b-chat,1237.600326538086
+Adaptive Router,why should we serve others,False,True,1.0,sentence,gpt-4-0613,1457.2265148162842
+Adaptive Router,why should we serve others,False,True,1.0,sentence,gpt-3.5-turbo-0613,869.4865703582764
+Adaptive Router,why should we serve others,False,True,1.0,sentence,mistral-7B-instruct,866.7538166046143
+Adaptive Router,why should we serve others,False,True,1.0,sentence,llama-2-7b-chat,2310.9209537506104
+Adaptive Router,why should we serve others,False,True,1.0,sentence,llama-2-13b-chat,2606.649160385132
+Adaptive Router,why should we serve others,False,True,1.0,sentence,llama-2-70b-chat,1738.2655143737793
+Adaptive Router,temperature bucharest,False,True,0.5,sentence,gpt-4-0613,768.366813659668
+Adaptive Router,temperature bucharest,False,True,1.0,sentence,gpt-3.5-turbo-0613,189.1469955444336
+Adaptive Router,temperature bucharest,False,True,1.0,sentence,mistral-7B-instruct,189.82982635498047
+Adaptive Router,temperature bucharest,False,True,1.0,sentence,llama-2-7b-chat,763.6044025421143
+Adaptive Router,temperature bucharest,True,True,1.0,sentence,llama-2-13b-chat,585.2985382080078
+Adaptive Router,temperature bucharest,False,True,1.0,sentence,llama-2-70b-chat,377.66242027282715
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,gpt-4-0613,1402.1027088165283
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,gpt-3.5-turbo-0613,846.1148738861084
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,mistral-7B-instruct,847.9156494140625
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,llama-2-7b-chat,1423.1557846069336
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,llama-2-13b-chat,2534.7461700439453
+Adaptive Router,2006 chevy remove door panel,False,True,1.0,sentence,llama-2-70b-chat,3924.105644226074
+Adaptive Router,how to make panko crumbs,False,True,0.7142857142857143,sentence,gpt-4-0613,1816.4196014404297
+Adaptive Router,how to make panko crumbs,False,True,1.0,sentence,gpt-3.5-turbo-0613,1053.035020828247
