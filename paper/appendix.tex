@@ -1,0 +1,138 @@
+% Appendices for AdaptRAG paper
+% This file is \input{appendix} from main.tex
+
+\appendix
+
+\section{Full Ablation: 9-Configuration Study}
+\label{app:ablation}
+
+Table~\ref{tab:ablation-full} presents the complete 9-configuration ablation on HotpotQA 200Q, varying self-reflection (SR), detection granularity, and revision policy.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llllccccr}
+\toprule
+\textbf{Config} & \textbf{SR} & \textbf{Detection} & \textbf{Revision} & \textbf{EM\textsubscript{s}} & \textbf{F1\textsubscript{s}} & \textbf{Hall\%} & \textbf{Abst\%} & \textbf{Latency} \\
+\midrule
+Baseline RAG          & \ding{55} & ---      & ---          & 0.565 & 0.725 & 0.0\%  & 0\%    & 1,434ms \\
+Self-Reflection Only  & \ding{51} & ---      & ---          & 0.550 & 0.708 & 0.0\%  & 4.5\%  & 3,356ms \\
+Sentence NLI Only     & \ding{55} & sentence & ---          & 0.570 & 0.729 & 22.9\% & 0\%    & 2,176ms \\
+Atomic NLI Only       & \ding{55} & atomic   & ---          & 0.570 & 0.726 & 12.4\% & 0\%    & 4,509ms \\
+Sentence NLI + Rev.   & \ding{55} & sentence & contr-aware  & 0.445 & 0.596 & 23.0\% & 22.0\% & 2,304ms \\
+SR + Atomic + Rev.    & \ding{51} & atomic   & contr-aware  & 0.500 & 0.646 & 12.1\% & 10.5\% & 6,763ms \\
+Full (always-revise)  & \ding{51} & sentence & always       & 0.430 & 0.582 & 23.7\% & 24.0\% & 3,978ms \\
+Full (thresh-abstain) & \ding{51} & sentence & threshold    & 0.425 & 0.578 & 21.6\% & 24.5\% & 3,763ms \\
+Full (contr-aware)    & \ding{51} & sentence & contr-aware  & 0.410 & 0.567 & 21.9\% & 25.5\% & 3,842ms \\
+\bottomrule
+\end{tabular}
+\caption{Full 9-configuration ablation on HotpotQA 200Q. Three lessons: (1)~detection without revision does not change EM---NLI scoring is non-destructive; (2)~atomic detection abstains less than sentence detection (10.5\% vs.\ 22--25.5\%) at comparable quality; (3)~revision policy differences are modest---sentence-level revision is trigger-happy, hurting answer coverage.}
+\label{tab:ablation-full}
+\end{table*}
+
+\section{Multi-Model Results}
+\label{app:multi-model}
+
+Table~\ref{tab:multi-model} compares GPT-4o-mini and Llama-3.1-8B-Instruct on HotpotQA 200Q. Llama generates more verbose, less grounded answers (62.1\% hallucination vs.\ 22.9\% for GPT). Atomic NLI remains stable across generators (12.4\% vs.\ 13.7\%), confirming model-agnostic precision.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Config} & \textbf{GPT F1} & \textbf{Llama F1} & \textbf{GPT Hall\%} & \textbf{Llama Hall\%} \\
+\midrule
+Baseline RAG     & 0.180 & 0.395 & 0.0\%  & 0.0\%  \\
+Sentence NLI     & 0.181 & 0.399 & 22.9\% & 62.1\% \\
+Atomic NLI       & 0.180 & 0.386 & 12.4\% & 13.7\% \\
+SR+Atomic+Rev.   & 0.157 & 0.356 & 12.1\% & 12.7\% \\
+\bottomrule
+\end{tabular}
+\caption{Multi-model comparison on HotpotQA 200Q.}
+\label{tab:multi-model}
+\end{table}
+
+\section{Threshold Sensitivity Analysis}
+\label{app:threshold}
+
+The router threshold $\theta$ is swept from 0.5 to 3.0 in 0.25 steps on HotpotQA 1K. Hallucination rate is robust for $\theta \in [1.0, 2.0]$: all thresholds in this range achieve 19--21\% hallucination rate (vs.\ 24.8\% for sentence NLI). At $\theta < 1.0$, excessive atomic routing increases latency without further benefit. At $\theta > 2.5$, too few questions are routed and the gap narrows toward the sentence-NLI baseline. The chosen $\theta = 1.5$ is near the center of the robust region. The learned logistic regression router eliminates this sensitivity by learning the threshold implicitly via cross-validation.
+
+\section{Error Analysis}
+\label{app:error-analysis}
+
+Qualitative breakdown of 10 Adaptive Router results:
+
+\begin{itemize}
+\item \textbf{5 True Positives:} Correctly abstained on wrong yes/no polarity, wrong entity comparisons, and fabricated film names.
+\item \textbf{2 False Positives:} Correct answers flagged---phrasing does not mirror context; no single passage explicitly confirms the conjunction.
+\item \textbf{2 False Negatives:} ``Fluent but wrong'' answers---the model introduces plausible but incorrect values (wrong dates, wrong seat capacities) not contradicted by context.
+\item \textbf{1 True Positive (atomic routing):} ``Which band had more members?''---router correctly routes to atomic; atomic catches wrong entity claim that sentence NLI missed.
+\end{itemize}
+
+\section{Latency Decomposition}
+\label{app:latency}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llcc}
+\toprule
+\textbf{Component} & \textbf{Type} & \textbf{P50} & \textbf{P95} \\
+\midrule
+Router (regex + spaCy)       & Local CPU & 0.21ms  & 0.31ms  \\
+NLI inference (sentence)     & Local GPU & $<$1ms  & $<$1ms  \\
+NLI inference (atomic)       & Local GPU & $<$1ms  & $<$1ms  \\
+Answer generation            & API       & 928ms   & 2,535ms \\
+Atomic decomposition         & API       & 24ms    & 34ms    \\
+Self-reflection              & API       & $\sim$4ms & ---   \\
+\bottomrule
+\end{tabular}
+\caption{Per-component latency decomposition. NLI inference on GPU is negligible ($<$1ms). The latency bottleneck is API calls: answer generation ($\sim$928ms) dominates.}
+\label{tab:latency}
+\end{table}
+
+\section{HotpotQA 200Q Pilot by Question Type}
+\label{app:hotpotqa-pilot}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Config} & \textbf{Bridge Hall\%} & \textbf{Comp.\ Hall\%} & \textbf{\% Atomic} \\
+ & (n=166) & (n=34) & \\
+\midrule
+Sentence NLI    & 16.8\% & 60.0\% & 0\%  \\
+Atomic NLI      & 10.5\% & 22.1\% & 100\% \\
+Adaptive Router & 13.8\% & 31.6\% & 17.5\%/64.7\% \\
+\bottomrule
+\end{tabular}
+\caption{HotpotQA 200Q pilot by question type. Consistent with 2WikiMultiHopQA (Table~2): large gap on comparison questions (37.9pp), near-zero on bridge questions.}
+\label{tab:hotpotqa-pilot}
+\end{table}
+
+\section{Practitioner Decision Tree}
+\label{app:decision-tree}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+\textbf{Constraint} & \textbf{Recommendation} \\
+\midrule
+Latency $<$1s         & LettuceDetect (146ms, detection-only) \\
+Latency $<$3s, any    & Sentence NLI, $\theta{=}0.3$ (high recall) \\
+Latency $<$5s, mixed  & \textbf{Adaptive Router} (best Pareto) \\
+Latency $<$8s, batch  & SR + Atomic + Revision \\
+$\geq$50 labeled ex.  & Add calibration LR on NLI scores \\
+\bottomrule
+\end{tabular}
+\caption{Practitioner decision tree for selecting a hallucination detection strategy based on deployment constraints.}
+\label{tab:decision-tree}
+\end{table}
+
+\section{RAGTruth Threshold Sweep}
+\label{app:ragtruth-sweep}
+
+Full threshold analysis ($\theta \in \{0.05, \ldots, 0.90\}$): Sentence NLI F1 is nearly flat across all thresholds (0.315--0.338). Precision ranges 0.20--0.23, with no threshold exceeding 0.23---confirming that precision is the fundamental bottleneck, not threshold placement. The distribution gap (RAGTruth factoid style vs.\ general NLI training data) cannot be fixed by threshold tuning alone; domain calibration with a 50-shot logistic regression provides modest improvement.
