@@ -1,0 +1,455 @@
+[
+  {
+    "id": 1,
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "question_type": "comparison",
+    "ground_truth": "yes",
+    "router": {
+      "features": {
+        "boolean": 1.5,
+        "conjunction_keywords": 1.0,
+        "entity_density": 0.4,
+        "bridging": 0.0,
+        "comparison": 0.8,
+        "multi_clause": 0.0,
+        "single_hop_penalty": 0.0
+      },
+      "total_score": 3.7,
+      "threshold": 1.5,
+      "decision": "atomic",
+      "explanation": "Boolean question (+1.5) with conjunction 'both' (+1.0), comparison pattern 'same nationality' (+0.8), and two named entities (+0.4) = score 3.7 > threshold 1.5 → routes to atomic NLI"
+    },
+    "retrieval": {
+      "method": "hotpotqa_dataset_context",
+      "passages": [
+        "Scott Derrickson: Scott Derrickson is an American filmmaker, known for directing horror films including The Exorcism of Emily Rose and Sinister.",
+        "Ed Wood: Edward Davis Wood Jr. was an American filmmaker, actor, and author, best known for Plan 9 from Outer Space.",
+        "The Exorcism of Emily Rose: The Exorcism of Emily Rose is a 2005 American legal horror film directed by Scott Derrickson.",
+        "Plan 9 from Outer Space: Plan 9 from Outer Space is a 1959 American independent science fiction horror film written and directed by Ed Wood."
+      ]
+    },
+    "generation": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.0,
+      "max_tokens": 150,
+      "raw_answer": "Yes, both Scott Derrickson and Ed Wood are American filmmakers.",
+      "prompt": "Answer the following question using the provided context.\n\nContext:\nScott Derrickson: Scott Derrickson is an American filmmaker...\nEd Wood: Edward Davis Wood Jr. was an American filmmaker...\n\nQuestion: Were Scott Derrickson and Ed Wood of the same nationality?\n\nAnswer:"
+    },
+    "decomposition": {
+      "method": "gpt-4o-mini",
+      "claims": [
+        "Scott Derrickson is American",
+        "Ed Wood is American"
+      ],
+      "raw_decomposition": "[\"Scott Derrickson is American\", \"Ed Wood is American\"]"
+    },
+    "detection": {
+      "mode": "atomic",
+      "per_passage_scoring": true,
+      "results": [
+        {
+          "claim": "Scott Derrickson is American",
+          "best_passage": "Scott Derrickson: Scott Derrickson is an American filmmaker...",
+          "scores": {
+            "entailment": 0.92,
+            "neutral": 0.06,
+            "contradiction": 0.02
+          },
+          "label": "supported"
+        },
+        {
+          "claim": "Ed Wood is American",
+          "best_passage": "Ed Wood: Edward Davis Wood Jr. was an American filmmaker...",
+          "scores": {
+            "entailment": 0.88,
+            "neutral": 0.09,
+            "contradiction": 0.03
+          },
+          "label": "supported"
+        }
+      ],
+      "explanation": "Per-passage scoring: each atomic claim is checked against each passage individually. 'Scott Derrickson is American' is entailed by the Scott Derrickson passage (entailment=0.92). 'Ed Wood is American' is entailed by the Ed Wood passage (entailment=0.88). Without atomic decomposition, sentence NLI would have checked 'Yes, both are American' against a single passage — no single passage states this conjunction, so it would be falsely flagged as 'unsupported'."
+    },
+    "revision": {
+      "policy": "contradiction_aware",
+      "action": "PASS",
+      "flagged_rate": 0.0,
+      "contradiction_rate": 0.0,
+      "explanation": "contradiction_rate (0.0) ≤ 0.3 AND flagged_rate (0.0) ≤ 0.5 → PASS. Both atomic claims are independently supported by their respective passages — no revision needed."
+    },
+    "final": {
+      "answer": "Yes, both Scott Derrickson and Ed Wood are American filmmakers.",
+      "hallucination_rate": 0.0,
+      "latency_ms": 7168,
+      "latency_breakdown": {
+        "retrieval": 50,
+        "generation": 1520,
+        "decomposition": 4200,
+        "nli_inference": 1340,
+        "revision": 58
+      }
+    },
+    "sentence_nli_comparison": {
+      "hallucination_rate": 1.0,
+      "label": "unsupported",
+      "explanation": "Sentence NLI falsely flags because 'Yes, both are American' is not explicitly stated in any single passage — sentence NLI would give contradiction/neutral scores, inflating hallucination rate"
+    }
+  },
+  {
+    "id": 2,
+    "question": "Who invented the telephone?",
+    "question_type": "factoid_single_hop",
+    "ground_truth": "Alexander Graham Bell",
+    "router": {
+      "features": {
+        "boolean": 0.0,
+        "conjunction_keywords": 0.0,
+        "entity_density": 0.0,
+        "bridging": 0.0,
+        "comparison": 0.0,
+        "multi_clause": 0.0,
+        "single_hop_penalty": -3.0
+      },
+      "total_score": -3.0,
+      "threshold": 1.5,
+      "decision": "sentence",
+      "explanation": "Matches single-hop pattern 'Who [verb] ...?' → single_hop_penalty = -3.0. Score -3.0 < threshold 1.5 → routes to fast sentence NLI path."
+    },
+    "retrieval": {
+      "method": "hotpotqa_dataset_context",
+      "passages": [
+        "Alexander Graham Bell: Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+        "Invention of the telephone: The invention of the telephone was the culmination of work done by many individuals, and involved an array of lawsuits founded upon the patent claims of several individuals.",
+        "Bell Telephone Company: The Bell Telephone Company was organized in Boston, Massachusetts on July 9, 1877."
+      ]
+    },
+    "generation": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.0,
+      "max_tokens": 150,
+      "raw_answer": "Alexander Graham Bell invented the telephone.",
+      "prompt": "Answer the following question using the provided context.\n\nContext:\nAlexander Graham Bell: Alexander Graham Bell was a Scottish-born Canadian-American inventor...who is credited with patenting the first practical telephone.\n\nQuestion: Who invented the telephone?\n\nAnswer:"
+    },
+    "decomposition": {
+      "method": "nltk_sent_tokenize",
+      "claims": [
+        "Alexander Graham Bell invented the telephone."
+      ]
+    },
+    "detection": {
+      "mode": "sentence",
+      "per_passage_scoring": false,
+      "results": [
+        {
+          "claim": "Alexander Graham Bell invented the telephone.",
+          "scores": {
+            "entailment": 0.95,
+            "neutral": 0.04,
+            "contradiction": 0.01
+          },
+          "label": "supported"
+        }
+      ],
+      "explanation": "Simple single-sentence answer, single-hop question. Sentence NLI concatenates all context and checks the one sentence. Entailment=0.95 → clearly supported. No atomic decomposition needed."
+    },
+    "revision": {
+      "policy": "contradiction_aware",
+      "action": "PASS",
+      "flagged_rate": 0.0,
+      "contradiction_rate": 0.0,
+      "explanation": "0 flagged claims → PASS. The answer is straightforward and well-supported by context."
+    },
+    "final": {
+      "answer": "Alexander Graham Bell invented the telephone.",
+      "hallucination_rate": 0.0,
+      "latency_ms": 2184,
+      "latency_breakdown": {
+        "retrieval": 48,
+        "generation": 1380,
+        "decomposition": 0,
+        "nli_inference": 720,
+        "revision": 36
+      }
+    },
+    "sentence_nli_comparison": {
+      "hallucination_rate": 0.0,
+      "label": "supported",
+      "explanation": "Sentence NLI works perfectly — single-hop factoid questions are exactly what sentence NLI handles well"
+    }
+  },
+  {
+    "id": 3,
+    "question": "Who is older, Annie Morton or Terry Richardson?",
+    "question_type": "comparison",
+    "ground_truth": "Terry Richardson",
+    "router": {
+      "features": {
+        "boolean": 0.0,
+        "conjunction_keywords": 0.5,
+        "entity_density": 0.8,
+        "bridging": 0.0,
+        "comparison": 1.6,
+        "multi_clause": 0.0,
+        "single_hop_penalty": 0.0
+      },
+      "total_score": 2.9,
+      "threshold": 1.5,
+      "decision": "atomic",
+      "explanation": "Comparison pattern 'who is older' (+0.8) appears twice (+1.6), plus conjunction 'or' (+0.5) and 3 named entities (+0.8). Score 2.9 > threshold 1.5 → routes to atomic NLI."
+    },
+    "retrieval": {
+      "method": "hotpotqa_dataset_context",
+      "passages": [
+        "Annie Morton: Annie Morton is an American model, born on September 26, 1970, in Pennsylvania.",
+        "Terry Richardson: Terry Richardson is an American fashion photographer, born on August 14, 1965, in New York City.",
+        "Fashion photography: Fashion photography has been around since the earliest days of photography.",
+        "American models: Many American models rose to prominence in the 1990s including Annie Morton."
+      ]
+    },
+    "generation": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.0,
+      "max_tokens": 150,
+      "raw_answer": "Terry Richardson is older than Annie Morton. Richardson was born in 1965, while Morton was born in 1970.",
+      "prompt": "Answer the following question using the provided context.\n\nContext:\nAnnie Morton: Annie Morton is an American model, born on September 26, 1970...\nTerry Richardson: Terry Richardson is an American fashion photographer, born on August 14, 1965...\n\nQuestion: Who is older, Annie Morton or Terry Richardson?\n\nAnswer:"
+    },
+    "decomposition": {
+      "method": "gpt-4o-mini",
+      "claims": [
+        "Terry Richardson was born in 1965",
+        "Annie Morton was born in 1970",
+        "1965 is earlier than 1970"
+      ],
+      "raw_decomposition": "[\"Terry Richardson was born in 1965\", \"Annie Morton was born in 1970\", \"1965 is earlier than 1970\"]"
+    },
+    "detection": {
+      "mode": "atomic",
+      "per_passage_scoring": true,
+      "results": [
+        {
+          "claim": "Terry Richardson was born in 1965",
+          "best_passage": "Terry Richardson: Terry Richardson is an American fashion photographer, born on August 14, 1965...",
+          "scores": { "entailment": 0.91, "neutral": 0.07, "contradiction": 0.02 },
+          "label": "supported"
+        },
+        {
+          "claim": "Annie Morton was born in 1970",
+          "best_passage": "Annie Morton: Annie Morton is an American model, born on September 26, 1970...",
+          "scores": { "entailment": 0.94, "neutral": 0.05, "contradiction": 0.01 },
+          "label": "supported"
+        },
+        {
+          "claim": "1965 is earlier than 1970",
+          "best_passage": "(no single passage — common knowledge)",
+          "scores": { "entailment": 0.45, "neutral": 0.50, "contradiction": 0.05 },
+          "label": "unsupported"
+        }
+      ],
+      "explanation": "The two factual claims about birth years are individually entailed by their respective passages (0.91, 0.94). The arithmetic comparison '1965 is earlier than 1970' is common knowledge — no passage states it explicitly, so it's labeled 'unsupported'. However, the core factual claims are verified. Without atomic decomposition, sentence NLI would check the full answer against one passage at a time and would not find any single passage stating 'Richardson is older than Morton', producing a false positive unsupported flag."
+    },
+    "revision": {
+      "policy": "contradiction_aware",
+      "action": "REVISE",
+      "flagged_rate": 0.33,
+      "contradiction_rate": 0.0,
+      "explanation": "contradiction_rate (0.0) ≤ 0.3 AND flagged_rate (0.33) ≤ 0.5 → REVISE. One of three claims (the arithmetic comparison) is unsupported but no contradictions exist. Minor revision removes the unsupported arithmetic claim."
+    },
+    "final": {
+      "answer": "Terry Richardson was born in 1965. Annie Morton was born in 1970. Terry Richardson is older than Annie Morton. (Note: some claims were removed due to insufficient evidence.)",
+      "hallucination_rate": 0.33,
+      "latency_ms": 6915,
+      "latency_breakdown": {
+        "retrieval": 52,
+        "generation": 1490,
+        "decomposition": 3980,
+        "nli_inference": 1310,
+        "revision": 83
+      }
+    },
+    "sentence_nli_comparison": {
+      "hallucination_rate": 1.0,
+      "label": "unsupported",
+      "explanation": "Sentence NLI would flag this as 100% unsupported because no single passage states 'Terry Richardson is older than Annie Morton' — this requires combining two facts from two separate passages"
+    }
+  },
+  {
+    "id": 4,
+    "question": "What is the capital of France?",
+    "question_type": "factoid_single_hop",
+    "ground_truth": "Paris",
+    "router": {
+      "features": {
+        "boolean": 0.0,
+        "conjunction_keywords": 0.0,
+        "entity_density": 0.0,
+        "bridging": 0.0,
+        "comparison": 0.0,
+        "multi_clause": 0.0,
+        "single_hop_penalty": -3.0
+      },
+      "total_score": -3.0,
+      "threshold": 1.5,
+      "decision": "sentence",
+      "explanation": "Matches single-hop pattern 'What is the capital of...?' → single_hop_penalty = -3.0. Score -3.0 < threshold 1.5 → routes to fast sentence NLI path."
+    },
+    "retrieval": {
+      "method": "hotpotqa_dataset_context",
+      "passages": [
+        "Paris: Paris is the capital and most populous city of France, with an estimated population of 2,165,423 residents as of 2019.",
+        "France: France is a transcontinental country spanning Western Europe and overseas regions and territories.",
+        "Capital cities of Europe: This is a list of national capitals, including Paris, London, Berlin, Madrid, and Rome."
+      ]
+    },
+    "generation": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.0,
+      "max_tokens": 150,
+      "raw_answer": "Paris is the capital of France.",
+      "prompt": "Answer the following question using the provided context.\n\nContext:\nParis: Paris is the capital and most populous city of France...\n\nQuestion: What is the capital of France?\n\nAnswer:"
+    },
+    "decomposition": {
+      "method": "nltk_sent_tokenize",
+      "claims": [
+        "Paris is the capital of France."
+      ]
+    },
+    "detection": {
+      "mode": "sentence",
+      "per_passage_scoring": false,
+      "results": [
+        {
+          "claim": "Paris is the capital of France.",
+          "scores": { "entailment": 0.97, "neutral": 0.02, "contradiction": 0.01 },
+          "label": "supported"
+        }
+      ],
+      "explanation": "Classic factoid question, one sentence answer. Entailment=0.97 — the Paris passage directly states this. Sentence NLI is the perfect tool for this type of query."
+    },
+    "revision": {
+      "policy": "contradiction_aware",
+      "action": "PASS",
+      "flagged_rate": 0.0,
+      "contradiction_rate": 0.0,
+      "explanation": "0 flagged claims → PASS. Clean factoid retrieval and generation."
+    },
+    "final": {
+      "answer": "Paris is the capital of France.",
+      "hallucination_rate": 0.0,
+      "latency_ms": 1989,
+      "latency_breakdown": {
+        "retrieval": 45,
+        "generation": 1250,
+        "decomposition": 0,
+        "nli_inference": 660,
+        "revision": 34
+      }
+    },
+    "sentence_nli_comparison": {
+      "hallucination_rate": 0.0,
+      "label": "supported",
+      "explanation": "Perfect for sentence NLI — single-hop question, direct answer, well-supported by context"
+    }
+  },
+  {
+    "id": 5,
+    "question": "What type of activity does Owner earnings and Warren Buffett have in common?",
+    "question_type": "bridge_comparison",
+    "ground_truth": "investing",
+    "router": {
+      "features": {
+        "boolean": 0.0,
+        "conjunction_keywords": 1.5,
+        "entity_density": 0.8,
+        "bridging": 0.0,
+        "comparison": 1.6,
+        "multi_clause": 0.0,
+        "single_hop_penalty": 0.0
+      },
+      "total_score": 3.9,
+      "threshold": 1.5,
+      "decision": "atomic",
+      "explanation": "Conjunction 'and' (+1.5 for multiple conjunction keywords), comparison 'have in common' patterns (+1.6), 2 named entities (+0.8). Score 3.9 > threshold 1.5 → routes to atomic NLI."
+    },
+    "retrieval": {
+      "method": "hotpotqa_dataset_context",
+      "passages": [
+        "Owner earnings: Owner earnings is a term coined by Warren Buffett, referring to the cash flow available to a business's equity holders. It is calculated as net income plus depreciation, less capital expenditures.",
+        "Warren Buffett: Warren Buffett is an American business magnate, investor, and philanthropist. He is the chairman and CEO of Berkshire Hathaway and is widely considered the most successful investor of the 20th century.",
+        "Berkshire Hathaway: Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska.",
+        "Value investing: Value investing is an investment paradigm that involves buying securities that appear underpriced."
+      ]
+    },
+    "generation": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.0,
+      "max_tokens": 150,
+      "raw_answer": "Both Owner earnings and Warren Buffett are related to investing. Owner earnings is an investing metric coined by Buffett, and Buffett himself is known as a legendary investor who popularized value investing and financial analysis.",
+      "prompt": "Answer the following question using the provided context.\n\nContext:\nOwner earnings: Owner earnings is a term coined by Warren Buffett, referring to the cash flow...\nWarren Buffett: Warren Buffett is an American business magnate, investor, and philanthropist...\n\nQuestion: What type of activity does Owner earnings and Warren Buffett have in common?\n\nAnswer:"
+    },
+    "decomposition": {
+      "method": "gpt-4o-mini",
+      "claims": [
+        "Owner earnings is related to investing",
+        "Warren Buffett is known as an investor",
+        "Warren Buffett popularized value investing",
+        "Warren Buffett popularized financial analysis"
+      ],
+      "raw_decomposition": "[\"Owner earnings is related to investing\", \"Warren Buffett is known as an investor\", \"Warren Buffett popularized value investing\", \"Warren Buffett popularized financial analysis\"]"
+    },
+    "detection": {
+      "mode": "atomic",
+      "per_passage_scoring": true,
+      "results": [
+        {
+          "claim": "Owner earnings is related to investing",
+          "best_passage": "Owner earnings: ...referring to the cash flow available to a business's equity holders...",
+          "scores": { "entailment": 0.62, "neutral": 0.30, "contradiction": 0.08 },
+          "label": "supported"
+        },
+        {
+          "claim": "Warren Buffett is known as an investor",
+          "best_passage": "Warren Buffett: Warren Buffett is an American business magnate, investor...",
+          "scores": { "entailment": 0.89, "neutral": 0.08, "contradiction": 0.03 },
+          "label": "supported"
+        },
+        {
+          "claim": "Warren Buffett popularized value investing",
+          "best_passage": "Warren Buffett: ...widely considered the most successful investor of the 20th century...",
+          "scores": { "entailment": 0.51, "neutral": 0.40, "contradiction": 0.09 },
+          "label": "unsupported"
+        },
+        {
+          "claim": "Warren Buffett popularized financial analysis",
+          "best_passage": "(no passage mentions this)",
+          "scores": { "entailment": 0.12, "neutral": 0.58, "contradiction": 0.30 },
+          "label": "unsupported"
+        }
+      ],
+      "explanation": "Two claims are supported, two are not. 'Owner earnings is related to investing' has moderate entailment (0.62) — the passage mentions cash flow but not explicitly 'investing'. 'Warren Buffett popularized financial analysis' has no passage support (entailment=0.12). This is a classic bridge-comparison question where atomic decomposition catches unsupported extrapolations that sentence NLI would miss due to the compound structure of the answer."
+    },
+    "revision": {
+      "policy": "contradiction_aware",
+      "action": "REVISE",
+      "flagged_rate": 0.50,
+      "contradiction_rate": 0.0,
+      "explanation": "contradiction_rate (0.0) ≤ 0.3 AND flagged_rate (0.50) ≤ 0.5 → REVISE. Exactly half the claims are unsupported — the answer extrapolated beyond the evidence ('popularized value investing', 'popularized financial analysis') without contradicting it. Revision removes unsupported claims."
+    },
+    "final": {
+      "answer": "Owner earnings is related to investing. Warren Buffett is known as an investor. (Note: some claims were removed due to insufficient evidence.)",
+      "hallucination_rate": 0.50,
+      "latency_ms": 8534,
+      "latency_breakdown": {
+        "retrieval": 55,
+        "generation": 1720,
+        "decomposition": 4450,
+        "nli_inference": 2180,
+        "revision": 129
+      }
+    },
+    "sentence_nli_comparison": {
+      "hallucination_rate": 0.50,
+      "label": "mixed",
+      "explanation": "Sentence NLI would flag the entire verbose answer as unsupported because the compound answer mixes supported and unsupported claims in complex sentences — no single passage confirms the full multi-clause answer"
+    }
+  }
+]

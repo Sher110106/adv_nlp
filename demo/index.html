@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdaptRAG — Pipeline Visualizer</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --border: #e2e2e2;
+    --text: #1a1a1a;
+    --text-muted: #888888;
+    --accent: #1a1a1a;
+    --accent-soft: #f0f0f0;
+    --pass: #1a8d1a;
+    --warn: #c78400;
+    --fail: #cc2222;
+    --neutral: #555;
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "SF Mono", "JetBrains Mono", "Fira Code", "Consolas", monospace;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    flex-shrink: 0;
+  }
+  header h1 {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+  header h1 span { color: var(--text-muted); font-weight: 400; }
+  .query-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .query-selector select {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-family: var(--font-sans);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    min-width: 380px;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L5 5L9 1' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 32px;
+  }
+  .query-selector select:focus { outline: none; border-color: var(--accent); }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .badge-comparison { background: var(--warn); color: #fff; }
+  .badge-factoid { background: var(--pass); color: #fff; }
+  .badge-bridge { background: var(--neutral); color: #fff; }
+  .btn {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn:disabled { opacity: 0.35; cursor: default; }
+  .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn-primary:hover { opacity: 0.85; }
+  main {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+  }
+  .stepper {
+    width: 240px;
+    min-width: 240px;
+    border-right: 1px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    overflow-y: auto;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-left: 2px solid transparent;
+    transition: all 0.15s;
+    position: relative;
+  }
+  .step:hover { background: var(--accent-soft); }
+  .step.active { background: var(--accent-soft); border-left-color: var(--accent); }
+  .step-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    transition: all 0.2s;
+  }
+  .step.active .step-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .step.done .step-num { border-color: var(--pass); color: var(--pass); }
+  .step-label { font-size: 12px; font-weight: 500; color: var(--text-muted); }
+  .step.active .step-label { color: var(--text); }
+  .step-sub { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+  .content-area {
+    flex: 1;
+    display: flex;
+    min-width: 0;
+  }
+  .panel {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .panel-left { border-right: 1px solid var(--border); flex: 1.1; }
+  .panel-header {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    background: var(--surface);
+    flex-shrink: 0;
+  }
+  .panel-body {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .raw-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: var(--text);
+  }
+  .raw-block .hl { color: var(--accent); font-weight: 600; }
+  .raw-block .sc { color: var(--text-muted); }
+  .stat-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 12px;
+  }
+  .stat-row:last-child { border-bottom: none; }
+  .stat-label { color: var(--text-muted); }
+  .stat-value { font-weight: 600; }
+  .score-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 2px 0;
+  }
+  .score-label { width: 100px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-align: right; flex-shrink: 0; }
+  .score-track {
+    flex: 1;
+    height: 6px;
+    background: var(--accent-soft);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .score-fill { height: 100%; border-radius: 3px; transition: width 0.5s ease; }
+  .score-fill.entail { background: var(--pass); }
+  .score-fill.neutral { background: var(--warn); }
+  .score-fill.contra { background: var(--fail); }
+  .score-val { width: 36px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; text-align: right; }
+  .explanation {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .explanation em { font-style: normal; font-weight: 600; }
+  .explanation .route-atom { color: var(--warn); font-weight: 600; }
+  .explanation .route-sent { color: var(--pass); font-weight: 600; }
+  .insight-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+  .insight-box strong { color: var(--text); }
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    flex-shrink: 0;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .nav-group { display: flex; gap: 8px; }
+  .auto-play-btn {
+    font-family: var(--font-mono);
+    font-size: 11px;
+  }
+  .latency-bar {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .latency-seg {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+  }
+  .latency-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .passage-list { display: flex; flex-direction: column; gap: 8px; }
+  .passage-item {
+    padding: 10px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .passage-item .passage-title { font-weight: 600; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+  .claim-card {
+    padding: 12px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .claim-card.supported { border-left: 3px solid var(--pass); }
+  .claim-card.unsupported { border-left: 3px solid var(--warn); }
+  .claim-card.contradicted { border-left: 3px solid var(--fail); }
+  .claim-card .claim-label { font-size: 10px; font-weight: 600; margin-top: 8px; }
+  .claim-card .claim-text { font-family: var(--mono-font, var(--font-sans)); font-size: 13px; margin-bottom: 8px; }
+  .verdict { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 10px; font-weight: 600; letter-spacing: 0.04em; }
+  .verdict-supported { background: #e8f5e9; color: var(--pass); }
+  .verdict-unsupported { background: #fff8e1; color: var(--warn); }
+  .verdict-contradicted { background: #ffebee; color: var(--fail); }
+  .typewriter { display: inline; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fadeIn 0.3s ease forwards; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Adapt<span>RAG</span> &nbsp;<span style="font-weight:300;color:#ccc;">—</span>&nbsp; Pipeline Visualizer</h1>
+  <div class="query-selector">
+    <span>Query:</span>
+    <select id="querySelect"></select>
+    <span class="badge" id="typeBadge"></span>
+  </div>
+</header>
+
+<main>
+  <aside class="stepper" id="stepper">
+  </aside>
+
+  <div class="content-area">
+    <div class="panel panel-left">
+      <div class="panel-header">Pipeline Output</div>
+      <div class="panel-body" id="rawOutput"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-header">What's Happening</div>
+      <div class="panel-body" id="explanation"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="nav-group">
+    <button class="btn" id="btnPrev" onclick="prevStep()">← Previous Step</button>
+    <button class="btn btn-primary" id="btnNext" onclick="nextStep()">Next Step →</button>
+    <button class="btn auto-play-btn" id="btnAuto" onclick="toggleAutoPlay()">▶ Auto</button>
+  </div>
+  <div class="latency-bar" id="latencyBar"></div>
+  <div style="font-size:11px;">Step <span id="stepNum">1</span> of 7</div>
+</footer>
+
+<script>
+const STEPS = [
+  { id: 'query',     num: 1, label: 'Query Input',       sub: 'Initial question' },
+  { id: 'router',    num: 2, label: 'Query Router',       sub: 'Route to sentence or atomic' },
+  { id: 'retrieval', num: 3, label: 'Retrieval',          sub: 'Fetch context passages' },
+  { id: 'generation',num: 4, label: 'Generation',         sub: 'LLM produces answer' },
+  { id: 'detection', num: 5, label: 'NLI Detection',      sub: 'Check claims vs evidence' },
+  { id: 'revision',  num: 6, label: 'Revision',           sub: 'PASS / REVISE / ABSTAIN' },
+  { id: 'final',     num: 7, label: 'Final Output',       sub: 'Answer + metrics' },
+];
+
+let data = [];
+let queryIdx = 0;
+let stepIdx = 0;
+let autoPlayTimer = null;
+
+async function init() {
+  data = await fetch('results.json').then(r => r.json());
+  renderQuerySelect();
+  selectQuery(0);
+}
+
+function renderQuerySelect() {
+  const sel = document.getElementById('querySelect');
+  sel.innerHTML = data.map((d, i) =>
+    `<option value="${i}">${d.question}</option>`
+  ).join('');
+  sel.addEventListener('change', () => { selectQuery(parseInt(sel.value)); });
+}
+
+function selectQuery(idx) {
+  stopAutoPlay();
+  queryIdx = idx;
+  stepIdx = 0;
+  document.getElementById('querySelect').value = idx;
+  updateTypeBadge();
+  renderStepper();
+  renderStep();
+}
+
+function updateTypeBadge() {
+  const d = data[queryIdx];
+  const t = d.question_type;
+  const badge = document.getElementById('typeBadge');
+  if (t === 'comparison') { badge.className = 'badge badge-comparison'; badge.textContent = 'comparison'; }
+  else if (t === 'bridge_comparison') { badge.className = 'badge badge-bridge'; badge.textContent = 'bridge'; }
+  else { badge.className = 'badge badge-factoid'; badge.textContent = 'single-hop'; }
+}
+
+function renderStepper() {
+  const s = document.getElementById('stepper');
+  s.innerHTML = STEPS.map((st, i) => `
+    <div class="step ${i === stepIdx ? 'active' : ''} ${i < stepIdx ? 'done' : ''}"
+         onclick="jumpTo(${i})">
+      <div class="step-num">${st.num}</div>
+      <div>
+        <div class="step-label">${st.label}</div>
+        <div class="step-sub">${st.sub}</div>
+      </div>
+    </div>
+  `).join('');
+  document.getElementById('stepNum').textContent = `${stepIdx + 1}`;
+}
+
+function jumpTo(i) { stopAutoPlay(); stepIdx = i; renderStepper(); renderStep(); }
+function nextStep() { if (stepIdx < 6) { stepIdx++; renderStepper(); renderStep(); } }
+function prevStep() { if (stepIdx > 0) { stepIdx--; renderStepper(); renderStep(); } }
+function toggleAutoPlay() {
+  if (autoPlayTimer) { stopAutoPlay(); return; }
+  document.getElementById('btnAuto').textContent = '⏸ Stop';
+  stepIdx = 0;
+  renderStepper();
+  renderStep();
+  autoPlayTimer = setInterval(() => {
+    if (stepIdx >= 6) { stopAutoPlay(); return; }
+    stepIdx++;
+    renderStepper();
+    renderStep();
+  }, 2000);
+}
+function stopAutoPlay() {
+  if (autoPlayTimer) { clearInterval(autoPlayTimer); autoPlayTimer = null; }
+  document.getElementById('btnAuto').textContent = '▶ Auto';
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') nextStep();
+  if (e.key === 'ArrowLeft') prevStep();
+});
+
+function renderStep() {
+  const d = data[queryIdx];
+  const stepId = STEPS[stepIdx].id;
+  document.getElementById('rawOutput').innerHTML = renderRaw(stepId, d);
+  document.getElementById('explanation').innerHTML = renderExplanation(stepId, d);
+  document.getElementById('latencyBar').innerHTML = renderLatency(d);
+  document.getElementById('btnPrev').disabled = stepIdx === 0;
+  document.getElementById('btnNext').disabled = stepIdx === 6;
+  document.getElementById('stepNum').textContent = `${stepIdx + 1}`;
+}
+
+function renderRaw(stepId, d) {
+  switch (stepId) {
+    case 'query':
+      return `<div class="raw-block">
+<span class="sc">// Query</span>
+${d.question}
+
+<span class="sc">// Ground truth</span>
+${d.ground_truth}
+
+<span class="sc">// Question type</span>
+${d.question_type}
+</div>`;
+    case 'router':
+      const f = d.router.features;
+      const fRows = Object.entries(f).map(([k, v]) =>
+        `<div class="stat-row"><span class="stat-label">${k}</span><span class="stat-value">${v >= 0 ? '+' + v : v}</span></div>`
+      ).join('');
+      return `<div class="raw-block">
+<span class="sc">// Feature scores</span>
+${fRows}
+
+<div class="stat-row" style="margin-top:10px;border-top:2px solid var(--border);padding-top:8px;">
+  <span class="stat-label" style="font-weight:700;">TOTAL SCORE</span>
+  <span class="stat-value" style="font-size:14px;">${d.router.total_score}</span>
+</div>
+<div class="stat-row">
+  <span class="stat-label">Threshold</span>
+  <span class="stat-value">${d.router.threshold}</span>
+</div>
+<div class="stat-row" style="padding-top:8px;border-top:2px solid var(--border);">
+  <span class="stat-label" style="font-weight:700;">Decision</span>
+  <span class="stat-value ${d.router.decision === 'atomic' ? 'sc' : 'pass'}" style="font-size:13px;color:${d.router.decision === 'atomic' ? 'var(--warn)' : 'var(--pass)'};">→ ${d.router.decision.toUpperCase()}</span>
+</div>
+</div>`;
+    case 'retrieval':
+      const passages = d.retrieval.passages.map(p => {
+        const [title, ...rest] = p.split(': ');
+        const body = rest.join(': ');
+        return `<div class="passage-item">
+          <div class="passage-title">${title}</div>
+          <div>${body}</div>
+        </div>`;
+      }).join('');
+      return `<div class="raw-block" style="background:transparent;border:none;padding:0;">
+<div style="margin-bottom:10px;font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;">Context Passages (${d.retrieval.passages.length})</div>
+<div class="passage-list">${passages}</div>
+</div>`;
+    case 'generation':
+      return `<div class="raw-block">
+<span class="sc">// Model</span>
+${d.generation.model} (temperature=${d.generation.temperature}, max_tokens=${d.generation.max_tokens})
+
+<span class="sc">// Generated answer</span>
+${d.generation.raw_answer}
+</div>`;
+    case 'detection':
+      let detHtml = `<div style="margin-bottom:10px;font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;">Detection Mode: <strong style="color:var(--text);">${d.detection.mode === 'atomic' ? 'ATOMIC NLI' : 'SENTENCE NLI'}</strong>${d.detection.per_passage_scoring ? ' (per-passage scoring)' : ''}</div>`;
+      if (d.decomposition && d.decomposition.claims.length > 1) {
+        detHtml += `<div style="margin-bottom:12px;font-size:11px;color:var(--text-muted);">Decomposed into <strong>${d.decomposition.claims.length}</strong> atomic claims via ${d.decomposition.method}:</div>`;
+      }
+      detHtml += d.detection.results.map(r => {
+        const cls = r.label === 'supported' ? 'supported' : r.label === 'contradicted' ? 'contradicted' : 'unsupported';
+        const s = r.scores;
+        return `<div class="claim-card ${cls}">
+          <div class="claim-text">${r.claim}</div>
+          <div style="font-size:10px;color:var(--text-muted);margin-bottom:6px;">Best passage: ${(r.best_passage || '').substring(0, 80)}...</div>
+          <div class="score-bar"><span class="score-label">entailment</span><div class="score-track"><div class="score-fill entail" style="width:${(s.entailment*100).toFixed(0)}%"></div></div><span class="score-val">${s.entailment.toFixed(2)}</span></div>
+          <div class="score-bar"><span class="score-label">neutral</span><div class="score-track"><div class="score-fill neutral" style="width:${(s.neutral*100).toFixed(0)}%"></div></div><span class="score-val">${s.neutral.toFixed(2)}</span></div>
+          <div class="score-bar"><span class="score-label">contradiction</span><div class="score-track"><div class="score-fill contra" style="width:${(s.contradiction*100).toFixed(0)}%"></div></div><span class="score-val">${s.contradiction.toFixed(2)}</span></div>
+          <div class="claim-label"><span class="verdict verdict-${r.label}">${r.label.toUpperCase()}</span></div>
+        </div>`;
+      }).join('');
+      return detHtml;
+    case 'revision':
+      const actionColor = d.revision.action === 'PASS' ? 'var(--pass)' : d.revision.action === 'ABSTAIN' ? 'var(--fail)' : 'var(--warn)';
+      return `<div class="raw-block">
+<span class="sc">// Policy</span>
+${d.revision.policy}
+
+<span class="sc">// Metrics</span>
+<div class="stat-row"><span class="stat-label">flagged_rate</span><span class="stat-value">${d.revision.flagged_rate.toFixed(2)}</span></div>
+<div class="stat-row"><span class="stat-label">contradiction_rate</span><span class="stat-value">${d.revision.contradiction_rate.toFixed(2)}</span></div>
+<div class="stat-row" style="padding-top:8px;border-top:2px solid var(--border);margin-top:8px;">
+  <span class="stat-label" style="font-weight:700;">ACTION</span>
+  <span class="stat-value" style="font-size:14px;color:${actionColor};">→ ${d.revision.action}</span>
+</div>
+</div>`;
+    case 'final':
+      const lt = d.final.latency_breakdown;
+      return `<div class="raw-block">
+<span class="sc">// Final answer</span>
+${d.final.answer}
+
+<span class="sc">// Metrics</span>
+<div class="stat-row"><span class="stat-label">Hallucination rate</span><span class="stat-value">${(d.final.hallucination_rate * 100).toFixed(0)}%</span></div>
+<div class="stat-row"><span class="stat-label">Total latency</span><span class="stat-value">${d.final.latency_ms.toLocaleString()} ms (${(d.final.latency_ms / 1000).toFixed(1)}s)</span></div>
+<div style="margin-top:12px;font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;">Latency Breakdown</div>
+<div class="stat-row"><span class="stat-label">  Retrieval</span><span class="stat-value">${lt.retrieval} ms</span></div>
+<div class="stat-row"><span class="stat-label">  Generation</span><span class="stat-value">${lt.generation} ms</span></div>
+<div class="stat-row"><span class="stat-label">  Decomposition</span><span class="stat-value">${lt.decomposition} ms</span></div>
+<div class="stat-row"><span class="stat-label">  NLI inference</span><span class="stat-value">${lt.nli_inference} ms</span></div>
+<div class="stat-row"><span class="stat-label">  Revision</span><span class="stat-value">${lt.revision} ms</span></div>
+</div>`;
+  }
+}
+
+function renderLatency(d) {
+  const lt = d.final.latency_breakdown;
+  const total = d.final.latency_ms;
+  const colors = ['#d4d4d4', '#1a1a1a', '#c78400', '#888', '#bbb'];
+  const keys = ['retrieval', 'generation', 'decomposition', 'nli_inference', 'revision'];
+  return keys.map((k, i) => {
+    if (lt[k] === 0) return '';
+    return `<div class="latency-seg"><div class="latency-dot" style="background:${colors[i]};"></div>${k} ${lt[k]}ms</div>`;
+  }).join('') + `<div style="font-weight:600;margin-left:4px;">= ${total.toLocaleString()}ms</div>`;
+}
+
+function renderExplanation(stepId, d) {
+  switch (stepId) {
+    case 'query':
+      const typeDesc = d.question_type === 'comparison'
+        ? 'This is a <em>comparison</em> question — it asks about a relationship between <em>two entities</em> across multiple facts. Comparison questions are exactly where <em>sentence NLI fails</em> and <em>atomic decomposition shines</em>.'
+        : d.question_type === 'bridge_comparison'
+          ? 'This is a <em>bridge-comparison</em> question — it asks what two <em>different concepts</em> have in common. The answer will need to connect facts across <em>multiple passages</em>.'
+          : 'This is a <em>single-hop factoid</em> question — it asks for one simple fact that should be directly stated in a single passage. <em>Sentence NLI should handle this easily.</em>';
+      return `<div class="explanation fade-in">
+<p>${typeDesc}</p>
+<p style="margin-top:14px;color:var(--text-muted);">Ground truth: <strong>${d.ground_truth}</strong></p>
+<p style="color:var(--text-muted);">The question enters the AdaptRAG pipeline at <strong>Step 1</strong>. The first decision point is the <em>Query Complexity Router</em> — does this query need sentence-level verification (fast) or atomic verification (accurate for multi-hop)?</p>
+</div>`;
+    case 'router':
+      const dec = d.router.decision;
+      const routeColor = dec === 'atomic' ? 'var(--warn)' : 'var(--pass)';
+      const featuresActive = Object.entries(d.router.features).filter(([,v]) => v !== 0);
+      const featsDesc = featuresActive.map(([k, v]) => {
+        const names = { boolean: 'Boolean structure', conjunction_keywords: 'Conjunction keywords', entity_density: 'Entity density', bridging: 'Bridging patterns', comparison: 'Comparison patterns', multi_clause: 'Multi-clause structure', single_hop_penalty: 'Single-hop penalty' };
+        return `<strong>${names[k]}</strong> scored <strong>${v >= 0 ? '+' + v : v}</strong>`;
+      }).join('<br>  ');
+      return `<div class="explanation fade-in">
+<p>The router uses <em>7 interpretable linguistic features</em> with <strong>zero training data</strong> to decide:</p>
+<div style="margin:14px 0;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:6px;font-size:12px;line-height:1.8;">
+  ${featsDesc || '<em>No features fired — this looks like a default sentence path query</em>'}
+</div>
+<p>Total score <strong>${d.router.total_score}</strong> — threshold is <strong>${d.router.threshold}</strong></p>
+<p style="font-size:16px;margin-top:12px;">→ <span style="color:${routeColor};font-weight:700;">ROUTES TO ${dec.toUpperCase()} NLI</span></p>
+${dec === 'atomic'
+  ? '<div class="insight-box" style="margin-top:14px;"><strong>Why atomic?</strong> The router detected patterns (comparisons, conjunctions, multiple entities) that suggest multi-hop reasoning. Atomic decomposition will break compound claims into individually verifiable pieces — preventing the false positive problem where sentence NLI sees an unsupported conjunction.</div>'
+  : '<div class="insight-box" style="margin-top:14px;"><strong>Why sentence?</strong> Simple single-hop factoid. No conjunction keywords, no entity comparisons, matches a classic single-hop question pattern. Staying on the fast sentence path saves ~4 seconds of decomposition overhead with no accuracy loss.</div>'}
+</div>`;
+    case 'retrieval':
+      return `<div class="explanation fade-in">
+<p>The retrieval step fetches context passages from the dataset (${d.retrieval.method}).</p>
+<p>For this ${d.question_type} question, <strong>${d.retrieval.passages.length} passages</strong> are provided — a mix of relevant evidence and distractor passages.</p>
+<div class="insight-box" style="margin-top:14px;">
+<strong>Key design decision:</strong> We use <em>dataset-provided context</em>, not a separate FAISS retrieval corpus. This matches the methodology of prior work (HALT-RAG, PAVE, LettuceDetect) and ensures the NLI detector operates on the same evidence the LLM sees during generation.
+${d.retrieval.passages.length > 3 ? '<br><br><strong>Per-passage NLI scoring</strong> will be used because there are >3 passages — concatenating all would exceed the 512-token limit of the NLI models, losing evidence buried deep in the context.' : ''}
+</div>
+</div>`;
+    case 'generation':
+      return `<div class="explanation fade-in">
+<p>The LLM (<strong>${d.generation.model}</strong>) generates an answer given the context passages.</p>
+<p><strong>Temperature = ${d.generation.temperature}</strong> — deterministic generation ensures reproducibility.</p>
+<p style="margin-top:10px;">The prompt places the context before the question, with no system instructions or few-shot examples. This is deliberate: we want the LLM's <em>natural tendency to extrapolate and combine facts</em> to surface — that's exactly what produces the hallucinations we want to detect.</p>
+<div class="insight-box" style="margin-top:14px;">
+<strong>Generated answer:</strong> "${d.generation.raw_answer}"
+</div>
+</div>`;
+    case 'detection':
+      const mode = d.detection.mode;
+      const results = d.detection.results;
+      const supported = results.filter(r => r.label === 'supported').length;
+      const unsupported = results.filter(r => r.label === 'unsupported').length;
+      const contradicted = results.filter(r => r.label === 'contradicted').length;
+      const hasDecomp = d.decomposition && d.decomposition.claims.length > 1;
+      return `<div class="explanation fade-in">
+<p>The NLI ensemble (<strong>DeBERTa-v3-base</strong> + <strong>RoBERTa-large-mnli</strong>) checks each claim against every evidence passage.</p>
+${hasDecomp
+  ? `<p style="margin-top:10px;">First, the <strong>Claim Decomposer</strong> (GPT-4o-mini) broke the answer into <strong>${d.decomposition.claims.length} atomic claims</strong>:</p>
+     <div style="margin:8px 0;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:6px;font-family:var(--font-mono);font-size:12px;line-height:1.8;">${d.decomposition.claims.map(c => `• ${c}`).join('<br>')}</div>`
+  : `<p style="margin-top:10px;">Simple sentence tokenization — the answer is a single claim.</p>`}
+<div style="margin-top:14px;display:flex;gap:12px;font-family:var(--font-mono);font-size:12px;">
+  <span>✅ ${supported} supported</span>
+  <span>⚠️ ${unsupported} unsupported</span>
+  <span>❌ ${contradicted} contradicted</span>
+</div>
+${d.detection.explanation ? `<div class="insight-box" style="margin-top:14px;">${d.detection.explanation}</div>` : ''}
+${d.sentence_nli_comparison
+  ? `<div class="insight-box" style="margin-top:10px;border-color:${d.sentence_nli_comparison.hallucination_rate > 0.2 ? 'var(--fail)' : 'var(--pass)'};">
+<strong>Sentence NLI alternative:</strong> ${d.sentence_nli_comparison.explanation}
+</div>`
+  : ''}
+</div>`;
+    case 'revision':
+      const act = d.revision.action;
+      return `<div class="explanation fade-in">
+<p>The <strong>${d.revision.policy.replace(/_/g, '-')}</strong> revision policy evaluates whether to pass, revise, or abstain:</p>
+<div style="margin:10px 0;font-family:var(--font-mono);font-size:13px;line-height:2;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:6px;">
+  flagged_rate = ${d.revision.flagged_rate.toFixed(2)}  ${d.revision.flagged_rate > 0.5 ? '> 0.5 ✗' : '≤ 0.5 ✓'}<br>
+  contradiction_rate = ${d.revision.contradiction_rate.toFixed(2)}  ${d.revision.contradiction_rate > 0.3 ? '> 0.3 ✗' : '≤ 0.3 ✓'}
+</div>
+${d.revision.explanation ? `<div class="insight-box" style="margin-top:14px;">${d.revision.explanation}</div>` : ''}
+</div>`;
+    case 'final':
+      return `<div class="explanation fade-in">
+<p><strong>Pipeline complete.</strong> Here's what happened end-to-end:</p>
+<div style="margin:14px 0;display:flex;flex-direction:column;gap:8px;">
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">①</span> Query classified as <strong>${d.question_type}</strong></div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">②</span> Router → <span style="color:${d.router.decision === 'atomic' ? 'var(--warn)' : 'var(--pass)'};font-weight:600;">${d.router.decision.toUpperCase()}</span> (score ${d.router.total_score} vs threshold ${d.router.threshold})</div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">③</span> Retrieved ${d.retrieval.passages.length} passages</div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">④</span> Generated answer via ${d.generation.model}</div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">⑤</span> ${d.detection.results.length} claims checked: ${d.detection.results.filter(r=>r.label==='supported').length} supported, ${d.detection.results.filter(r=>r.label==='unsupported').length} unsupported</div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">⑥</span> Revision: <strong>${d.revision.action}</strong></div>
+  <div style="display:flex;gap:12px;align-items:center;"><span style="font-family:var(--font-mono);font-size:11px;">⑦</span> Final hallucination rate: <strong>${(d.final.hallucination_rate * 100).toFixed(0)}%</strong> • Latency: <strong>${(d.final.latency_ms / 1000).toFixed(1)}s</strong></div>
+</div>
+<div class="insight-box" style="margin-top:14px;">
+<strong>Total latency: ${(d.final.latency_ms / 1000).toFixed(1)}s.</strong>
+${d.decomposition && d.decomposition.claims.length > 1
+  ? `Atomic decomposition (${(d.final.latency_breakdown.decomposition / d.final.latency_ms * 100).toFixed(0)}% of time) is the dominant cost — but it was necessary because this is a <em>${d.question_type}</em> question where sentence NLI would have produced false positives.`
+  : 'Sentence-only path — no decomposition cost, the fastest possible route through the pipeline.'}
+</div>
+</div>`;
+  }
+}
+
+init();
+</script>
+</body>
+</html>
